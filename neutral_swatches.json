@@ -1,0 +1,2012 @@
+[
+  {
+    "id": "NEUTRAL-S-001",
+    "swatch_id": "NEUTRAL-S-001",
+    "orig_id": "CN-236,CN-073,CN-353,CN-107",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "素白",
+    "name_jp": null,
+    "name_en": "Pure Off-White",
+    "category": "Achromatic",
+    "hex": "#FCFDFE",
+    "rgb": {
+      "r": 252,
+      "g": 253,
+      "b": 254
+    },
+    "cmyk": {
+      "c": 2,
+      "m": 0,
+      "y": 1,
+      "k": 0
+    },
+    "lab": {
+      "l": 99.26,
+      "a": -0.15,
+      "b": -0.59
+    },
+    "merged_count": 4,
+    "cluster_id": "CL-001"
+  },
+  {
+    "id": "NEUTRAL-S-002",
+    "swatch_id": "NEUTRAL-S-002",
+    "orig_id": "CN-371,CN-208,CN-143,CN-387,CN-545",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "素白 2",
+    "name_jp": null,
+    "name_en": "Pure Off-White 2",
+    "category": "Achromatic",
+    "hex": "#F5FBFE",
+    "rgb": {
+      "r": 245,
+      "g": 251,
+      "b": 254
+    },
+    "cmyk": {
+      "c": 5,
+      "m": 0,
+      "y": 0,
+      "k": 0
+    },
+    "lab": {
+      "l": 98.26,
+      "a": -1.43,
+      "b": -2.12
+    },
+    "merged_count": 5,
+    "cluster_id": "CL-001"
+  },
+  {
+    "id": "NEUTRAL-S-003",
+    "swatch_id": "NEUTRAL-S-003",
+    "orig_id": "CN-003,CN-559,CN-115,CN-024",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "象牙白",
+    "name_jp": null,
+    "name_en": "Ivory White",
+    "category": "Achromatic",
+    "hex": "#FEF9ED",
+    "rgb": {
+      "r": 254,
+      "g": 249,
+      "b": 237
+    },
+    "cmyk": {
+      "c": 1,
+      "m": 3,
+      "y": 9,
+      "k": 0
+    },
+    "lab": {
+      "l": 98.01,
+      "a": -0.37,
+      "b": 6.34
+    },
+    "merged_count": 4,
+    "cluster_id": "CL-002"
+  },
+  {
+    "id": "NEUTRAL-S-004",
+    "swatch_id": "NEUTRAL-S-004",
+    "orig_id": "CN-220",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "素白 3",
+    "name_jp": null,
+    "name_en": "Pure Off-White 3",
+    "category": "Achromatic",
+    "hex": "#F3F9F8",
+    "rgb": {
+      "r": 243,
+      "g": 249,
+      "b": 248
+    },
+    "cmyk": {
+      "c": 6,
+      "m": 0,
+      "y": 4,
+      "k": 0
+    },
+    "lab": {
+      "l": 97.46,
+      "a": -2.15,
+      "b": -0.21
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-003"
+  },
+  {
+    "id": "NEUTRAL-S-005",
+    "swatch_id": "NEUTRAL-S-005",
+    "orig_id": "CN-016,CN-059",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "象牙白 2",
+    "name_jp": null,
+    "name_en": "Ivory White 2",
+    "category": "Achromatic",
+    "hex": "#FEF5F5",
+    "rgb": {
+      "r": 254,
+      "g": 245,
+      "b": 245
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 6,
+      "y": 3,
+      "k": 0
+    },
+    "lab": {
+      "l": 97.21,
+      "a": 3.0,
+      "b": 1.07
+    },
+    "merged_count": 2,
+    "cluster_id": "CL-004"
+  },
+  {
+    "id": "NEUTRAL-S-006",
+    "swatch_id": "NEUTRAL-S-006",
+    "orig_id": "CN-031,CN-171",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "象牙白 3",
+    "name_jp": null,
+    "name_en": "Ivory White 3",
+    "category": "Achromatic",
+    "hex": "#F4F8E9",
+    "rgb": {
+      "r": 244,
+      "g": 248,
+      "b": 233
+    },
+    "cmyk": {
+      "c": 6,
+      "m": 0,
+      "y": 12,
+      "k": 0
+    },
+    "lab": {
+      "l": 96.92,
+      "a": -3.92,
+      "b": 6.74
+    },
+    "merged_count": 2,
+    "cluster_id": "CL-005"
+  },
+  {
+    "id": "NEUTRAL-S-007",
+    "swatch_id": "NEUTRAL-S-007",
+    "orig_id": "CN-051,CN-268",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "珍珠白",
+    "name_jp": null,
+    "name_en": "Pearl White",
+    "category": "Achromatic",
+    "hex": "#FDF2F7",
+    "rgb": {
+      "r": 253,
+      "g": 242,
+      "b": 247
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 8,
+      "y": 0,
+      "k": 0
+    },
+    "lab": {
+      "l": 96.45,
+      "a": 4.54,
+      "b": -1.09
+    },
+    "merged_count": 2,
+    "cluster_id": "CL-006"
+  },
+  {
+    "id": "NEUTRAL-S-008",
+    "swatch_id": "NEUTRAL-S-008",
+    "orig_id": "CN-229,CN-345,CN-422",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "月白",
+    "name_jp": null,
+    "name_en": "Moonlight White",
+    "category": "Achromatic",
+    "hex": "#F2F4FA",
+    "rgb": {
+      "r": 242,
+      "g": 244,
+      "b": 250
+    },
+    "cmyk": {
+      "c": 6,
+      "m": 4,
+      "y": 0,
+      "k": 0
+    },
+    "lab": {
+      "l": 96.2,
+      "a": 0.42,
+      "b": -3.11
+    },
+    "merged_count": 3,
+    "cluster_id": "CL-007"
+  },
+  {
+    "id": "NEUTRAL-S-009",
+    "swatch_id": "NEUTRAL-S-009",
+    "orig_id": "CN-520,CN-038",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "珍珠白 2",
+    "name_jp": null,
+    "name_en": "Pearl White 2",
+    "category": "Achromatic",
+    "hex": "#F5F3F2",
+    "rgb": {
+      "r": 245,
+      "g": 243,
+      "b": 242
+    },
+    "cmyk": {
+      "c": 5,
+      "m": 5,
+      "y": 5,
+      "k": 0
+    },
+    "lab": {
+      "l": 95.97,
+      "a": 0.49,
+      "b": 0.72
+    },
+    "merged_count": 2,
+    "cluster_id": "CL-008"
+  },
+  {
+    "id": "NEUTRAL-S-010",
+    "swatch_id": "NEUTRAL-S-010",
+    "orig_id": "CN-166,CN-150",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "月白 2",
+    "name_jp": null,
+    "name_en": "Moonlight White 2",
+    "category": "Achromatic",
+    "hex": "#E9F5F5",
+    "rgb": {
+      "r": 233,
+      "g": 245,
+      "b": 245
+    },
+    "cmyk": {
+      "c": 11,
+      "m": 0,
+      "y": 5,
+      "k": 0
+    },
+    "lab": {
+      "l": 95.67,
+      "a": -3.94,
+      "b": -1.37
+    },
+    "merged_count": 2,
+    "cluster_id": "CL-009"
+  },
+  {
+    "id": "NEUTRAL-S-011",
+    "swatch_id": "NEUTRAL-S-011",
+    "orig_id": "CN-047",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "珍珠白 3",
+    "name_jp": null,
+    "name_en": "Pearl White 3",
+    "category": "Achromatic",
+    "hex": "#F1F3EF",
+    "rgb": {
+      "r": 241,
+      "g": 243,
+      "b": 239
+    },
+    "cmyk": {
+      "c": 7,
+      "m": 4,
+      "y": 7,
+      "k": 0
+    },
+    "lab": {
+      "l": 95.59,
+      "a": -1.37,
+      "b": 1.69
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-003"
+  },
+  {
+    "id": "NEUTRAL-S-012",
+    "swatch_id": "NEUTRAL-S-012",
+    "orig_id": "CN-201,CN-492",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "月白 3",
+    "name_jp": null,
+    "name_en": "Moonlight White 3",
+    "category": "Achromatic",
+    "hex": "#EAF1FA",
+    "rgb": {
+      "r": 234,
+      "g": 241,
+      "b": 250
+    },
+    "cmyk": {
+      "c": 10,
+      "m": 4,
+      "y": 0,
+      "k": 0
+    },
+    "lab": {
+      "l": 94.87,
+      "a": -0.66,
+      "b": -5.13
+    },
+    "merged_count": 2,
+    "cluster_id": "CL-007"
+  },
+  {
+    "id": "NEUTRAL-S-013",
+    "swatch_id": "NEUTRAL-S-013",
+    "orig_id": "CN-261,CN-457,CN-376",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "珍珠白 4",
+    "name_jp": null,
+    "name_en": "Pearl White 4",
+    "category": "Achromatic",
+    "hex": "#EEF0F1",
+    "rgb": {
+      "r": 238,
+      "g": 240,
+      "b": 241
+    },
+    "cmyk": {
+      "c": 8,
+      "m": 5,
+      "y": 5,
+      "k": 0
+    },
+    "lab": {
+      "l": 94.67,
+      "a": -0.49,
+      "b": -0.72
+    },
+    "merged_count": 3,
+    "cluster_id": "CL-008"
+  },
+  {
+    "id": "NEUTRAL-S-014",
+    "swatch_id": "NEUTRAL-S-014",
+    "orig_id": "CN-178",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "暖米白",
+    "name_jp": null,
+    "name_en": "Warm Cream",
+    "category": "Achromatic",
+    "hex": "#FDECE9",
+    "rgb": {
+      "r": 253,
+      "g": 236,
+      "b": 233
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 11,
+      "y": 7,
+      "k": 0
+    },
+    "lab": {
+      "l": 94.64,
+      "a": 5.24,
+      "b": 3.52
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-010"
+  },
+  {
+    "id": "NEUTRAL-S-015",
+    "swatch_id": "NEUTRAL-S-015",
+    "orig_id": "CN-157,CN-194",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "月白 4",
+    "name_jp": null,
+    "name_en": "Moonlight White 4",
+    "category": "Achromatic",
+    "hex": "#E2F2F6",
+    "rgb": {
+      "r": 226,
+      "g": 242,
+      "b": 246
+    },
+    "cmyk": {
+      "c": 14,
+      "m": 0,
+      "y": 4,
+      "k": 0
+    },
+    "lab": {
+      "l": 94.45,
+      "a": -4.5,
+      "b": -3.73
+    },
+    "merged_count": 2,
+    "cluster_id": "CL-009"
+  },
+  {
+    "id": "NEUTRAL-S-016",
+    "swatch_id": "NEUTRAL-S-016",
+    "orig_id": "CN-430,CN-382",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "暖米白 2",
+    "name_jp": null,
+    "name_en": "Warm Cream 2",
+    "category": "Achromatic",
+    "hex": "#F1EDE1",
+    "rgb": {
+      "r": 241,
+      "g": 237,
+      "b": 225
+    },
+    "cmyk": {
+      "c": 7,
+      "m": 7,
+      "y": 13,
+      "k": 0
+    },
+    "lab": {
+      "l": 93.76,
+      "a": -0.71,
+      "b": 6.28
+    },
+    "merged_count": 2,
+    "cluster_id": "CL-011"
+  },
+  {
+    "id": "NEUTRAL-S-017",
+    "swatch_id": "NEUTRAL-S-017",
+    "orig_id": "CN-311",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "暖米白 3",
+    "name_jp": null,
+    "name_en": "Warm Cream 3",
+    "category": "Achromatic",
+    "hex": "#F0E9E1",
+    "rgb": {
+      "r": 240,
+      "g": 233,
+      "b": 225
+    },
+    "cmyk": {
+      "c": 7,
+      "m": 9,
+      "y": 12,
+      "k": 0
+    },
+    "lab": {
+      "l": 92.68,
+      "a": 0.99,
+      "b": 4.72
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-012"
+  },
+  {
+    "id": "NEUTRAL-S-018",
+    "swatch_id": "NEUTRAL-S-018",
+    "orig_id": "CN-451",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "月白 5",
+    "name_jp": null,
+    "name_en": "Moonlight White 5",
+    "category": "Achromatic",
+    "hex": "#DCEEE7",
+    "rgb": {
+      "r": 220,
+      "g": 238,
+      "b": 231
+    },
+    "cmyk": {
+      "c": 17,
+      "m": 0,
+      "y": 12,
+      "k": 0
+    },
+    "lab": {
+      "l": 92.63,
+      "a": -7.22,
+      "b": 1.35
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-013"
+  },
+  {
+    "id": "NEUTRAL-S-019",
+    "swatch_id": "NEUTRAL-S-019",
+    "orig_id": "CN-185",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "月白 6",
+    "name_jp": null,
+    "name_en": "Moonlight White 6",
+    "category": "Achromatic",
+    "hex": "#D6EDF7",
+    "rgb": {
+      "r": 214,
+      "g": 237,
+      "b": 247
+    },
+    "cmyk": {
+      "c": 19,
+      "m": 0,
+      "y": 3,
+      "k": 0
+    },
+    "lab": {
+      "l": 92.39,
+      "a": -5.56,
+      "b": -7.39
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-014"
+  },
+  {
+    "id": "NEUTRAL-S-020",
+    "swatch_id": "NEUTRAL-S-020",
+    "orig_id": "CN-464,CN-276",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "月白 7",
+    "name_jp": null,
+    "name_en": "Moonlight White 7",
+    "category": "Achromatic",
+    "hex": "#DFEAF8",
+    "rgb": {
+      "r": 223,
+      "g": 234,
+      "b": 248
+    },
+    "cmyk": {
+      "c": 15,
+      "m": 5,
+      "y": 0,
+      "k": 0
+    },
+    "lab": {
+      "l": 92.27,
+      "a": -0.99,
+      "b": -8.02
+    },
+    "merged_count": 2,
+    "cluster_id": "CL-015"
+  },
+  {
+    "id": "NEUTRAL-S-021",
+    "swatch_id": "NEUTRAL-S-021",
+    "orig_id": "CN-188",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "暖米白 4",
+    "name_jp": null,
+    "name_en": "Warm Cream 4",
+    "category": "Achromatic",
+    "hex": "#FAE1EC",
+    "rgb": {
+      "r": 250,
+      "g": 225,
+      "b": 236
+    },
+    "cmyk": {
+      "c": 1,
+      "m": 17,
+      "y": 1,
+      "k": 0
+    },
+    "lab": {
+      "l": 91.79,
+      "a": 10.39,
+      "b": -2.22
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-016"
+  },
+  {
+    "id": "NEUTRAL-S-022",
+    "swatch_id": "NEUTRAL-S-022",
+    "orig_id": "CN-304",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "暖米白 5",
+    "name_jp": null,
+    "name_en": "Warm Cream 5",
+    "category": "Achromatic",
+    "hex": "#F0E5D9",
+    "rgb": {
+      "r": 240,
+      "g": 229,
+      "b": 217
+    },
+    "cmyk": {
+      "c": 7,
+      "m": 11,
+      "y": 15,
+      "k": 0
+    },
+    "lab": {
+      "l": 91.49,
+      "a": 1.72,
+      "b": 7.18
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-012"
+  },
+  {
+    "id": "NEUTRAL-S-023",
+    "swatch_id": "NEUTRAL-S-023",
+    "orig_id": "CN-432",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "暖米白 6",
+    "name_jp": null,
+    "name_en": "Warm Cream 6",
+    "category": "Achromatic",
+    "hex": "#F5E2E2",
+    "rgb": {
+      "r": 245,
+      "g": 226,
+      "b": 226
+    },
+    "cmyk": {
+      "c": 4,
+      "m": 15,
+      "y": 8,
+      "k": 0
+    },
+    "lab": {
+      "l": 91.37,
+      "a": 6.48,
+      "b": 2.34
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-017"
+  },
+  {
+    "id": "NEUTRAL-S-024",
+    "swatch_id": "NEUTRAL-S-024",
+    "orig_id": "CN-401",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "月白 8",
+    "name_jp": null,
+    "name_en": "Moonlight White 8",
+    "category": "Achromatic",
+    "hex": "#DDE8E7",
+    "rgb": {
+      "r": 221,
+      "g": 232,
+      "b": 231
+    },
+    "cmyk": {
+      "c": 16,
+      "m": 5,
+      "y": 10,
+      "k": 0
+    },
+    "lab": {
+      "l": 91.17,
+      "a": -3.84,
+      "b": -0.78
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-018"
+  },
+  {
+    "id": "NEUTRAL-S-025",
+    "swatch_id": "NEUTRAL-S-025",
+    "orig_id": "CN-554",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "月白 9",
+    "name_jp": null,
+    "name_en": "Moonlight White 9",
+    "category": "Achromatic",
+    "hex": "#D9E9E6",
+    "rgb": {
+      "r": 217,
+      "g": 233,
+      "b": 230
+    },
+    "cmyk": {
+      "c": 18,
+      "m": 4,
+      "y": 11,
+      "k": 0
+    },
+    "lab": {
+      "l": 91.12,
+      "a": -5.85,
+      "b": -0.37
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-013"
+  },
+  {
+    "id": "NEUTRAL-S-026",
+    "swatch_id": "NEUTRAL-S-026",
+    "orig_id": "CN-544",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "冷銀灰",
+    "name_jp": null,
+    "name_en": "Cool Silver Mist",
+    "category": "Achromatic",
+    "hex": "#DFE5ED",
+    "rgb": {
+      "r": 223,
+      "g": 229,
+      "b": 237
+    },
+    "cmyk": {
+      "c": 15,
+      "m": 8,
+      "y": 5,
+      "k": 0
+    },
+    "lab": {
+      "l": 90.71,
+      "a": -0.52,
+      "b": -4.58
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-019"
+  },
+  {
+    "id": "NEUTRAL-S-027",
+    "swatch_id": "NEUTRAL-S-027",
+    "orig_id": "CN-325",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "雲灰",
+    "name_jp": null,
+    "name_en": "Cloud Gray",
+    "category": "Achromatic",
+    "hex": "#DBE7DF",
+    "rgb": {
+      "r": 219,
+      "g": 231,
+      "b": 223
+    },
+    "cmyk": {
+      "c": 17,
+      "m": 5,
+      "y": 14,
+      "k": 0
+    },
+    "lab": {
+      "l": 90.57,
+      "a": -5.45,
+      "b": 2.51
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-020"
+  },
+  {
+    "id": "NEUTRAL-S-028",
+    "swatch_id": "NEUTRAL-S-028",
+    "orig_id": "CN-510,CN-546",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "冷銀灰 2",
+    "name_jp": null,
+    "name_en": "Cool Silver Mist 2",
+    "category": "Achromatic",
+    "hex": "#DEE2F2",
+    "rgb": {
+      "r": 222,
+      "g": 226,
+      "b": 242
+    },
+    "cmyk": {
+      "c": 15,
+      "m": 10,
+      "y": 0,
+      "k": 0
+    },
+    "lab": {
+      "l": 90.01,
+      "a": 1.66,
+      "b": -8.23
+    },
+    "merged_count": 2,
+    "cluster_id": "CL-021"
+  },
+  {
+    "id": "NEUTRAL-S-029",
+    "swatch_id": "NEUTRAL-S-029",
+    "orig_id": "CN-469",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "雲灰 2",
+    "name_jp": null,
+    "name_en": "Cloud Gray 2",
+    "category": "Achromatic",
+    "hex": "#F0DDEA",
+    "rgb": {
+      "r": 240,
+      "g": 221,
+      "b": 234
+    },
+    "cmyk": {
+      "c": 6,
+      "m": 17,
+      "y": 2,
+      "k": 0
+    },
+    "lab": {
+      "l": 89.94,
+      "a": 8.73,
+      "b": -3.98
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-016"
+  },
+  {
+    "id": "NEUTRAL-S-030",
+    "swatch_id": "NEUTRAL-S-030",
+    "orig_id": "CN-596",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "冷銀灰 3",
+    "name_jp": null,
+    "name_en": "Cool Silver Mist 3",
+    "category": "Achromatic",
+    "hex": "#D1E5F4",
+    "rgb": {
+      "r": 209,
+      "g": 229,
+      "b": 244
+    },
+    "cmyk": {
+      "c": 21,
+      "m": 5,
+      "y": 2,
+      "k": 0
+    },
+    "lab": {
+      "l": 89.92,
+      "a": -3.64,
+      "b": -9.52
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-022"
+  },
+  {
+    "id": "NEUTRAL-S-031",
+    "swatch_id": "NEUTRAL-S-031",
+    "orig_id": "CN-439,CN-263",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "冷銀灰 4",
+    "name_jp": null,
+    "name_en": "Cool Silver Mist 4",
+    "category": "Achromatic",
+    "hex": "#E8DEED",
+    "rgb": {
+      "r": 232,
+      "g": 222,
+      "b": 237
+    },
+    "cmyk": {
+      "c": 10,
+      "m": 15,
+      "y": 0,
+      "k": 0
+    },
+    "lab": {
+      "l": 89.63,
+      "a": 6.07,
+      "b": -6.09
+    },
+    "merged_count": 2,
+    "cluster_id": "CL-023"
+  },
+  {
+    "id": "NEUTRAL-S-032",
+    "swatch_id": "NEUTRAL-S-032",
+    "orig_id": "CN-500",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "冷銀灰 5",
+    "name_jp": null,
+    "name_en": "Cool Silver Mist 5",
+    "category": "Achromatic",
+    "hex": "#C8E7E9",
+    "rgb": {
+      "r": 200,
+      "g": 231,
+      "b": 233
+    },
+    "cmyk": {
+      "c": 25,
+      "m": 0,
+      "y": 10,
+      "k": 0
+    },
+    "lab": {
+      "l": 89.54,
+      "a": -9.7,
+      "b": -4.39
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-024"
+  },
+  {
+    "id": "NEUTRAL-S-033",
+    "swatch_id": "NEUTRAL-S-033",
+    "orig_id": "CN-367",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "冷銀灰 6",
+    "name_jp": null,
+    "name_en": "Cool Silver Mist 6",
+    "category": "Achromatic",
+    "hex": "#CDE2E9",
+    "rgb": {
+      "r": 205,
+      "g": 226,
+      "b": 233
+    },
+    "cmyk": {
+      "c": 23,
+      "m": 5,
+      "y": 8,
+      "k": 0
+    },
+    "lab": {
+      "l": 88.57,
+      "a": -5.57,
+      "b": -5.78
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-025"
+  },
+  {
+    "id": "NEUTRAL-S-034",
+    "swatch_id": "NEUTRAL-S-034",
+    "orig_id": "CN-523",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "冷銀灰 7",
+    "name_jp": null,
+    "name_en": "Cool Silver Mist 7",
+    "category": "Achromatic",
+    "hex": "#C8E1EE",
+    "rgb": {
+      "r": 200,
+      "g": 225,
+      "b": 238
+    },
+    "cmyk": {
+      "c": 25,
+      "m": 5,
+      "y": 5,
+      "k": 0
+    },
+    "lab": {
+      "l": 88.11,
+      "a": -5.61,
+      "b": -9.12
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-026"
+  },
+  {
+    "id": "NEUTRAL-S-035",
+    "swatch_id": "NEUTRAL-S-035",
+    "orig_id": "CN-456",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "冷銀灰 8",
+    "name_jp": null,
+    "name_en": "Cool Silver Mist 8",
+    "category": "Achromatic",
+    "hex": "#C6E2E7",
+    "rgb": {
+      "r": 198,
+      "g": 226,
+      "b": 231
+    },
+    "cmyk": {
+      "c": 26,
+      "m": 3,
+      "y": 10,
+      "k": 0
+    },
+    "lab": {
+      "l": 88.05,
+      "a": -8.18,
+      "b": -5.55
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-024"
+  },
+  {
+    "id": "NEUTRAL-S-036",
+    "swatch_id": "NEUTRAL-S-036",
+    "orig_id": "CN-364",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "雲灰 3",
+    "name_jp": null,
+    "name_en": "Cloud Gray 3",
+    "category": "Achromatic",
+    "hex": "#DEDCDF",
+    "rgb": {
+      "r": 222,
+      "g": 220,
+      "b": 223
+    },
+    "cmyk": {
+      "c": 15,
+      "m": 13,
+      "y": 10,
+      "k": 0
+    },
+    "lab": {
+      "l": 87.99,
+      "a": 1.22,
+      "b": -1.23
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-027"
+  },
+  {
+    "id": "NEUTRAL-S-037",
+    "swatch_id": "NEUTRAL-S-037",
+    "orig_id": "CN-519",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "冷銀灰 9",
+    "name_jp": null,
+    "name_en": "Cool Silver Mist 9",
+    "category": "Achromatic",
+    "hex": "#D3DDE9",
+    "rgb": {
+      "r": 211,
+      "g": 221,
+      "b": 233
+    },
+    "cmyk": {
+      "c": 20,
+      "m": 10,
+      "y": 5,
+      "k": 0
+    },
+    "lab": {
+      "l": 87.7,
+      "a": -1.06,
+      "b": -7.02
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-028"
+  },
+  {
+    "id": "NEUTRAL-S-038",
+    "swatch_id": "NEUTRAL-S-038",
+    "orig_id": "CN-529",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "冷銀灰 10",
+    "name_jp": null,
+    "name_en": "Cool Silver Mist 10",
+    "category": "Achromatic",
+    "hex": "#DDD9EA",
+    "rgb": {
+      "r": 221,
+      "g": 217,
+      "b": 234
+    },
+    "cmyk": {
+      "c": 15,
+      "m": 15,
+      "y": 2,
+      "k": 0
+    },
+    "lab": {
+      "l": 87.46,
+      "a": 4.49,
+      "b": -7.83
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-029"
+  },
+  {
+    "id": "NEUTRAL-S-039",
+    "swatch_id": "NEUTRAL-S-039",
+    "orig_id": "CN-506",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "米杏灰",
+    "name_jp": null,
+    "name_en": "Warm Alabaster",
+    "category": "Achromatic",
+    "hex": "#E8D3C7",
+    "rgb": {
+      "r": 232,
+      "g": 211,
+      "b": 199
+    },
+    "cmyk": {
+      "c": 10,
+      "m": 20,
+      "y": 20,
+      "k": 0
+    },
+    "lab": {
+      "l": 85.94,
+      "a": 5.32,
+      "b": 8.58
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-030"
+  },
+  {
+    "id": "NEUTRAL-S-040",
+    "swatch_id": "NEUTRAL-S-040",
+    "orig_id": "CN-332",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "冷銀灰 11",
+    "name_jp": null,
+    "name_en": "Cool Silver Mist 11",
+    "category": "Achromatic",
+    "hex": "#CBD9E0",
+    "rgb": {
+      "r": 203,
+      "g": 217,
+      "b": 224
+    },
+    "cmyk": {
+      "c": 24,
+      "m": 10,
+      "y": 10,
+      "k": 0
+    },
+    "lab": {
+      "l": 85.86,
+      "a": -3.34,
+      "b": -5.05
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-031"
+  },
+  {
+    "id": "NEUTRAL-S-041",
+    "swatch_id": "NEUTRAL-S-041",
+    "orig_id": "CN-414",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "冷銀灰 12",
+    "name_jp": null,
+    "name_en": "Cool Silver Mist 12",
+    "category": "Achromatic",
+    "hex": "#C8DADE",
+    "rgb": {
+      "r": 200,
+      "g": 218,
+      "b": 222
+    },
+    "cmyk": {
+      "c": 25,
+      "m": 9,
+      "y": 12,
+      "k": 0
+    },
+    "lab": {
+      "l": 85.85,
+      "a": -5.22,
+      "b": -4.02
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-025"
+  },
+  {
+    "id": "NEUTRAL-S-042",
+    "swatch_id": "NEUTRAL-S-042",
+    "orig_id": "CN-398",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "冷銀灰 13",
+    "name_jp": null,
+    "name_en": "Cool Silver Mist 13",
+    "category": "Achromatic",
+    "hex": "#D3D3DE",
+    "rgb": {
+      "r": 211,
+      "g": 211,
+      "b": 222
+    },
+    "cmyk": {
+      "c": 20,
+      "m": 16,
+      "y": 8,
+      "k": 0
+    },
+    "lab": {
+      "l": 84.85,
+      "a": 2.04,
+      "b": -5.41
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-032"
+  },
+  {
+    "id": "NEUTRAL-S-043",
+    "swatch_id": "NEUTRAL-S-043",
+    "orig_id": "CN-318",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "冷銀灰 14",
+    "name_jp": null,
+    "name_en": "Cool Silver Mist 14",
+    "category": "Achromatic",
+    "hex": "#C8D0D2",
+    "rgb": {
+      "r": 200,
+      "g": 208,
+      "b": 210
+    },
+    "cmyk": {
+      "c": 25,
+      "m": 15,
+      "y": 15,
+      "k": 0
+    },
+    "lab": {
+      "l": 82.94,
+      "a": -2.34,
+      "b": -1.93
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-033"
+  },
+  {
+    "id": "NEUTRAL-S-044",
+    "swatch_id": "NEUTRAL-S-044",
+    "orig_id": "CN-290",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "冷銀灰 15",
+    "name_jp": null,
+    "name_en": "Cool Silver Mist 15",
+    "category": "Achromatic",
+    "hex": "#C1D1D7",
+    "rgb": {
+      "r": 193,
+      "g": 209,
+      "b": 215
+    },
+    "cmyk": {
+      "c": 28,
+      "m": 13,
+      "y": 13,
+      "k": 0
+    },
+    "lab": {
+      "l": 82.83,
+      "a": -4.21,
+      "b": -4.81
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-031"
+  },
+  {
+    "id": "NEUTRAL-S-045",
+    "swatch_id": "NEUTRAL-S-045",
+    "orig_id": "CN-477",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "冷銀灰 16",
+    "name_jp": null,
+    "name_en": "Cool Silver Mist 16",
+    "category": "Achromatic",
+    "hex": "#C1CEDA",
+    "rgb": {
+      "r": 193,
+      "g": 206,
+      "b": 218
+    },
+    "cmyk": {
+      "c": 28,
+      "m": 15,
+      "y": 10,
+      "k": 0
+    },
+    "lab": {
+      "l": 82.13,
+      "a": -2.04,
+      "b": -7.45
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-034"
+  },
+  {
+    "id": "NEUTRAL-S-046",
+    "swatch_id": "NEUTRAL-S-046",
+    "orig_id": "CN-199",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "暖淺灰",
+    "name_jp": null,
+    "name_en": "Warm Light Gray",
+    "category": "Achromatic",
+    "hex": "#CCCCB8",
+    "rgb": {
+      "r": 204,
+      "g": 204,
+      "b": 184
+    },
+    "cmyk": {
+      "c": 24,
+      "m": 17,
+      "y": 29,
+      "k": 0
+    },
+    "lab": {
+      "l": 81.56,
+      "a": -3.48,
+      "b": 9.98
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-035"
+  },
+  {
+    "id": "NEUTRAL-S-047",
+    "swatch_id": "NEUTRAL-S-047",
+    "orig_id": "CN-269",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "淺灰",
+    "name_jp": null,
+    "name_en": "Light Gray",
+    "category": "Achromatic",
+    "hex": "#B9CCC0",
+    "rgb": {
+      "r": 185,
+      "g": 204,
+      "b": 192
+    },
+    "cmyk": {
+      "c": 32,
+      "m": 13,
+      "y": 26,
+      "k": 0
+    },
+    "lab": {
+      "l": 80.35,
+      "a": -8.71,
+      "b": 3.78
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-036"
+  },
+  {
+    "id": "NEUTRAL-S-048",
+    "swatch_id": "NEUTRAL-S-048",
+    "orig_id": "CN-403",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "青淺灰",
+    "name_jp": null,
+    "name_en": "Cool Slate Light",
+    "category": "Achromatic",
+    "hex": "#B7C9DA",
+    "rgb": {
+      "r": 183,
+      "g": 201,
+      "b": 218
+    },
+    "cmyk": {
+      "c": 32,
+      "m": 16,
+      "y": 9,
+      "k": 0
+    },
+    "lab": {
+      "l": 80.12,
+      "a": -2.61,
+      "b": -10.51
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-037"
+  },
+  {
+    "id": "NEUTRAL-S-049",
+    "swatch_id": "NEUTRAL-S-049",
+    "orig_id": "CN-375",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "青淺灰 2",
+    "name_jp": null,
+    "name_en": "Cool Slate Light 2",
+    "category": "Achromatic",
+    "hex": "#ACC9CB",
+    "rgb": {
+      "r": 172,
+      "g": 201,
+      "b": 203
+    },
+    "cmyk": {
+      "c": 37,
+      "m": 12,
+      "y": 20,
+      "k": 0
+    },
+    "lab": {
+      "l": 78.96,
+      "a": -9.26,
+      "b": -4.26
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-038"
+  },
+  {
+    "id": "NEUTRAL-S-050",
+    "swatch_id": "NEUTRAL-S-050",
+    "orig_id": "CN-402",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "青淺灰 3",
+    "name_jp": null,
+    "name_en": "Cool Slate Light 3",
+    "category": "Achromatic",
+    "hex": "#B4C6C7",
+    "rgb": {
+      "r": 180,
+      "g": 198,
+      "b": 199
+    },
+    "cmyk": {
+      "c": 34,
+      "m": 16,
+      "y": 20,
+      "k": 0
+    },
+    "lab": {
+      "l": 78.59,
+      "a": -5.9,
+      "b": -2.59
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-039"
+  },
+  {
+    "id": "NEUTRAL-S-051",
+    "swatch_id": "NEUTRAL-S-051",
+    "orig_id": "CN-394",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "青淺灰 4",
+    "name_jp": null,
+    "name_en": "Cool Slate Light 4",
+    "category": "Achromatic",
+    "hex": "#A7A7AE",
+    "rgb": {
+      "r": 167,
+      "g": 167,
+      "b": 174
+    },
+    "cmyk": {
+      "c": 40,
+      "m": 32,
+      "y": 26,
+      "k": 0
+    },
+    "lab": {
+      "l": 68.69,
+      "a": 1.35,
+      "b": -3.6
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-040"
+  },
+  {
+    "id": "NEUTRAL-S-052",
+    "swatch_id": "NEUTRAL-S-052",
+    "orig_id": "CN-299",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "中灰",
+    "name_jp": null,
+    "name_en": "Medium Gray",
+    "category": "Achromatic",
+    "hex": "#9C9E9C",
+    "rgb": {
+      "r": 156,
+      "g": 158,
+      "b": 156
+    },
+    "cmyk": {
+      "c": 45,
+      "m": 35,
+      "y": 35,
+      "k": 0
+    },
+    "lab": {
+      "l": 64.9,
+      "a": -1.1,
+      "b": 0.79
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-041"
+  },
+  {
+    "id": "NEUTRAL-S-053",
+    "swatch_id": "NEUTRAL-S-053",
+    "orig_id": "CN-163",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "中灰 2",
+    "name_jp": null,
+    "name_en": "Medium Gray 2",
+    "category": "Achromatic",
+    "hex": "#8A9891",
+    "rgb": {
+      "r": 138,
+      "g": 152,
+      "b": 145
+    },
+    "cmyk": {
+      "c": 52,
+      "m": 35,
+      "y": 41,
+      "k": 0
+    },
+    "lab": {
+      "l": 61.57,
+      "a": -6.41,
+      "b": 1.97
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-042"
+  },
+  {
+    "id": "NEUTRAL-S-054",
+    "swatch_id": "NEUTRAL-S-054",
+    "orig_id": "CN-262",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "冷岩灰",
+    "name_jp": null,
+    "name_en": "Cool Ash Gray",
+    "category": "Achromatic",
+    "hex": "#8F939F",
+    "rgb": {
+      "r": 143,
+      "g": 147,
+      "b": 159
+    },
+    "cmyk": {
+      "c": 50,
+      "m": 40,
+      "y": 30,
+      "k": 0
+    },
+    "lab": {
+      "l": 60.97,
+      "a": 1.01,
+      "b": -6.81
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-043"
+  },
+  {
+    "id": "NEUTRAL-S-055",
+    "swatch_id": "NEUTRAL-S-055",
+    "orig_id": "CN-329",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "暖岩灰",
+    "name_jp": null,
+    "name_en": "Warm Stone Gray",
+    "category": "Achromatic",
+    "hex": "#7B7868",
+    "rgb": {
+      "r": 123,
+      "g": 120,
+      "b": 104
+    },
+    "cmyk": {
+      "c": 60,
+      "m": 52,
+      "y": 60,
+      "k": 0
+    },
+    "lab": {
+      "l": 50.27,
+      "a": -1.82,
+      "b": 9.21
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-044"
+  },
+  {
+    "id": "NEUTRAL-S-056",
+    "swatch_id": "NEUTRAL-S-056",
+    "orig_id": "CN-373",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "中灰 3",
+    "name_jp": null,
+    "name_en": "Medium Gray 3",
+    "category": "Achromatic",
+    "hex": "#6C716E",
+    "rgb": {
+      "r": 108,
+      "g": 113,
+      "b": 110
+    },
+    "cmyk": {
+      "c": 66,
+      "m": 55,
+      "y": 55,
+      "k": 0
+    },
+    "lab": {
+      "l": 47.14,
+      "a": -2.52,
+      "b": 1.0
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-045"
+  },
+  {
+    "id": "NEUTRAL-S-057",
+    "swatch_id": "NEUTRAL-S-057",
+    "orig_id": "CN-478",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "冷岩灰 2",
+    "name_jp": null,
+    "name_en": "Cool Ash Gray 2",
+    "category": "Achromatic",
+    "hex": "#676B7A",
+    "rgb": {
+      "r": 103,
+      "g": 107,
+      "b": 122
+    },
+    "cmyk": {
+      "c": 68,
+      "m": 58,
+      "y": 45,
+      "k": 0
+    },
+    "lab": {
+      "l": 45.36,
+      "a": 1.82,
+      "b": -8.85
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-046"
+  },
+  {
+    "id": "NEUTRAL-S-058",
+    "swatch_id": "NEUTRAL-S-058",
+    "orig_id": "CN-540",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "青炭灰",
+    "name_jp": null,
+    "name_en": "Cool Charcoal",
+    "category": "Achromatic",
+    "hex": "#4B5154",
+    "rgb": {
+      "r": 75,
+      "g": 81,
+      "b": 84
+    },
+    "cmyk": {
+      "c": 75,
+      "m": 65,
+      "y": 60,
+      "k": 20
+    },
+    "lab": {
+      "l": 34.03,
+      "a": -1.71,
+      "b": -2.58
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-047"
+  },
+  {
+    "id": "NEUTRAL-S-059",
+    "swatch_id": "NEUTRAL-S-059",
+    "orig_id": "CN-014",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "青炭灰 2",
+    "name_jp": null,
+    "name_en": "Cool Charcoal 2",
+    "category": "Achromatic",
+    "hex": "#2D443D",
+    "rgb": {
+      "r": 45,
+      "g": 68,
+      "b": 61
+    },
+    "cmyk": {
+      "c": 83,
+      "m": 68,
+      "y": 70,
+      "k": 37
+    },
+    "lab": {
+      "l": 26.82,
+      "a": -10.76,
+      "b": 1.38
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-048"
+  },
+  {
+    "id": "NEUTRAL-S-060",
+    "swatch_id": "NEUTRAL-S-060",
+    "orig_id": "CN-377",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "青炭灰 3",
+    "name_jp": null,
+    "name_en": "Cool Charcoal 3",
+    "category": "Achromatic",
+    "hex": "#3C3D41",
+    "rgb": {
+      "r": 60,
+      "g": 61,
+      "b": 65
+    },
+    "cmyk": {
+      "c": 78,
+      "m": 72,
+      "y": 65,
+      "k": 35
+    },
+    "lab": {
+      "l": 25.8,
+      "a": 0.51,
+      "b": -2.6
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-049"
+  },
+  {
+    "id": "NEUTRAL-S-061",
+    "swatch_id": "NEUTRAL-S-061",
+    "orig_id": "CN-515,CN-503",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "炭灰",
+    "name_jp": null,
+    "name_en": "Charcoal Gray",
+    "category": "Achromatic",
+    "hex": "#314037",
+    "rgb": {
+      "r": 49,
+      "g": 64,
+      "b": 55
+    },
+    "cmyk": {
+      "c": 80,
+      "m": 65,
+      "y": 75,
+      "k": 40
+    },
+    "lab": {
+      "l": 25.55,
+      "a": -8.28,
+      "b": 3.52
+    },
+    "merged_count": 2,
+    "cluster_id": "CL-050"
+  },
+  {
+    "id": "NEUTRAL-S-062",
+    "swatch_id": "NEUTRAL-S-062",
+    "orig_id": "CN-328",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "暖炭灰",
+    "name_jp": null,
+    "name_en": "Warm Charcoal",
+    "category": "Achromatic",
+    "hex": "#3E3C34",
+    "rgb": {
+      "r": 62,
+      "g": 60,
+      "b": 52
+    },
+    "cmyk": {
+      "c": 75,
+      "m": 70,
+      "y": 75,
+      "k": 40
+    },
+    "lab": {
+      "l": 25.27,
+      "a": -0.81,
+      "b": 5.26
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-051"
+  },
+  {
+    "id": "NEUTRAL-S-063",
+    "swatch_id": "NEUTRAL-S-063",
+    "orig_id": "CN-294",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "暖墨黑",
+    "name_jp": null,
+    "name_en": "Warm Ink Black",
+    "category": "Achromatic",
+    "hex": "#3B3028",
+    "rgb": {
+      "r": 59,
+      "g": 48,
+      "b": 40
+    },
+    "cmyk": {
+      "c": 71,
+      "m": 72,
+      "y": 76,
+      "k": 52
+    },
+    "lab": {
+      "l": 20.82,
+      "a": 3.49,
+      "b": 6.99
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-052"
+  },
+  {
+    "id": "NEUTRAL-S-064",
+    "swatch_id": "NEUTRAL-S-064",
+    "orig_id": "CN-429",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "玄黑",
+    "name_jp": null,
+    "name_en": "Deep Ink Black",
+    "category": "Achromatic",
+    "hex": "#213034",
+    "rgb": {
+      "r": 33,
+      "g": 48,
+      "b": 52
+    },
+    "cmyk": {
+      "c": 87,
+      "m": 76,
+      "y": 70,
+      "k": 45
+    },
+    "lab": {
+      "l": 18.74,
+      "a": -5.02,
+      "b": -4.57
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-053"
+  },
+  {
+    "id": "NEUTRAL-S-065",
+    "swatch_id": "NEUTRAL-S-065",
+    "orig_id": "CN-279",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "玄黑 2",
+    "name_jp": null,
+    "name_en": "Deep Ink Black 2",
+    "category": "Achromatic",
+    "hex": "#282925",
+    "rgb": {
+      "r": 40,
+      "g": 41,
+      "b": 37
+    },
+    "cmyk": {
+      "c": 80,
+      "m": 75,
+      "y": 78,
+      "k": 55
+    },
+    "lab": {
+      "l": 16.36,
+      "a": -1.39,
+      "b": 2.47
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-054"
+  },
+  {
+    "id": "NEUTRAL-S-066",
+    "swatch_id": "NEUTRAL-S-066",
+    "orig_id": "CN-551",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "暖墨黑 2",
+    "name_jp": null,
+    "name_en": "Warm Ink Black 2",
+    "category": "Achromatic",
+    "hex": "#1E0707",
+    "rgb": {
+      "r": 30,
+      "g": 7,
+      "b": 7
+    },
+    "cmyk": {
+      "c": 78,
+      "m": 89,
+      "y": 88,
+      "k": 73
+    },
+    "lab": {
+      "l": 4.01,
+      "a": 9.35,
+      "b": 3.3
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-055"
+  },
+  {
+    "id": "NEUTRAL-S-067",
+    "swatch_id": "NEUTRAL-S-067",
+    "orig_id": "CN-399",
+    "source": "neutral",
+    "source_label": "共用標準中性色",
+    "name_zh": "玄黑 3",
+    "name_jp": null,
+    "name_en": "Deep Ink Black 3",
+    "category": "Achromatic",
+    "hex": "#100C19",
+    "rgb": {
+      "r": 16,
+      "g": 12,
+      "b": 25
+    },
+    "cmyk": {
+      "c": 90,
+      "m": 90,
+      "y": 74,
+      "k": 68
+    },
+    "lab": {
+      "l": 4.0,
+      "a": 4.07,
+      "b": -7.08
+    },
+    "merged_count": 1,
+    "cluster_id": "CL-056"
+  }
+]

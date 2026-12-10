@@ -1,7 +1,14 @@
-const CACHE_NAME = 'color-wardrobe-v1';
+const CACHE_NAME = 'color-wardrobe-v2';
 const APP_SHELL = [
   './',
   './index.html',
+  './css/style.css',
+  './js/db.js',
+  './js/color.js',
+  './js/gemini.js',
+  './js/image.js',
+  './js/radar.js',
+  './js/app.js',
   './manifest.json',
   './icon-192.png',
   './icon-512.png'
@@ -34,11 +41,12 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Network-First for HTML, local JSON datasets, and GitHub directory listing API
+  // Network-First for HTML, local JS/CSS modules, JSON datasets, and GitHub API
   const isNetworkFirst =
     req.mode === 'navigate' ||
     url.pathname.endsWith('.html') ||
     url.pathname.endsWith('.json') ||
+    (url.origin === self.location.origin && (url.pathname.endsWith('.js') || url.pathname.endsWith('.css'))) ||
     url.hostname === 'api.github.com';
 
   if (isNetworkFirst) {
@@ -56,7 +64,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Cache-First with Network Fallback for static assets & CDNs (Tailwind, Lucide, Fonts, Icons)
+  // Cache-First with Network Fallback for static assets & CDNs
   event.respondWith(
     caches.match(req).then((cached) => {
       if (cached) return cached;

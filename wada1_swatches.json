@@ -1,0 +1,4613 @@
+[
+  {
+    "id": "WADA1-S-001",
+    "swatch_id": "WADA1-S-001",
+    "orig_id": "001",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Hermosa Pink",
+    "category": "Red",
+    "hex": "#FFB2F0",
+    "rgb": {
+      "r": 255,
+      "g": 178,
+      "b": 240
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 30,
+      "y": 6,
+      "k": 0
+    },
+    "lab": {
+      "l": 81.51,
+      "a": 37.36,
+      "b": -19.61
+    },
+    "cluster_id": "CL-057"
+  },
+  {
+    "id": "WADA1-S-002",
+    "swatch_id": "WADA1-S-002",
+    "orig_id": "002",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "肉色",
+    "name_en": "Corinthian Pink",
+    "category": "Red",
+    "hex": "#FFA6D9",
+    "rgb": {
+      "r": 255,
+      "g": 166,
+      "b": 217
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 35,
+      "y": 15,
+      "k": 0
+    },
+    "lab": {
+      "l": 78.2,
+      "a": 39.86,
+      "b": -12.17
+    },
+    "cluster_id": "CL-058"
+  },
+  {
+    "id": "WADA1-S-003",
+    "swatch_id": "WADA1-S-003",
+    "orig_id": "003",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "一斤染",
+    "name_en": "Cameo Pink",
+    "category": "Red",
+    "hex": "#E6ADCF",
+    "rgb": {
+      "r": 230,
+      "g": 173,
+      "b": 207
+    },
+    "cmyk": {
+      "c": 10,
+      "m": 32,
+      "y": 19,
+      "k": 0
+    },
+    "lab": {
+      "l": 76.81,
+      "a": 26.09,
+      "b": -9.08
+    },
+    "cluster_id": "CL-059"
+  },
+  {
+    "id": "WADA1-S-004",
+    "swatch_id": "WADA1-S-004",
+    "orig_id": "004",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "桜鼠",
+    "name_en": "Fawn",
+    "category": "Red",
+    "hex": "#D1B0B2",
+    "rgb": {
+      "r": 209,
+      "g": 176,
+      "b": 178
+    },
+    "cmyk": {
+      "c": 18,
+      "m": 31,
+      "y": 30,
+      "k": 0
+    },
+    "lab": {
+      "l": 74.71,
+      "a": 12.24,
+      "b": 3.43
+    },
+    "cluster_id": "CL-060"
+  },
+  {
+    "id": "WADA1-S-005",
+    "swatch_id": "WADA1-S-005",
+    "orig_id": "005",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "梅鼠",
+    "name_en": "Light Brown Drab",
+    "category": "Red",
+    "hex": "#B08699",
+    "rgb": {
+      "r": 176,
+      "g": 134,
+      "b": 153
+    },
+    "cmyk": {
+      "c": 8,
+      "m": 30,
+      "y": 20,
+      "k": 25
+    },
+    "lab": {
+      "l": 60.41,
+      "a": 19.13,
+      "b": -3.88
+    },
+    "cluster_id": "CL-061"
+  },
+  {
+    "id": "WADA1-S-006",
+    "swatch_id": "WADA1-S-006",
+    "orig_id": "006",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "珊瑚珠色",
+    "name_en": "Coral Red",
+    "category": "Red",
+    "hex": "#FF7399",
+    "rgb": {
+      "r": 255,
+      "g": 115,
+      "b": 153
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 55,
+      "y": 40,
+      "k": 0
+    },
+    "lab": {
+      "l": 66.39,
+      "a": 56.74,
+      "b": 6.03
+    },
+    "cluster_id": "CL-062"
+  },
+  {
+    "id": "WADA1-S-007",
+    "swatch_id": "WADA1-S-007",
+    "orig_id": "007",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Fresh Color",
+    "category": "Red",
+    "hex": "#FF788C",
+    "rgb": {
+      "r": 255,
+      "g": 120,
+      "b": 140
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 53,
+      "y": 45,
+      "k": 0
+    },
+    "lab": {
+      "l": 66.97,
+      "a": 53.12,
+      "b": 14.23
+    },
+    "cluster_id": "CL-063"
+  },
+  {
+    "id": "WADA1-S-008",
+    "swatch_id": "WADA1-S-008",
+    "orig_id": "008",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "洗朱",
+    "name_en": "Grenadine Pink",
+    "category": "Red",
+    "hex": "#FF616B",
+    "rgb": {
+      "r": 255,
+      "g": 97,
+      "b": 107
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 62,
+      "y": 58,
+      "k": 0
+    },
+    "lab": {
+      "l": 62.4,
+      "a": 60.7,
+      "b": 26.79
+    },
+    "cluster_id": "CL-064"
+  },
+  {
+    "id": "WADA1-S-009",
+    "swatch_id": "WADA1-S-009",
+    "orig_id": "009",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "浅紅",
+    "name_en": "Eosine Pink",
+    "category": "Red",
+    "hex": "#FF5EC4",
+    "rgb": {
+      "r": 255,
+      "g": 94,
+      "b": 196
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 63,
+      "y": 23,
+      "k": 0
+    },
+    "lab": {
+      "l": 64.37,
+      "a": 70.77,
+      "b": -21.41
+    },
+    "cluster_id": "CL-065"
+  },
+  {
+    "id": "WADA1-S-010",
+    "swatch_id": "WADA1-S-010",
+    "orig_id": "010",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "紅梅色",
+    "name_en": "Spinel Red",
+    "category": "Red",
+    "hex": "#FF4DC9",
+    "rgb": {
+      "r": 255,
+      "g": 77,
+      "b": 201
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 70,
+      "y": 21,
+      "k": 0
+    },
+    "lab": {
+      "l": 62.33,
+      "a": 77.6,
+      "b": -27.37
+    },
+    "cluster_id": "CL-066"
+  },
+  {
+    "id": "WADA1-S-011",
+    "swatch_id": "WADA1-S-011",
+    "orig_id": "011",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "長春色",
+    "name_en": "Old Rose",
+    "category": "Red",
+    "hex": "#D94D99",
+    "rgb": {
+      "r": 217,
+      "g": 77,
+      "b": 153
+    },
+    "cmyk": {
+      "c": 15,
+      "m": 70,
+      "y": 40,
+      "k": 0
+    },
+    "lab": {
+      "l": 54.41,
+      "a": 61.66,
+      "b": -12.26
+    },
+    "cluster_id": "CL-067"
+  },
+  {
+    "id": "WADA1-S-012",
+    "swatch_id": "WADA1-S-012",
+    "orig_id": "012",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Eugenia Red",
+    "category": "Red",
+    "hex": "#ED3D66",
+    "rgb": {
+      "r": 237,
+      "g": 61,
+      "b": 102
+    },
+    "cmyk": {
+      "c": 7,
+      "m": 76,
+      "y": 60,
+      "k": 0
+    },
+    "lab": {
+      "l": 54.35,
+      "a": 68.29,
+      "b": 18.42
+    },
+    "cluster_id": "CL-068"
+  },
+  {
+    "id": "WADA1-S-013",
+    "swatch_id": "WADA1-S-013",
+    "orig_id": "013",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "浅緋",
+    "name_en": "Eugenia Red",
+    "category": "Red",
+    "hex": "#E62E73",
+    "rgb": {
+      "r": 230,
+      "g": 46,
+      "b": 115
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 80,
+      "y": 50,
+      "k": 10
+    },
+    "lab": {
+      "l": 51.86,
+      "a": 71.62,
+      "b": 6.93
+    },
+    "cluster_id": "CL-069"
+  },
+  {
+    "id": "WADA1-S-014",
+    "swatch_id": "WADA1-S-014",
+    "orig_id": "014",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "檜皮色",
+    "name_en": "Raw Sienna",
+    "category": "Red",
+    "hex": "#B85E00",
+    "rgb": {
+      "r": 184,
+      "g": 94,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 18,
+      "m": 58,
+      "y": 100,
+      "k": 12
+    },
+    "lab": {
+      "l": 49.74,
+      "a": 31.68,
+      "b": 58.37
+    },
+    "cluster_id": "CL-070"
+  },
+  {
+    "id": "WADA1-S-015",
+    "swatch_id": "WADA1-S-015",
+    "orig_id": "015",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "柿渋色",
+    "name_en": "Vinaceous Tawny",
+    "category": "Red",
+    "hex": "#C74300",
+    "rgb": {
+      "r": 199,
+      "g": 67,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 17,
+      "m": 72,
+      "y": 100,
+      "k": 6
+    },
+    "lab": {
+      "l": 47.18,
+      "a": 50.4,
+      "b": 58.24
+    },
+    "cluster_id": "CL-071"
+  },
+  {
+    "id": "WADA1-S-016",
+    "swatch_id": "WADA1-S-016",
+    "orig_id": "016",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Jasper Red",
+    "category": "Red",
+    "hex": "#FA2B00",
+    "rgb": {
+      "r": 250,
+      "g": 43,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 2,
+      "m": 83,
+      "y": 100,
+      "k": 0
+    },
+    "lab": {
+      "l": 54.09,
+      "a": 73.5,
+      "b": 66.9
+    },
+    "cluster_id": "CL-072"
+  },
+  {
+    "id": "WADA1-S-017",
+    "swatch_id": "WADA1-S-017",
+    "orig_id": "017",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Spectrum Red",
+    "category": "Red",
+    "hex": "#F20000",
+    "rgb": {
+      "r": 242,
+      "g": 0,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 5,
+      "m": 100,
+      "y": 100,
+      "k": 0
+    },
+    "lab": {
+      "l": 50.55,
+      "a": 76.98,
+      "b": 64.59
+    },
+    "cluster_id": "CL-073"
+  },
+  {
+    "id": "WADA1-S-018",
+    "swatch_id": "WADA1-S-018",
+    "orig_id": "018",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "朱色",
+    "name_en": "Red Orange",
+    "category": "Red",
+    "hex": "#E81900",
+    "rgb": {
+      "r": 232,
+      "g": 25,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 9,
+      "m": 90,
+      "y": 100,
+      "k": 0
+    },
+    "lab": {
+      "l": 49.32,
+      "a": 72.09,
+      "b": 62.87
+    },
+    "cluster_id": "CL-073"
+  },
+  {
+    "id": "WADA1-S-019",
+    "swatch_id": "WADA1-S-019",
+    "orig_id": "019",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "雀茶",
+    "name_en": "Etruscan Red",
+    "category": "Red",
+    "hex": "#D63342",
+    "rgb": {
+      "r": 214,
+      "g": 51,
+      "b": 66
+    },
+    "cmyk": {
+      "c": 16,
+      "m": 80,
+      "y": 74,
+      "k": 0
+    },
+    "lab": {
+      "l": 48.34,
+      "a": 62.74,
+      "b": 31.3
+    },
+    "cluster_id": "CL-074"
+  },
+  {
+    "id": "WADA1-S-020",
+    "swatch_id": "WADA1-S-020",
+    "orig_id": "020",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Burnt Sienna",
+    "category": "Red",
+    "hex": "#A93400",
+    "rgb": {
+      "r": 169,
+      "g": 52,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 22,
+      "m": 76,
+      "y": 100,
+      "k": 15
+    },
+    "lab": {
+      "l": 39.4,
+      "a": 46.15,
+      "b": 51.3
+    },
+    "cluster_id": "CL-075"
+  },
+  {
+    "id": "WADA1-S-021",
+    "swatch_id": "WADA1-S-021",
+    "orig_id": "021",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Ocher Red",
+    "category": "Red",
+    "hex": "#A7374B",
+    "rgb": {
+      "r": 167,
+      "g": 55,
+      "b": 75
+    },
+    "cmyk": {
+      "c": 18,
+      "m": 73,
+      "y": 63,
+      "k": 20
+    },
+    "lab": {
+      "l": 40.34,
+      "a": 47.3,
+      "b": 13.76
+    },
+    "cluster_id": "CL-076"
+  },
+  {
+    "id": "WADA1-S-022",
+    "swatch_id": "WADA1-S-022",
+    "orig_id": "022",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "紅",
+    "name_en": "Scarlet",
+    "category": "Red",
+    "hex": "#D50C42",
+    "rgb": {
+      "r": 213,
+      "g": 12,
+      "b": 66
+    },
+    "cmyk": {
+      "c": 10,
+      "m": 95,
+      "y": 72,
+      "k": 7
+    },
+    "lab": {
+      "l": 45.37,
+      "a": 70.37,
+      "b": 27.61
+    },
+    "cluster_id": "CL-077"
+  },
+  {
+    "id": "WADA1-S-023",
+    "swatch_id": "WADA1-S-023",
+    "orig_id": "023",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "臙脂色",
+    "name_en": "Carmine",
+    "category": "Red",
+    "hex": "#D60036",
+    "rgb": {
+      "r": 214,
+      "g": 0,
+      "b": 54
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 100,
+      "y": 75,
+      "k": 16
+    },
+    "lab": {
+      "l": 45.04,
+      "a": 71.19,
+      "b": 34.55
+    },
+    "cluster_id": "CL-078"
+  },
+  {
+    "id": "WADA1-S-024",
+    "swatch_id": "WADA1-S-024",
+    "orig_id": "024",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Indian Lake",
+    "category": "Red",
+    "hex": "#CC1A97",
+    "rgb": {
+      "r": 204,
+      "g": 26,
+      "b": 151
+    },
+    "cmyk": {
+      "c": 12,
+      "m": 89,
+      "y": 35,
+      "k": 9
+    },
+    "lab": {
+      "l": 46.73,
+      "a": 73.26,
+      "b": -22.99
+    },
+    "cluster_id": "CL-079"
+  },
+  {
+    "id": "WADA1-S-025",
+    "swatch_id": "WADA1-S-025",
+    "orig_id": "025",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "牡丹色",
+    "name_en": "Rosolane Purple",
+    "category": "Red",
+    "hex": "#B219AB",
+    "rgb": {
+      "r": 178,
+      "g": 25,
+      "b": 171
+    },
+    "cmyk": {
+      "c": 30,
+      "m": 90,
+      "y": 33,
+      "k": 0
+    },
+    "lab": {
+      "l": 42.92,
+      "a": 70.86,
+      "b": -41.27
+    },
+    "cluster_id": "CL-080"
+  },
+  {
+    "id": "WADA1-S-026",
+    "swatch_id": "WADA1-S-026",
+    "orig_id": "026",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Pomegranate Purple",
+    "category": "Red",
+    "hex": "#B90078",
+    "rgb": {
+      "r": 185,
+      "g": 0,
+      "b": 120
+    },
+    "cmyk": {
+      "c": 23,
+      "m": 100,
+      "y": 50,
+      "k": 6
+    },
+    "lab": {
+      "l": 40.69,
+      "a": 69.01,
+      "b": -13.6
+    },
+    "cluster_id": "CL-081"
+  },
+  {
+    "id": "WADA1-S-027",
+    "swatch_id": "WADA1-S-027",
+    "orig_id": "027",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "小豆色",
+    "name_en": "Hydrangea Red",
+    "category": "Red",
+    "hex": "#9E194D",
+    "rgb": {
+      "r": 158,
+      "g": 25,
+      "b": 77
+    },
+    "cmyk": {
+      "c": 38,
+      "m": 90,
+      "y": 70,
+      "k": 0
+    },
+    "lab": {
+      "l": 35.01,
+      "a": 55.0,
+      "b": 4.78
+    },
+    "cluster_id": "CL-082"
+  },
+  {
+    "id": "WADA1-S-028",
+    "swatch_id": "WADA1-S-028",
+    "orig_id": "028",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "柿色",
+    "name_en": "Brick Red",
+    "category": "Red",
+    "hex": "#A32100",
+    "rgb": {
+      "r": 163,
+      "g": 33,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 22,
+      "m": 84,
+      "y": 100,
+      "k": 18
+    },
+    "lab": {
+      "l": 35.75,
+      "a": 51.01,
+      "b": 48.91
+    },
+    "cluster_id": "CL-083"
+  },
+  {
+    "id": "WADA1-S-029",
+    "swatch_id": "WADA1-S-029",
+    "orig_id": "029",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "紅色",
+    "name_en": "Carmine Red",
+    "category": "Red",
+    "hex": "#A10B2B",
+    "rgb": {
+      "r": 161,
+      "g": 11,
+      "b": 43
+    },
+    "cmyk": {
+      "c": 25,
+      "m": 95,
+      "y": 80,
+      "k": 16
+    },
+    "lab": {
+      "l": 33.97,
+      "a": 56.34,
+      "b": 25.58
+    },
+    "cluster_id": "CL-084"
+  },
+  {
+    "id": "WADA1-S-030",
+    "swatch_id": "WADA1-S-030",
+    "orig_id": "030",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "紅樺色",
+    "name_en": "Pompeian Red",
+    "category": "Red",
+    "hex": "#A90636",
+    "rgb": {
+      "r": 169,
+      "g": 6,
+      "b": 54
+    },
+    "cmyk": {
+      "c": 18,
+      "m": 97,
+      "y": 74,
+      "k": 19
+    },
+    "lab": {
+      "l": 35.66,
+      "a": 59.55,
+      "b": 21.0
+    },
+    "cluster_id": "CL-085"
+  },
+  {
+    "id": "WADA1-S-031",
+    "swatch_id": "WADA1-S-031",
+    "orig_id": "031",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Red",
+    "category": "Red",
+    "hex": "#A10045",
+    "rgb": {
+      "r": 161,
+      "g": 0,
+      "b": 69
+    },
+    "cmyk": {
+      "c": 30,
+      "m": 100,
+      "y": 70,
+      "k": 10
+    },
+    "lab": {
+      "l": 34.0,
+      "a": 59.24,
+      "b": 8.67
+    },
+    "cluster_id": "CL-082"
+  },
+  {
+    "id": "WADA1-S-032",
+    "swatch_id": "WADA1-S-032",
+    "orig_id": "032",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "鳶茶色",
+    "name_en": "Brown",
+    "category": "Red",
+    "hex": "#6C2B11",
+    "rgb": {
+      "r": 108,
+      "g": 43,
+      "b": 17
+    },
+    "cmyk": {
+      "c": 35,
+      "m": 74,
+      "y": 90,
+      "k": 35
+    },
+    "lab": {
+      "l": 26.61,
+      "a": 27.4,
+      "b": 30.1
+    },
+    "cluster_id": "CL-086"
+  },
+  {
+    "id": "WADA1-S-033",
+    "swatch_id": "WADA1-S-033",
+    "orig_id": "033",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "鳶色",
+    "name_en": "Hay's Russet",
+    "category": "Red",
+    "hex": "#681916",
+    "rgb": {
+      "r": 104,
+      "g": 25,
+      "b": 22
+    },
+    "cmyk": {
+      "c": 37,
+      "m": 85,
+      "y": 87,
+      "k": 35
+    },
+    "lab": {
+      "l": 22.64,
+      "a": 34.73,
+      "b": 22.8
+    },
+    "cluster_id": "CL-087"
+  },
+  {
+    "id": "WADA1-S-034",
+    "swatch_id": "WADA1-S-034",
+    "orig_id": "034",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "紅海老茶",
+    "name_en": "Vandyke Red",
+    "category": "Red",
+    "hex": "#740909",
+    "rgb": {
+      "r": 116,
+      "g": 9,
+      "b": 9
+    },
+    "cmyk": {
+      "c": 32,
+      "m": 95,
+      "y": 95,
+      "k": 33
+    },
+    "lab": {
+      "l": 23.44,
+      "a": 43.04,
+      "b": 31.4
+    },
+    "cluster_id": "CL-088"
+  },
+  {
+    "id": "WADA1-S-035",
+    "swatch_id": "WADA1-S-035",
+    "orig_id": "035",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Pansy Purple",
+    "category": "Red",
+    "hex": "#6F0043",
+    "rgb": {
+      "r": 111,
+      "g": 0,
+      "b": 67
+    },
+    "cmyk": {
+      "c": 34,
+      "m": 100,
+      "y": 60,
+      "k": 34
+    },
+    "lab": {
+      "l": 22.95,
+      "a": 47.23,
+      "b": -7.4
+    },
+    "cluster_id": "CL-089"
+  },
+  {
+    "id": "WADA1-S-036",
+    "swatch_id": "WADA1-S-036",
+    "orig_id": "036",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "海老茶色",
+    "name_en": "Pale Burnt Lake",
+    "category": "Red",
+    "hex": "#730F1F",
+    "rgb": {
+      "r": 115,
+      "g": 15,
+      "b": 31
+    },
+    "cmyk": {
+      "c": 25,
+      "m": 90,
+      "y": 80,
+      "k": 40
+    },
+    "lab": {
+      "l": 23.96,
+      "a": 42.13,
+      "b": 19.0
+    },
+    "cluster_id": "CL-090"
+  },
+  {
+    "id": "WADA1-S-037",
+    "swatch_id": "WADA1-S-037",
+    "orig_id": "037",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "京紫",
+    "name_en": "Violet Red",
+    "category": "Red",
+    "hex": "#3D0079",
+    "rgb": {
+      "r": 61,
+      "g": 0,
+      "b": 121
+    },
+    "cmyk": {
+      "c": 75,
+      "m": 100,
+      "y": 50,
+      "k": 5
+    },
+    "lab": {
+      "l": 17.33,
+      "a": 48.24,
+      "b": -52.82
+    },
+    "cluster_id": "CL-091"
+  },
+  {
+    "id": "WADA1-S-038",
+    "swatch_id": "WADA1-S-038",
+    "orig_id": "038",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "栗皮色",
+    "name_en": "Vistoris Lake",
+    "category": "Red",
+    "hex": "#5C2C45",
+    "rgb": {
+      "r": 92,
+      "g": 44,
+      "b": 69
+    },
+    "cmyk": {
+      "c": 40,
+      "m": 71,
+      "y": 55,
+      "k": 40
+    },
+    "lab": {
+      "l": 25.28,
+      "a": 25.36,
+      "b": -5.61
+    },
+    "cluster_id": "CL-092"
+  },
+  {
+    "id": "WADA1-S-039",
+    "swatch_id": "WADA1-S-039",
+    "orig_id": "039",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "蒸栗色",
+    "name_en": "Sulphur Yellow",
+    "category": "Yellow",
+    "hex": "#F5F5B8",
+    "rgb": {
+      "r": 245,
+      "g": 245,
+      "b": 184
+    },
+    "cmyk": {
+      "c": 4,
+      "m": 4,
+      "y": 28,
+      "k": 0
+    },
+    "lab": {
+      "l": 95.24,
+      "a": -9.44,
+      "b": 29.48
+    },
+    "cluster_id": "CL-093"
+  },
+  {
+    "id": "WADA1-S-040",
+    "swatch_id": "WADA1-S-040",
+    "orig_id": "040",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "淡卵色",
+    "name_en": "Pale Lemon Yellow",
+    "category": "Yellow",
+    "hex": "#FFF59E",
+    "rgb": {
+      "r": 255,
+      "g": 245,
+      "b": 158
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 4,
+      "y": 38,
+      "k": 0
+    },
+    "lab": {
+      "l": 95.6,
+      "a": -8.8,
+      "b": 43.09
+    },
+    "cluster_id": "CL-094"
+  },
+  {
+    "id": "WADA1-S-041",
+    "swatch_id": "WADA1-S-041",
+    "orig_id": "041",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "淡黄蘗",
+    "name_en": "Naples Yellow",
+    "category": "Yellow",
+    "hex": "#FAED8F",
+    "rgb": {
+      "r": 250,
+      "g": 237,
+      "b": 143
+    },
+    "cmyk": {
+      "c": 2,
+      "m": 7,
+      "y": 44,
+      "k": 0
+    },
+    "lab": {
+      "l": 92.96,
+      "a": -8.3,
+      "b": 47.0
+    },
+    "cluster_id": "CL-094"
+  },
+  {
+    "id": "WADA1-S-042",
+    "swatch_id": "WADA1-S-042",
+    "orig_id": "042",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "白茶",
+    "name_en": "Ivory Buff",
+    "category": "Yellow",
+    "hex": "#EBD999",
+    "rgb": {
+      "r": 235,
+      "g": 217,
+      "b": 153
+    },
+    "cmyk": {
+      "c": 8,
+      "m": 15,
+      "y": 40,
+      "k": 0
+    },
+    "lab": {
+      "l": 86.8,
+      "a": -2.96,
+      "b": 33.82
+    },
+    "cluster_id": "CL-095"
+  },
+  {
+    "id": "WADA1-S-043",
+    "swatch_id": "WADA1-S-043",
+    "orig_id": "043",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "肌色",
+    "name_en": "Seashell Pink",
+    "category": "Yellow",
+    "hex": "#FFCFC4",
+    "rgb": {
+      "r": 255,
+      "g": 207,
+      "b": 196
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 19,
+      "y": 23,
+      "k": 0
+    },
+    "lab": {
+      "l": 86.94,
+      "a": 15.29,
+      "b": 11.86
+    },
+    "cluster_id": "CL-096"
+  },
+  {
+    "id": "WADA1-S-044",
+    "swatch_id": "WADA1-S-044",
+    "orig_id": "044",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Light Pinkish Cinnamon",
+    "category": "Yellow",
+    "hex": "#FFBF99",
+    "rgb": {
+      "r": 255,
+      "g": 191,
+      "b": 153
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 25,
+      "y": 40,
+      "k": 0
+    },
+    "lab": {
+      "l": 82.28,
+      "a": 18.28,
+      "b": 28.13
+    },
+    "cluster_id": "CL-097"
+  },
+  {
+    "id": "WADA1-S-045",
+    "swatch_id": "WADA1-S-045",
+    "orig_id": "045",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "砥粉色",
+    "name_en": "Pinkish Cinnamon",
+    "category": "Yellow",
+    "hex": "#F2AD78",
+    "rgb": {
+      "r": 242,
+      "g": 173,
+      "b": 120
+    },
+    "cmyk": {
+      "c": 5,
+      "m": 32,
+      "y": 53,
+      "k": 0
+    },
+    "lab": {
+      "l": 76.15,
+      "a": 19.36,
+      "b": 37.15
+    },
+    "cluster_id": "CL-098"
+  },
+  {
+    "id": "WADA1-S-046",
+    "swatch_id": "WADA1-S-046",
+    "orig_id": "046",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "玉蜀黍色",
+    "name_en": "Cinnamon Buff",
+    "category": "Yellow",
+    "hex": "#FFBF6E",
+    "rgb": {
+      "r": 255,
+      "g": 191,
+      "b": 110
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 25,
+      "y": 57,
+      "k": 0
+    },
+    "lab": {
+      "l": 81.65,
+      "a": 14.33,
+      "b": 49.32
+    },
+    "cluster_id": "CL-099"
+  },
+  {
+    "id": "WADA1-S-047",
+    "swatch_id": "WADA1-S-047",
+    "orig_id": "047",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "卵色",
+    "name_en": "Cream Yellow",
+    "category": "Yellow",
+    "hex": "#FFB852",
+    "rgb": {
+      "r": 255,
+      "g": 184,
+      "b": 82
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 28,
+      "y": 68,
+      "k": 0
+    },
+    "lab": {
+      "l": 79.7,
+      "a": 16.19,
+      "b": 60.21
+    },
+    "cluster_id": "CL-100"
+  },
+  {
+    "id": "WADA1-S-048",
+    "swatch_id": "WADA1-S-048",
+    "orig_id": "048",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "金茶",
+    "name_en": "Golden Yellow",
+    "category": "Yellow",
+    "hex": "#FA9442",
+    "rgb": {
+      "r": 250,
+      "g": 148,
+      "b": 66
+    },
+    "cmyk": {
+      "c": 2,
+      "m": 42,
+      "y": 74,
+      "k": 0
+    },
+    "lab": {
+      "l": 70.8,
+      "a": 32.15,
+      "b": 57.79
+    },
+    "cluster_id": "CL-101"
+  },
+  {
+    "id": "WADA1-S-049",
+    "swatch_id": "WADA1-S-049",
+    "orig_id": "049",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Vinaceous Cinnamon",
+    "category": "Yellow",
+    "hex": "#F59994",
+    "rgb": {
+      "r": 245,
+      "g": 153,
+      "b": 148
+    },
+    "cmyk": {
+      "c": 4,
+      "m": 40,
+      "y": 42,
+      "k": 0
+    },
+    "lab": {
+      "l": 72.45,
+      "a": 33.86,
+      "b": 17.21
+    },
+    "cluster_id": "CL-102"
+  },
+  {
+    "id": "WADA1-S-050",
+    "swatch_id": "WADA1-S-050",
+    "orig_id": "050",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "欸冬色",
+    "name_en": "Ochraceous Salmon",
+    "category": "Yellow",
+    "hex": "#D99E73",
+    "rgb": {
+      "r": 217,
+      "g": 158,
+      "b": 115
+    },
+    "cmyk": {
+      "c": 15,
+      "m": 38,
+      "y": 55,
+      "k": 0
+    },
+    "lab": {
+      "l": 69.79,
+      "a": 16.84,
+      "b": 31.07
+    },
+    "cluster_id": "CL-103"
+  },
+  {
+    "id": "WADA1-S-051",
+    "swatch_id": "WADA1-S-051",
+    "orig_id": "051",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "落葉色",
+    "name_en": "Isabella Color",
+    "category": "Yellow",
+    "hex": "#C3A55C",
+    "rgb": {
+      "r": 195,
+      "g": 165,
+      "b": 92
+    },
+    "cmyk": {
+      "c": 15,
+      "m": 28,
+      "y": 60,
+      "k": 10
+    },
+    "lab": {
+      "l": 68.96,
+      "a": 1.8,
+      "b": 41.58
+    },
+    "cluster_id": "CL-104"
+  },
+  {
+    "id": "WADA1-S-052",
+    "swatch_id": "WADA1-S-052",
+    "orig_id": "052",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Maple",
+    "category": "Yellow",
+    "hex": "#C2975A",
+    "rgb": {
+      "r": 194,
+      "g": 151,
+      "b": 90
+    },
+    "cmyk": {
+      "c": 5,
+      "m": 26,
+      "y": 56,
+      "k": 20
+    },
+    "lab": {
+      "l": 65.23,
+      "a": 8.79,
+      "b": 38.05
+    },
+    "cluster_id": "CL-105"
+  },
+  {
+    "id": "WADA1-S-053",
+    "swatch_id": "WADA1-S-053",
+    "orig_id": "053",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "桑色白茶",
+    "name_en": "Olive Buff",
+    "category": "Yellow",
+    "hex": "#BCD382",
+    "rgb": {
+      "r": 188,
+      "g": 211,
+      "b": 130
+    },
+    "cmyk": {
+      "c": 16,
+      "m": 6,
+      "y": 42,
+      "k": 12
+    },
+    "lab": {
+      "l": 81.23,
+      "a": -20.76,
+      "b": 37.57
+    },
+    "cluster_id": "CL-106"
+  },
+  {
+    "id": "WADA1-S-054",
+    "swatch_id": "WADA1-S-054",
+    "orig_id": "054",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Ecru",
+    "category": "Yellow",
+    "hex": "#C0B490",
+    "rgb": {
+      "r": 192,
+      "g": 180,
+      "b": 144
+    },
+    "cmyk": {
+      "c": 20,
+      "m": 25,
+      "y": 40,
+      "k": 6
+    },
+    "lab": {
+      "l": 73.46,
+      "a": -1.47,
+      "b": 19.94
+    },
+    "cluster_id": "CL-107"
+  },
+  {
+    "id": "WADA1-S-055",
+    "swatch_id": "WADA1-S-055",
+    "orig_id": "055",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "黄色",
+    "name_en": "Yellow",
+    "category": "Yellow",
+    "hex": "#FFFF00",
+    "rgb": {
+      "r": 255,
+      "g": 255,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 0,
+      "y": 100,
+      "k": 0
+    },
+    "lab": {
+      "l": 97.14,
+      "a": -21.55,
+      "b": 94.48
+    },
+    "cluster_id": "CL-108"
+  },
+  {
+    "id": "WADA1-S-056",
+    "swatch_id": "WADA1-S-056",
+    "orig_id": "056",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "金絲雀色",
+    "name_en": "Lemon Yellow",
+    "category": "Yellow",
+    "hex": "#F2FF26",
+    "rgb": {
+      "r": 242,
+      "g": 255,
+      "b": 38
+    },
+    "cmyk": {
+      "c": 5,
+      "m": 0,
+      "y": 85,
+      "k": 0
+    },
+    "lab": {
+      "l": 96.22,
+      "a": -26.38,
+      "b": 89.1
+    },
+    "cluster_id": "CL-109"
+  },
+  {
+    "id": "WADA1-S-057",
+    "swatch_id": "WADA1-S-057",
+    "orig_id": "057",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "鬱金色",
+    "name_en": "Apricot Yellow",
+    "category": "Yellow",
+    "hex": "#FFE600",
+    "rgb": {
+      "r": 255,
+      "g": 230,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 10,
+      "y": 100,
+      "k": 0
+    },
+    "lab": {
+      "l": 90.71,
+      "a": -9.43,
+      "b": 89.82
+    },
+    "cluster_id": "CL-110"
+  },
+  {
+    "id": "WADA1-S-058",
+    "swatch_id": "WADA1-S-058",
+    "orig_id": "058",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Pyrite Yellow",
+    "category": "Yellow",
+    "hex": "#C4BF33",
+    "rgb": {
+      "r": 196,
+      "g": 191,
+      "b": 51
+    },
+    "cmyk": {
+      "c": 23,
+      "m": 25,
+      "y": 80,
+      "k": 0
+    },
+    "lab": {
+      "l": 75.6,
+      "a": -14.0,
+      "b": 66.44
+    },
+    "cluster_id": "CL-111"
+  },
+  {
+    "id": "WADA1-S-059",
+    "swatch_id": "WADA1-S-059",
+    "orig_id": "059",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "油色",
+    "name_en": "Olive Ocher",
+    "category": "Yellow",
+    "hex": "#D1BD19",
+    "rgb": {
+      "r": 209,
+      "g": 189,
+      "b": 25
+    },
+    "cmyk": {
+      "c": 18,
+      "m": 26,
+      "y": 90,
+      "k": 0
+    },
+    "lab": {
+      "l": 76.08,
+      "a": -8.17,
+      "b": 74.23
+    },
+    "cluster_id": "CL-112"
+  },
+  {
+    "id": "WADA1-S-060",
+    "swatch_id": "WADA1-S-060",
+    "orig_id": "060",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "山吹茶",
+    "name_en": "Yellow Ocher",
+    "category": "Yellow",
+    "hex": "#E0B81F",
+    "rgb": {
+      "r": 224,
+      "g": 184,
+      "b": 31
+    },
+    "cmyk": {
+      "c": 12,
+      "m": 28,
+      "y": 88,
+      "k": 0
+    },
+    "lab": {
+      "l": 76.21,
+      "a": 1.08,
+      "b": 73.65
+    },
+    "cluster_id": "CL-113"
+  },
+  {
+    "id": "WADA1-S-061",
+    "swatch_id": "WADA1-S-061",
+    "orig_id": "061",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "山吹色",
+    "name_en": "Orange Yellow",
+    "category": "Yellow",
+    "hex": "#FFAB00",
+    "rgb": {
+      "r": 255,
+      "g": 171,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 33,
+      "y": 100,
+      "k": 0
+    },
+    "lab": {
+      "l": 76.31,
+      "a": 20.8,
+      "b": 79.85
+    },
+    "cluster_id": "CL-114"
+  },
+  {
+    "id": "WADA1-S-062",
+    "swatch_id": "WADA1-S-062",
+    "orig_id": "062",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "柑子色",
+    "name_en": "Yellow Orange",
+    "category": "Yellow",
+    "hex": "#FF8C00",
+    "rgb": {
+      "r": 255,
+      "g": 140,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 45,
+      "y": 100,
+      "k": 0
+    },
+    "lab": {
+      "l": 69.49,
+      "a": 36.83,
+      "b": 75.49
+    },
+    "cluster_id": "CL-115"
+  },
+  {
+    "id": "WADA1-S-063",
+    "swatch_id": "WADA1-S-063",
+    "orig_id": "063",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Apricot Orange",
+    "category": "Yellow",
+    "hex": "#FF7340",
+    "rgb": {
+      "r": 255,
+      "g": 115,
+      "b": 64
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 55,
+      "y": 75,
+      "k": 0
+    },
+    "lab": {
+      "l": 64.88,
+      "a": 50.38,
+      "b": 52.82
+    },
+    "cluster_id": "CL-116"
+  },
+  {
+    "id": "WADA1-S-064",
+    "swatch_id": "WADA1-S-064",
+    "orig_id": "064",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "橙色",
+    "name_en": "Orange",
+    "category": "Yellow",
+    "hex": "#FF5200",
+    "rgb": {
+      "r": 255,
+      "g": 82,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 68,
+      "y": 100,
+      "k": 0
+    },
+    "lab": {
+      "l": 59.25,
+      "a": 63.19,
+      "b": 69.75
+    },
+    "cluster_id": "CL-117"
+  },
+  {
+    "id": "WADA1-S-065",
+    "swatch_id": "WADA1-S-065",
+    "orig_id": "065",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "杏色",
+    "name_en": "Peach Red",
+    "category": "Yellow",
+    "hex": "#FF3319",
+    "rgb": {
+      "r": 255,
+      "g": 51,
+      "b": 25
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 80,
+      "y": 90,
+      "k": 0
+    },
+    "lab": {
+      "l": 55.79,
+      "a": 73.21,
+      "b": 61.73
+    },
+    "cluster_id": "CL-118"
+  },
+  {
+    "id": "WADA1-S-066",
+    "swatch_id": "WADA1-S-066",
+    "orig_id": "066",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "蒲色",
+    "name_en": "English Red",
+    "category": "Yellow",
+    "hex": "#DE4500",
+    "rgb": {
+      "r": 222,
+      "g": 69,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 13,
+      "m": 73,
+      "y": 100,
+      "k": 0
+    },
+    "lab": {
+      "l": 51.6,
+      "a": 57.38,
+      "b": 62.73
+    },
+    "cluster_id": "CL-119"
+  },
+  {
+    "id": "WADA1-S-067",
+    "swatch_id": "WADA1-S-067",
+    "orig_id": "067",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "代赭色",
+    "name_en": "Cinnamon Rufous",
+    "category": "Yellow",
+    "hex": "#C2612C",
+    "rgb": {
+      "r": 194,
+      "g": 97,
+      "b": 44
+    },
+    "cmyk": {
+      "c": 20,
+      "m": 60,
+      "y": 82,
+      "k": 5
+    },
+    "lab": {
+      "l": 52.07,
+      "a": 35.21,
+      "b": 46.41
+    },
+    "cluster_id": "CL-120"
+  },
+  {
+    "id": "WADA1-S-068",
+    "swatch_id": "WADA1-S-068",
+    "orig_id": "068",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "飴色",
+    "name_en": "Orange Rufous",
+    "category": "Yellow",
+    "hex": "#C05200",
+    "rgb": {
+      "r": 192,
+      "g": 82,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 18,
+      "m": 65,
+      "y": 100,
+      "k": 8
+    },
+    "lab": {
+      "l": 48.57,
+      "a": 41.02,
+      "b": 58.33
+    },
+    "cluster_id": "CL-121"
+  },
+  {
+    "id": "WADA1-S-069",
+    "swatch_id": "WADA1-S-069",
+    "orig_id": "069",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "黃蘗色",
+    "name_en": "Sulphine Yellow",
+    "category": "Yellow",
+    "hex": "#BAA600",
+    "rgb": {
+      "r": 186,
+      "g": 166,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 24,
+      "m": 32,
+      "y": 100,
+      "k": 4
+    },
+    "lab": {
+      "l": 67.81,
+      "a": -6.7,
+      "b": 70.59
+    },
+    "cluster_id": "CL-122"
+  },
+  {
+    "id": "WADA1-S-070",
+    "swatch_id": "WADA1-S-070",
+    "orig_id": "070",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "黄茶",
+    "name_en": "Khaki",
+    "category": "Yellow",
+    "hex": "#B68400",
+    "rgb": {
+      "r": 182,
+      "g": 132,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 24,
+      "m": 45,
+      "y": 100,
+      "k": 6
+    },
+    "lab": {
+      "l": 58.46,
+      "a": 9.92,
+      "b": 63.87
+    },
+    "cluster_id": "CL-123"
+  },
+  {
+    "id": "WADA1-S-071",
+    "swatch_id": "WADA1-S-071",
+    "orig_id": "071",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "菜種油色",
+    "name_en": "Citron Yellow",
+    "category": "Yellow",
+    "hex": "#A6D40D",
+    "rgb": {
+      "r": 166,
+      "g": 212,
+      "b": 13
+    },
+    "cmyk": {
+      "c": 35,
+      "m": 17,
+      "y": 95,
+      "k": 0
+    },
+    "lab": {
+      "l": 79.17,
+      "a": -37.58,
+      "b": 77.07
+    },
+    "cluster_id": "CL-124"
+  },
+  {
+    "id": "WADA1-S-072",
+    "swatch_id": "WADA1-S-072",
+    "orig_id": "072",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "青朽葉",
+    "name_en": "Citrine",
+    "category": "Yellow",
+    "hex": "#98A100",
+    "rgb": {
+      "r": 152,
+      "g": 161,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 36,
+      "m": 32,
+      "y": 100,
+      "k": 7
+    },
+    "lab": {
+      "l": 63.48,
+      "a": -19.29,
+      "b": 66.11
+    },
+    "cluster_id": "CL-125"
+  },
+  {
+    "id": "WADA1-S-073",
+    "swatch_id": "WADA1-S-073",
+    "orig_id": "073",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "黄海松茶",
+    "name_en": "Buffy Citrine",
+    "category": "Yellow",
+    "hex": "#888D2A",
+    "rgb": {
+      "r": 136,
+      "g": 141,
+      "b": 42
+    },
+    "cmyk": {
+      "c": 42,
+      "m": 40,
+      "y": 82,
+      "k": 8
+    },
+    "lab": {
+      "l": 56.54,
+      "a": -14.79,
+      "b": 49.59
+    },
+    "cluster_id": "CL-126"
+  },
+  {
+    "id": "WADA1-S-074",
+    "swatch_id": "WADA1-S-074",
+    "orig_id": "074",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "路考茶",
+    "name_en": "Dark Citrine",
+    "category": "Yellow",
+    "hex": "#7E8743",
+    "rgb": {
+      "r": 126,
+      "g": 135,
+      "b": 67
+    },
+    "cmyk": {
+      "c": 38,
+      "m": 34,
+      "y": 67,
+      "k": 20
+    },
+    "lab": {
+      "l": 54.21,
+      "a": -13.99,
+      "b": 35.15
+    },
+    "cluster_id": "CL-127"
+  },
+  {
+    "id": "WADA1-S-075",
+    "swatch_id": "WADA1-S-075",
+    "orig_id": "075",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "利久茶",
+    "name_en": "Light Grayish Olive",
+    "category": "Yellow",
+    "hex": "#76844E",
+    "rgb": {
+      "r": 118,
+      "g": 132,
+      "b": 78
+    },
+    "cmyk": {
+      "c": 43,
+      "m": 36,
+      "y": 62,
+      "k": 19
+    },
+    "lab": {
+      "l": 52.84,
+      "a": -14.49,
+      "b": 27.45
+    },
+    "cluster_id": "CL-128"
+  },
+  {
+    "id": "WADA1-S-076",
+    "swatch_id": "WADA1-S-076",
+    "orig_id": "076",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "鶯色",
+    "name_en": "Kronbergs Green",
+    "category": "Yellow",
+    "hex": "#759243",
+    "rgb": {
+      "r": 117,
+      "g": 146,
+      "b": 67
+    },
+    "cmyk": {
+      "c": 48,
+      "m": 35,
+      "y": 70,
+      "k": 12
+    },
+    "lab": {
+      "l": 56.83,
+      "a": -23.47,
+      "b": 38.11
+    },
+    "cluster_id": "CL-129"
+  },
+  {
+    "id": "WADA1-S-077",
+    "swatch_id": "WADA1-S-077",
+    "orig_id": "077",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "橄欖色",
+    "name_en": "Olive",
+    "category": "Yellow",
+    "hex": "#718600",
+    "rgb": {
+      "r": 113,
+      "g": 134,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 48,
+      "m": 38,
+      "y": 100,
+      "k": 15
+    },
+    "lab": {
+      "l": 52.47,
+      "a": -22.91,
+      "b": 56.58
+    },
+    "cluster_id": "CL-130"
+  },
+  {
+    "id": "WADA1-S-078",
+    "swatch_id": "WADA1-S-078",
+    "orig_id": "078",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Orange Citrine",
+    "category": "Yellow",
+    "hex": "#8C6510",
+    "rgb": {
+      "r": 140,
+      "g": 101,
+      "b": 16
+    },
+    "cmyk": {
+      "c": 28,
+      "m": 48,
+      "y": 92,
+      "k": 24
+    },
+    "lab": {
+      "l": 45.53,
+      "a": 8.34,
+      "b": 48.85
+    },
+    "cluster_id": "CL-131"
+  },
+  {
+    "id": "WADA1-S-079",
+    "swatch_id": "WADA1-S-079",
+    "orig_id": "079",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Sudan Brown",
+    "category": "Yellow",
+    "hex": "#9B5348",
+    "rgb": {
+      "r": 155,
+      "g": 83,
+      "b": 72
+    },
+    "cmyk": {
+      "c": 25,
+      "m": 60,
+      "y": 65,
+      "k": 19
+    },
+    "lab": {
+      "l": 43.69,
+      "a": 28.68,
+      "b": 19.77
+    },
+    "cluster_id": "CL-132"
+  },
+  {
+    "id": "WADA1-S-080",
+    "swatch_id": "WADA1-S-080",
+    "orig_id": "080",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "海松茶",
+    "name_en": "Olive Green",
+    "category": "Yellow",
+    "hex": "#58771E",
+    "rgb": {
+      "r": 88,
+      "g": 119,
+      "b": 30
+    },
+    "cmyk": {
+      "c": 56,
+      "m": 40,
+      "y": 85,
+      "k": 22
+    },
+    "lab": {
+      "l": 46.13,
+      "a": -25.19,
+      "b": 42.8
+    },
+    "cluster_id": "CL-133"
+  },
+  {
+    "id": "WADA1-S-081",
+    "swatch_id": "WADA1-S-081",
+    "orig_id": "081",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Light Brownish Olive",
+    "category": "Yellow",
+    "hex": "#706934",
+    "rgb": {
+      "r": 112,
+      "g": 105,
+      "b": 52
+    },
+    "cmyk": {
+      "c": 42,
+      "m": 46,
+      "y": 73,
+      "k": 24
+    },
+    "lab": {
+      "l": 43.94,
+      "a": -5.08,
+      "b": 30.5
+    },
+    "cluster_id": "CL-134"
+  },
+  {
+    "id": "WADA1-S-082",
+    "swatch_id": "WADA1-S-082",
+    "orig_id": "082",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Deep Grayish Olive",
+    "category": "Yellow",
+    "hex": "#505423",
+    "rgb": {
+      "r": 80,
+      "g": 84,
+      "b": 35
+    },
+    "cmyk": {
+      "c": 50,
+      "m": 48,
+      "y": 78,
+      "k": 37
+    },
+    "lab": {
+      "l": 34.33,
+      "a": -9.55,
+      "b": 27.68
+    },
+    "cluster_id": "CL-135"
+  },
+  {
+    "id": "WADA1-S-083",
+    "swatch_id": "WADA1-S-083",
+    "orig_id": "083",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "媚茶色",
+    "name_en": "Pale Raw Umber",
+    "category": "Yellow",
+    "hex": "#5E4017",
+    "rgb": {
+      "r": 94,
+      "g": 64,
+      "b": 23
+    },
+    "cmyk": {
+      "c": 46,
+      "m": 63,
+      "y": 87,
+      "k": 32
+    },
+    "lab": {
+      "l": 29.69,
+      "a": 8.64,
+      "b": 29.36
+    },
+    "cluster_id": "CL-136"
+  },
+  {
+    "id": "WADA1-S-084",
+    "swatch_id": "WADA1-S-084",
+    "orig_id": "084",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "憲法色",
+    "name_en": "Sepia",
+    "category": "Yellow",
+    "hex": "#503D00",
+    "rgb": {
+      "r": 80,
+      "g": 61,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 48,
+      "m": 60,
+      "y": 100,
+      "k": 40
+    },
+    "lab": {
+      "l": 26.86,
+      "a": 2.33,
+      "b": 36.13
+    },
+    "cluster_id": "CL-137"
+  },
+  {
+    "id": "WADA1-S-085",
+    "swatch_id": "WADA1-S-085",
+    "orig_id": "085",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "赤白橡",
+    "name_en": "Madder Brown",
+    "category": "Yellow",
+    "hex": "#651300",
+    "rgb": {
+      "r": 101,
+      "g": 19,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 36,
+      "m": 88,
+      "y": 100,
+      "k": 38
+    },
+    "lab": {
+      "l": 20.96,
+      "a": 35.27,
+      "b": 31.42
+    },
+    "cluster_id": "CL-138"
+  },
+  {
+    "id": "WADA1-S-086",
+    "swatch_id": "WADA1-S-086",
+    "orig_id": "086",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "煙草色",
+    "name_en": "Mars Brown / Tobacco",
+    "category": "Yellow",
+    "hex": "#522000",
+    "rgb": {
+      "r": 82,
+      "g": 32,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 39,
+      "m": 76,
+      "y": 100,
+      "k": 47
+    },
+    "lab": {
+      "l": 19.34,
+      "a": 21.55,
+      "b": 28.55
+    },
+    "cluster_id": "CL-139"
+  },
+  {
+    "id": "WADA1-S-087",
+    "swatch_id": "WADA1-S-087",
+    "orig_id": "087",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "焦茶色",
+    "name_en": "Vandyke Brown",
+    "category": "Yellow",
+    "hex": "#362304",
+    "rgb": {
+      "r": 54,
+      "g": 35,
+      "b": 4
+    },
+    "cmyk": {
+      "c": 56,
+      "m": 71,
+      "y": 97,
+      "k": 52
+    },
+    "lab": {
+      "l": 15.46,
+      "a": 5.67,
+      "b": 21.12
+    },
+    "cluster_id": "CL-140"
+  },
+  {
+    "id": "WADA1-S-088",
+    "swatch_id": "WADA1-S-088",
+    "orig_id": "088",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "白緑",
+    "name_en": "Turquoise Green",
+    "category": "Green",
+    "hex": "#B5FFC2",
+    "rgb": {
+      "r": 181,
+      "g": 255,
+      "b": 194
+    },
+    "cmyk": {
+      "c": 29,
+      "m": 0,
+      "y": 24,
+      "k": 0
+    },
+    "lab": {
+      "l": 93.98,
+      "a": -34.57,
+      "b": 22.03
+    },
+    "cluster_id": "CL-141"
+  },
+  {
+    "id": "WADA1-S-089",
+    "swatch_id": "WADA1-S-089",
+    "orig_id": "089",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "裏葉色",
+    "name_en": "Glaucous Green",
+    "category": "Green",
+    "hex": "#B2E8C2",
+    "rgb": {
+      "r": 178,
+      "g": 232,
+      "b": 194
+    },
+    "cmyk": {
+      "c": 30,
+      "m": 9,
+      "y": 24,
+      "k": 0
+    },
+    "lab": {
+      "l": 87.52,
+      "a": -24.68,
+      "b": 12.94
+    },
+    "cluster_id": "CL-142"
+  },
+  {
+    "id": "WADA1-S-090",
+    "swatch_id": "WADA1-S-090",
+    "orig_id": "090",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Dark Greenish Glaucous",
+    "category": "Green",
+    "hex": "#B2D9A3",
+    "rgb": {
+      "r": 178,
+      "g": 217,
+      "b": 163
+    },
+    "cmyk": {
+      "c": 30,
+      "m": 15,
+      "y": 36,
+      "k": 0
+    },
+    "lab": {
+      "l": 82.77,
+      "a": -22.7,
+      "b": 22.5
+    },
+    "cluster_id": "CL-143"
+  },
+  {
+    "id": "WADA1-S-091",
+    "swatch_id": "WADA1-S-091",
+    "orig_id": "091",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "若草色",
+    "name_en": "Yellow Green",
+    "category": "Green",
+    "hex": "#A6FF47",
+    "rgb": {
+      "r": 166,
+      "g": 255,
+      "b": 71
+    },
+    "cmyk": {
+      "c": 35,
+      "m": 0,
+      "y": 72,
+      "k": 0
+    },
+    "lab": {
+      "l": 91.72,
+      "a": -53.75,
+      "b": 74.66
+    },
+    "cluster_id": "CL-144"
+  },
+  {
+    "id": "WADA1-S-092",
+    "swatch_id": "WADA1-S-092",
+    "orig_id": "092",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "鶸色",
+    "name_en": "Light Green Yellow",
+    "category": "Green",
+    "hex": "#BDF226",
+    "rgb": {
+      "r": 189,
+      "g": 242,
+      "b": 38
+    },
+    "cmyk": {
+      "c": 26,
+      "m": 5,
+      "y": 85,
+      "k": 0
+    },
+    "lab": {
+      "l": 89.14,
+      "a": -41.42,
+      "b": 81.77
+    },
+    "cluster_id": "CL-145"
+  },
+  {
+    "id": "WADA1-S-093",
+    "swatch_id": "WADA1-S-093",
+    "orig_id": "093",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "鶸萌木",
+    "name_en": "Night Green",
+    "category": "Green",
+    "hex": "#7AFF00",
+    "rgb": {
+      "r": 122,
+      "g": 255,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 52,
+      "m": 0,
+      "y": 100,
+      "k": 0
+    },
+    "lab": {
+      "l": 89.7,
+      "a": -69.44,
+      "b": 85.57
+    },
+    "cluster_id": "CL-146"
+  },
+  {
+    "id": "WADA1-S-094",
+    "swatch_id": "WADA1-S-094",
+    "orig_id": "094",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "苔色",
+    "name_en": "Olive Yellow",
+    "category": "Green",
+    "hex": "#99B233",
+    "rgb": {
+      "r": 153,
+      "g": 178,
+      "b": 51
+    },
+    "cmyk": {
+      "c": 40,
+      "m": 30,
+      "y": 80,
+      "k": 0
+    },
+    "lab": {
+      "l": 68.64,
+      "a": -25.72,
+      "b": 58.6
+    },
+    "cluster_id": "CL-147"
+  },
+  {
+    "id": "WADA1-S-095",
+    "swatch_id": "WADA1-S-095",
+    "orig_id": "095",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Artemisia Green",
+    "category": "Green",
+    "hex": "#65A98F",
+    "rgb": {
+      "r": 101,
+      "g": 169,
+      "b": 143
+    },
+    "cmyk": {
+      "c": 57,
+      "m": 28,
+      "y": 39,
+      "k": 8
+    },
+    "lab": {
+      "l": 64.26,
+      "a": -27.7,
+      "b": 6.69
+    },
+    "cluster_id": "CL-148"
+  },
+  {
+    "id": "WADA1-S-096",
+    "swatch_id": "WADA1-S-096",
+    "orig_id": "096",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Andover Green",
+    "category": "Green",
+    "hex": "#5C8A73",
+    "rgb": {
+      "r": 92,
+      "g": 138,
+      "b": 115
+    },
+    "cmyk": {
+      "c": 60,
+      "m": 40,
+      "y": 50,
+      "k": 10
+    },
+    "lab": {
+      "l": 53.7,
+      "a": -20.95,
+      "b": 7.38
+    },
+    "cluster_id": "CL-149"
+  },
+  {
+    "id": "WADA1-S-097",
+    "swatch_id": "WADA1-S-097",
+    "orig_id": "097",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "松葉色",
+    "name_en": "Rainette Green",
+    "category": "Green",
+    "hex": "#6A9346",
+    "rgb": {
+      "r": 106,
+      "g": 147,
+      "b": 70
+    },
+    "cmyk": {
+      "c": 42,
+      "m": 20,
+      "y": 62,
+      "k": 28
+    },
+    "lab": {
+      "l": 56.46,
+      "a": -27.97,
+      "b": 35.99
+    },
+    "cluster_id": "CL-150"
+  },
+  {
+    "id": "WADA1-S-098",
+    "swatch_id": "WADA1-S-098",
+    "orig_id": "098",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "老緑",
+    "name_en": "Chromium Green",
+    "category": "Green",
+    "hex": "#66AB56",
+    "rgb": {
+      "r": 102,
+      "g": 171,
+      "b": 86
+    },
+    "cmyk": {
+      "c": 50,
+      "m": 16,
+      "y": 58,
+      "k": 20
+    },
+    "lab": {
+      "l": 63.85,
+      "a": -38.5,
+      "b": 36.84
+    },
+    "cluster_id": "CL-151"
+  },
+  {
+    "id": "WADA1-S-099",
+    "swatch_id": "WADA1-S-099",
+    "orig_id": "099",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "木賊色",
+    "name_en": "Pistachio Green",
+    "category": "Green",
+    "hex": "#56AA69",
+    "rgb": {
+      "r": 86,
+      "g": 170,
+      "b": 105
+    },
+    "cmyk": {
+      "c": 64,
+      "m": 29,
+      "y": 56,
+      "k": 6
+    },
+    "lab": {
+      "l": 63.13,
+      "a": -39.97,
+      "b": 25.87
+    },
+    "cluster_id": "CL-152"
+  },
+  {
+    "id": "WADA1-S-100",
+    "swatch_id": "WADA1-S-100",
+    "orig_id": "100",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "若竹色",
+    "name_en": "Sea Green",
+    "category": "Green",
+    "hex": "#33FF7D",
+    "rgb": {
+      "r": 51,
+      "g": 255,
+      "b": 125
+    },
+    "cmyk": {
+      "c": 80,
+      "m": 0,
+      "y": 51,
+      "k": 0
+    },
+    "lab": {
+      "l": 88.78,
+      "a": -74.39,
+      "b": 48.42
+    },
+    "cluster_id": "CL-153"
+  },
+  {
+    "id": "WADA1-S-101",
+    "swatch_id": "WADA1-S-101",
+    "orig_id": "101",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "青竹色",
+    "name_en": "Benzol Green",
+    "category": "Green",
+    "hex": "#00D973",
+    "rgb": {
+      "r": 0,
+      "g": 217,
+      "b": 115
+    },
+    "cmyk": {
+      "c": 100,
+      "m": 15,
+      "y": 55,
+      "k": 0
+    },
+    "lab": {
+      "l": 76.59,
+      "a": -66.8,
+      "b": 37.9
+    },
+    "cluster_id": "CL-154"
+  },
+  {
+    "id": "WADA1-S-102",
+    "swatch_id": "WADA1-S-102",
+    "orig_id": "102",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "老竹色",
+    "name_en": "Light Porcelain Green",
+    "category": "Green",
+    "hex": "#23C17C",
+    "rgb": {
+      "r": 35,
+      "g": 193,
+      "b": 124
+    },
+    "cmyk": {
+      "c": 86,
+      "m": 22,
+      "y": 50,
+      "k": 3
+    },
+    "lab": {
+      "l": 69.43,
+      "a": -54.88,
+      "b": 23.95
+    },
+    "cluster_id": "CL-155"
+  },
+  {
+    "id": "WADA1-S-103",
+    "swatch_id": "WADA1-S-103",
+    "orig_id": "103",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Green",
+    "category": "Green",
+    "hex": "#40C945",
+    "rgb": {
+      "r": 64,
+      "g": 201,
+      "b": 69
+    },
+    "cmyk": {
+      "c": 75,
+      "m": 21,
+      "y": 73,
+      "k": 0
+    },
+    "lab": {
+      "l": 71.75,
+      "a": -61.89,
+      "b": 53.54
+    },
+    "cluster_id": "CL-156"
+  },
+  {
+    "id": "WADA1-S-104",
+    "swatch_id": "WADA1-S-104",
+    "orig_id": "104",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "草色",
+    "name_en": "Dull Viridian Green",
+    "category": "Green",
+    "hex": "#19CC33",
+    "rgb": {
+      "r": 25,
+      "g": 204,
+      "b": 51
+    },
+    "cmyk": {
+      "c": 90,
+      "m": 20,
+      "y": 80,
+      "k": 0
+    },
+    "lab": {
+      "l": 71.98,
+      "a": -69.51,
+      "b": 60.38
+    },
+    "cluster_id": "CL-156"
+  },
+  {
+    "id": "WADA1-S-105",
+    "swatch_id": "WADA1-S-105",
+    "orig_id": "105",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Oil Green",
+    "category": "Green",
+    "hex": "#6EA900",
+    "rgb": {
+      "r": 110,
+      "g": 169,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 53,
+      "m": 28,
+      "y": 100,
+      "k": 8
+    },
+    "lab": {
+      "l": 63.09,
+      "a": -40.46,
+      "b": 64.59
+    },
+    "cluster_id": "CL-157"
+  },
+  {
+    "id": "WADA1-S-106",
+    "swatch_id": "WADA1-S-106",
+    "orig_id": "106",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "常磐色",
+    "name_en": "Diamine Green",
+    "category": "Green",
+    "hex": "#1EB800",
+    "rgb": {
+      "r": 30,
+      "g": 184,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 87,
+      "m": 20,
+      "y": 100,
+      "k": 10
+    },
+    "lab": {
+      "l": 65.4,
+      "a": -65.47,
+      "b": 65.36
+    },
+    "cluster_id": "CL-158"
+  },
+  {
+    "id": "WADA1-S-107",
+    "swatch_id": "WADA1-S-107",
+    "orig_id": "107",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "萌木色",
+    "name_en": "Cossack Green",
+    "category": "Green",
+    "hex": "#328E13",
+    "rgb": {
+      "r": 50,
+      "g": 142,
+      "b": 19
+    },
+    "cmyk": {
+      "c": 76,
+      "m": 32,
+      "y": 91,
+      "k": 18
+    },
+    "lab": {
+      "l": 51.92,
+      "a": -48.3,
+      "b": 51.14
+    },
+    "cluster_id": "CL-159"
+  },
+  {
+    "id": "WADA1-S-108",
+    "swatch_id": "WADA1-S-108",
+    "orig_id": "108",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "海松色",
+    "name_en": "Lincoln Green",
+    "category": "Green",
+    "hex": "#405416",
+    "rgb": {
+      "r": 64,
+      "g": 84,
+      "b": 22
+    },
+    "cmyk": {
+      "c": 60,
+      "m": 48,
+      "y": 86,
+      "k": 37
+    },
+    "lab": {
+      "l": 32.89,
+      "a": -18.19,
+      "b": 32.26
+    },
+    "cluster_id": "CL-160"
+  },
+  {
+    "id": "WADA1-S-109",
+    "swatch_id": "WADA1-S-109",
+    "orig_id": "109",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "藍海松茶",
+    "name_en": "Blackish Olive",
+    "category": "Green",
+    "hex": "#324E2A",
+    "rgb": {
+      "r": 50,
+      "g": 78,
+      "b": 42
+    },
+    "cmyk": {
+      "c": 56,
+      "m": 32,
+      "y": 63,
+      "k": 55
+    },
+    "lab": {
+      "l": 30.14,
+      "a": -18.58,
+      "b": 18.03
+    },
+    "cluster_id": "CL-161"
+  },
+  {
+    "id": "WADA1-S-110",
+    "swatch_id": "WADA1-S-110",
+    "orig_id": "110",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Deep Slate Olive",
+    "category": "Green",
+    "hex": "#172713",
+    "rgb": {
+      "r": 23,
+      "g": 39,
+      "b": 19
+    },
+    "cmyk": {
+      "c": 76,
+      "m": 60,
+      "y": 80,
+      "k": 62
+    },
+    "lab": {
+      "l": 13.71,
+      "a": -11.75,
+      "b": 11.09
+    },
+    "cluster_id": "CL-162"
+  },
+  {
+    "id": "WADA1-S-111",
+    "swatch_id": "WADA1-S-111",
+    "orig_id": "111",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "水色",
+    "name_en": "Nile Blue",
+    "category": "Blue",
+    "hex": "#BFFFE6",
+    "rgb": {
+      "r": 191,
+      "g": 255,
+      "b": 230
+    },
+    "cmyk": {
+      "c": 25,
+      "m": 0,
+      "y": 10,
+      "k": 0
+    },
+    "lab": {
+      "l": 95.29,
+      "a": -24.91,
+      "b": 5.5
+    },
+    "cluster_id": "CL-163"
+  },
+  {
+    "id": "WADA1-S-112",
+    "swatch_id": "WADA1-S-112",
+    "orig_id": "112",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "瓶覗",
+    "name_en": "Pale King's Blue",
+    "category": "Blue",
+    "hex": "#ABF5ED",
+    "rgb": {
+      "r": 171,
+      "g": 245,
+      "b": 237
+    },
+    "cmyk": {
+      "c": 33,
+      "m": 4,
+      "y": 7,
+      "k": 0
+    },
+    "lab": {
+      "l": 91.72,
+      "a": -24.4,
+      "b": -3.46
+    },
+    "cluster_id": "CL-164"
+  },
+  {
+    "id": "WADA1-S-113",
+    "swatch_id": "WADA1-S-113",
+    "orig_id": "113",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "深川鼠",
+    "name_en": "Light Glaucous Blue",
+    "category": "Blue",
+    "hex": "#A6E6DB",
+    "rgb": {
+      "r": 166,
+      "g": 230,
+      "b": 219
+    },
+    "cmyk": {
+      "c": 35,
+      "m": 10,
+      "y": 14,
+      "k": 0
+    },
+    "lab": {
+      "l": 86.9,
+      "a": -22.39,
+      "b": -1.14
+    },
+    "cluster_id": "CL-165"
+  },
+  {
+    "id": "WADA1-S-114",
+    "swatch_id": "WADA1-S-114",
+    "orig_id": "114",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "空色",
+    "name_en": "Salvia Blue",
+    "category": "Blue",
+    "hex": "#96BFE6",
+    "rgb": {
+      "r": 150,
+      "g": 191,
+      "b": 230
+    },
+    "cmyk": {
+      "c": 41,
+      "m": 25,
+      "y": 10,
+      "k": 0
+    },
+    "lab": {
+      "l": 75.73,
+      "a": -4.31,
+      "b": -23.8
+    },
+    "cluster_id": "CL-166"
+  },
+  {
+    "id": "WADA1-S-115",
+    "swatch_id": "WADA1-S-115",
+    "orig_id": "115",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Cobalt Green",
+    "category": "Blue",
+    "hex": "#94FF94",
+    "rgb": {
+      "r": 148,
+      "g": 255,
+      "b": 148
+    },
+    "cmyk": {
+      "c": 42,
+      "m": 0,
+      "y": 42,
+      "k": 0
+    },
+    "lab": {
+      "l": 91.66,
+      "a": -51.7,
+      "b": 41.63
+    },
+    "cluster_id": "CL-167"
+  },
+  {
+    "id": "WADA1-S-116",
+    "swatch_id": "WADA1-S-116",
+    "orig_id": "116",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "淡浅葱",
+    "name_en": "Calamine Blue",
+    "category": "Blue",
+    "hex": "#80FFCC",
+    "rgb": {
+      "r": 128,
+      "g": 255,
+      "b": 204
+    },
+    "cmyk": {
+      "c": 50,
+      "m": 0,
+      "y": 20,
+      "k": 0
+    },
+    "lab": {
+      "l": 91.89,
+      "a": -47.0,
+      "b": 13.64
+    },
+    "cluster_id": "CL-168"
+  },
+  {
+    "id": "WADA1-S-117",
+    "swatch_id": "WADA1-S-117",
+    "orig_id": "117",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "水浅葱",
+    "name_en": "Venice Green",
+    "category": "Blue",
+    "hex": "#6BFFB2",
+    "rgb": {
+      "r": 107,
+      "g": 255,
+      "b": 178
+    },
+    "cmyk": {
+      "c": 58,
+      "m": 0,
+      "y": 30,
+      "k": 0
+    },
+    "lab": {
+      "l": 90.71,
+      "a": -56.74,
+      "b": 25.18
+    },
+    "cluster_id": "CL-169"
+  },
+  {
+    "id": "WADA1-S-118",
+    "swatch_id": "WADA1-S-118",
+    "orig_id": "118",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "花浅葱",
+    "name_en": "Cerulian Blue",
+    "category": "Blue",
+    "hex": "#29BDAD",
+    "rgb": {
+      "r": 41,
+      "g": 189,
+      "b": 173
+    },
+    "cmyk": {
+      "c": 84,
+      "m": 26,
+      "y": 32,
+      "k": 0
+    },
+    "lab": {
+      "l": 69.38,
+      "a": -40.77,
+      "b": -2.66
+    },
+    "cluster_id": "CL-170"
+  },
+  {
+    "id": "WADA1-S-119",
+    "swatch_id": "WADA1-S-119",
+    "orig_id": "119",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "浅葱色",
+    "name_en": "Peacock Blue",
+    "category": "Blue",
+    "hex": "#00CF91",
+    "rgb": {
+      "r": 0,
+      "g": 207,
+      "b": 145
+    },
+    "cmyk": {
+      "c": 100,
+      "m": 19,
+      "y": 43,
+      "k": 0
+    },
+    "lab": {
+      "l": 73.98,
+      "a": -57.45,
+      "b": 18.99
+    },
+    "cluster_id": "CL-171"
+  },
+  {
+    "id": "WADA1-S-120",
+    "swatch_id": "WADA1-S-120",
+    "orig_id": "120",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "納戸鼠",
+    "name_en": "Green Blue",
+    "category": "Blue",
+    "hex": "#2DBC94",
+    "rgb": {
+      "r": 45,
+      "g": 188,
+      "b": 148
+    },
+    "cmyk": {
+      "c": 82,
+      "m": 24,
+      "y": 40,
+      "k": 3
+    },
+    "lab": {
+      "l": 68.5,
+      "a": -46.43,
+      "b": 9.76
+    },
+    "cluster_id": "CL-172"
+  },
+  {
+    "id": "WADA1-S-121",
+    "swatch_id": "WADA1-S-121",
+    "orig_id": "121",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "浅縹",
+    "name_en": "Olympic Blue",
+    "category": "Blue",
+    "hex": "#4F8FE6",
+    "rgb": {
+      "r": 79,
+      "g": 143,
+      "b": 230
+    },
+    "cmyk": {
+      "c": 69,
+      "m": 44,
+      "y": 10,
+      "k": 0
+    },
+    "lab": {
+      "l": 58.99,
+      "a": 6.76,
+      "b": -50.13
+    },
+    "cluster_id": "CL-173"
+  },
+  {
+    "id": "WADA1-S-122",
+    "swatch_id": "WADA1-S-122",
+    "orig_id": "122",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "青色",
+    "name_en": "Blue",
+    "category": "Blue",
+    "hex": "#0D75FF",
+    "rgb": {
+      "r": 13,
+      "g": 117,
+      "b": 255
+    },
+    "cmyk": {
+      "c": 95,
+      "m": 54,
+      "y": 0,
+      "k": 0
+    },
+    "lab": {
+      "l": 51.87,
+      "a": 25.99,
+      "b": -75.54
+    },
+    "cluster_id": "CL-174"
+  },
+  {
+    "id": "WADA1-S-123",
+    "swatch_id": "WADA1-S-123",
+    "orig_id": "123",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "納戸色",
+    "name_en": "Antwarp Blue",
+    "category": "Blue",
+    "hex": "#008AA1",
+    "rgb": {
+      "r": 0,
+      "g": 138,
+      "b": 161
+    },
+    "cmyk": {
+      "c": 100,
+      "m": 40,
+      "y": 30,
+      "k": 10
+    },
+    "lab": {
+      "l": 52.67,
+      "a": -22.72,
+      "b": -21.04
+    },
+    "cluster_id": "CL-175"
+  },
+  {
+    "id": "WADA1-S-124",
+    "swatch_id": "WADA1-S-124",
+    "orig_id": "124",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "活色[勝色]",
+    "name_en": "Helvetia Blue",
+    "category": "Blue",
+    "hex": "#0057BA",
+    "rgb": {
+      "r": 0,
+      "g": 87,
+      "b": 186
+    },
+    "cmyk": {
+      "c": 100,
+      "m": 62,
+      "y": 19,
+      "k": 10
+    },
+    "lab": {
+      "l": 38.48,
+      "a": 17.85,
+      "b": -58.07
+    },
+    "cluster_id": "CL-176"
+  },
+  {
+    "id": "WADA1-S-125",
+    "swatch_id": "WADA1-S-125",
+    "orig_id": "125",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Dark Medici Blue",
+    "category": "Blue",
+    "hex": "#417777",
+    "rgb": {
+      "r": 65,
+      "g": 119,
+      "b": 119
+    },
+    "cmyk": {
+      "c": 70,
+      "m": 45,
+      "y": 45,
+      "k": 15
+    },
+    "lab": {
+      "l": 46.51,
+      "a": -17.87,
+      "b": -5.59
+    },
+    "cluster_id": "CL-177"
+  },
+  {
+    "id": "WADA1-S-126",
+    "swatch_id": "WADA1-S-126",
+    "orig_id": "126",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "海松藍",
+    "name_en": "Dusky Green",
+    "category": "Blue",
+    "hex": "#00592E",
+    "rgb": {
+      "r": 0,
+      "g": 89,
+      "b": 46
+    },
+    "cmyk": {
+      "c": 100,
+      "m": 30,
+      "y": 64,
+      "k": 50
+    },
+    "lab": {
+      "l": 32.57,
+      "a": -34.51,
+      "b": 18.46
+    },
+    "cluster_id": "CL-178"
+  },
+  {
+    "id": "WADA1-S-127",
+    "swatch_id": "WADA1-S-127",
+    "orig_id": "127",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "群青色",
+    "name_en": "Deep Lyons Blue",
+    "category": "Blue",
+    "hex": "#0024CC",
+    "rgb": {
+      "r": 0,
+      "g": 36,
+      "b": 204
+    },
+    "cmyk": {
+      "c": 100,
+      "m": 85,
+      "y": 15,
+      "k": 6
+    },
+    "lab": {
+      "l": 28.43,
+      "a": 55.97,
+      "b": -85.14
+    },
+    "cluster_id": "CL-179"
+  },
+  {
+    "id": "WADA1-S-128",
+    "swatch_id": "WADA1-S-128",
+    "orig_id": "128",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "花色",
+    "name_en": "Violet Blue",
+    "category": "Blue",
+    "hex": "#202D85",
+    "rgb": {
+      "r": 32,
+      "g": 45,
+      "b": 133
+    },
+    "cmyk": {
+      "c": 85,
+      "m": 79,
+      "y": 38,
+      "k": 16
+    },
+    "lab": {
+      "l": 23.26,
+      "a": 27.24,
+      "b": -50.78
+    },
+    "cluster_id": "CL-180"
+  },
+  {
+    "id": "WADA1-S-129",
+    "swatch_id": "WADA1-S-129",
+    "orig_id": "129",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "縹色",
+    "name_en": "Vandar Poel's Blue",
+    "category": "Blue",
+    "hex": "#003E83",
+    "rgb": {
+      "r": 0,
+      "g": 62,
+      "b": 131
+    },
+    "cmyk": {
+      "c": 100,
+      "m": 73,
+      "y": 43,
+      "k": 10
+    },
+    "lab": {
+      "l": 26.97,
+      "a": 11.83,
+      "b": -43.53
+    },
+    "cluster_id": "CL-181"
+  },
+  {
+    "id": "WADA1-S-130",
+    "swatch_id": "WADA1-S-130",
+    "orig_id": "130",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "深縹",
+    "name_en": "Dark Tyrian Blue",
+    "category": "Blue",
+    "hex": "#0D2B52",
+    "rgb": {
+      "r": 13,
+      "g": 43,
+      "b": 82
+    },
+    "cmyk": {
+      "c": 90,
+      "m": 66,
+      "y": 36,
+      "k": 50
+    },
+    "lab": {
+      "l": 17.56,
+      "a": 5.06,
+      "b": -26.98
+    },
+    "cluster_id": "CL-182"
+  },
+  {
+    "id": "WADA1-S-131",
+    "swatch_id": "WADA1-S-131",
+    "orig_id": "131",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "褐色[勝色・搗色]",
+    "name_en": "Dull Violet Black",
+    "category": "Blue",
+    "hex": "#000D4F",
+    "rgb": {
+      "r": 0,
+      "g": 13,
+      "b": 79
+    },
+    "cmyk": {
+      "c": 100,
+      "m": 90,
+      "y": 38,
+      "k": 50
+    },
+    "lab": {
+      "l": 7.7,
+      "a": 24.78,
+      "b": -41.05
+    },
+    "cluster_id": "CL-183"
+  },
+  {
+    "id": "WADA1-S-132",
+    "swatch_id": "WADA1-S-132",
+    "orig_id": "132",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "紺色",
+    "name_en": "Deep Indigo",
+    "category": "Blue",
+    "hex": "#000831",
+    "rgb": {
+      "r": 0,
+      "g": 8,
+      "b": 49
+    },
+    "cmyk": {
+      "c": 100,
+      "m": 92,
+      "y": 52,
+      "k": 60
+    },
+    "lab": {
+      "l": 3.57,
+      "a": 10.87,
+      "b": -26.31
+    },
+    "cluster_id": "CL-184"
+  },
+  {
+    "id": "WADA1-S-133",
+    "swatch_id": "WADA1-S-133",
+    "orig_id": "133",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "鉄色",
+    "name_en": "Deep Slate Green",
+    "category": "Blue",
+    "hex": "#0F261F",
+    "rgb": {
+      "r": 15,
+      "g": 38,
+      "b": 31
+    },
+    "cmyk": {
+      "c": 80,
+      "m": 50,
+      "y": 60,
+      "k": 70
+    },
+    "lab": {
+      "l": 13.15,
+      "a": -11.28,
+      "b": 1.86
+    },
+    "cluster_id": "CL-185"
+  },
+  {
+    "id": "WADA1-S-134",
+    "swatch_id": "WADA1-S-134",
+    "orig_id": "134",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "藤色",
+    "name_en": "Grayish Lavender",
+    "category": "Violet",
+    "hex": "#B8B8FF",
+    "rgb": {
+      "r": 184,
+      "g": 184,
+      "b": 255
+    },
+    "cmyk": {
+      "c": 28,
+      "m": 28,
+      "y": 0,
+      "k": 0
+    },
+    "lab": {
+      "l": 77.1,
+      "a": 15.27,
+      "b": -34.97
+    },
+    "cluster_id": "CL-186"
+  },
+  {
+    "id": "WADA1-S-135",
+    "swatch_id": "WADA1-S-135",
+    "orig_id": "135",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "薄色",
+    "name_en": "Grayish Lavender",
+    "category": "Violet",
+    "hex": "#BFABCC",
+    "rgb": {
+      "r": 191,
+      "g": 171,
+      "b": 204
+    },
+    "cmyk": {
+      "c": 25,
+      "m": 33,
+      "y": 20,
+      "k": 0
+    },
+    "lab": {
+      "l": 72.6,
+      "a": 13.33,
+      "b": -14.11
+    },
+    "cluster_id": "CL-187"
+  },
+  {
+    "id": "WADA1-S-136",
+    "swatch_id": "WADA1-S-136",
+    "orig_id": "136",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "紅藤",
+    "name_en": "Laelia Pink",
+    "category": "Violet",
+    "hex": "#CC85D1",
+    "rgb": {
+      "r": 204,
+      "g": 133,
+      "b": 209
+    },
+    "cmyk": {
+      "c": 20,
+      "m": 48,
+      "y": 18,
+      "k": 0
+    },
+    "lab": {
+      "l": 65.13,
+      "a": 39.39,
+      "b": -28.13
+    },
+    "cluster_id": "CL-188"
+  },
+  {
+    "id": "WADA1-S-137",
+    "swatch_id": "WADA1-S-137",
+    "orig_id": "137",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Lilac",
+    "category": "Violet",
+    "hex": "#B875EB",
+    "rgb": {
+      "r": 184,
+      "g": 117,
+      "b": 235
+    },
+    "cmyk": {
+      "c": 28,
+      "m": 54,
+      "y": 8,
+      "k": 0
+    },
+    "lab": {
+      "l": 60.7,
+      "a": 47.54,
+      "b": -49.71
+    },
+    "cluster_id": "CL-189"
+  },
+  {
+    "id": "WADA1-S-138",
+    "swatch_id": "WADA1-S-138",
+    "orig_id": "138",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Eupatorium Purple",
+    "category": "Violet",
+    "hex": "#BF36E0",
+    "rgb": {
+      "r": 191,
+      "g": 54,
+      "b": 224
+    },
+    "cmyk": {
+      "c": 25,
+      "m": 79,
+      "y": 12,
+      "k": 0
+    },
+    "lab": {
+      "l": 50.8,
+      "a": 74.69,
+      "b": -59.29
+    },
+    "cluster_id": "CL-190"
+  },
+  {
+    "id": "WADA1-S-139",
+    "swatch_id": "WADA1-S-139",
+    "orig_id": "139",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "浅紫",
+    "name_en": "Light Mauve",
+    "category": "Violet",
+    "hex": "#9161F2",
+    "rgb": {
+      "r": 145,
+      "g": 97,
+      "b": 242
+    },
+    "cmyk": {
+      "c": 43,
+      "m": 62,
+      "y": 5,
+      "k": 0
+    },
+    "lab": {
+      "l": 52.93,
+      "a": 50.65,
+      "b": -66.29
+    },
+    "cluster_id": "CL-191"
+  },
+  {
+    "id": "WADA1-S-140",
+    "swatch_id": "WADA1-S-140",
+    "orig_id": "140",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "半色",
+    "name_en": "Aconite Violet",
+    "category": "Violet",
+    "hex": "#9C52F2",
+    "rgb": {
+      "r": 156,
+      "g": 82,
+      "b": 242
+    },
+    "cmyk": {
+      "c": 39,
+      "m": 68,
+      "y": 5,
+      "k": 0
+    },
+    "lab": {
+      "l": 51.28,
+      "a": 60.53,
+      "b": -68.89
+    },
+    "cluster_id": "CL-192"
+  },
+  {
+    "id": "WADA1-S-141",
+    "swatch_id": "WADA1-S-141",
+    "orig_id": "141",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "藤納戸",
+    "name_en": "Dull Blue Violet",
+    "category": "Violet",
+    "hex": "#6E66D4",
+    "rgb": {
+      "r": 110,
+      "g": 102,
+      "b": 212
+    },
+    "cmyk": {
+      "c": 57,
+      "m": 60,
+      "y": 17,
+      "k": 0
+    },
+    "lab": {
+      "l": 48.97,
+      "a": 31.81,
+      "b": -55.91
+    },
+    "cluster_id": "CL-193"
+  },
+  {
+    "id": "WADA1-S-142",
+    "swatch_id": "WADA1-S-142",
+    "orig_id": "142",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "二藍",
+    "name_en": "Dark Soft Violet",
+    "category": "Violet",
+    "hex": "#4D52DE",
+    "rgb": {
+      "r": 77,
+      "g": 82,
+      "b": 222
+    },
+    "cmyk": {
+      "c": 70,
+      "m": 68,
+      "y": 13,
+      "k": 0
+    },
+    "lab": {
+      "l": 42.59,
+      "a": 41.13,
+      "b": -72.06
+    },
+    "cluster_id": "CL-194"
+  },
+  {
+    "id": "WADA1-S-143",
+    "swatch_id": "WADA1-S-143",
+    "orig_id": "143",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "桔梗色",
+    "name_en": "Blue Violet",
+    "category": "Violet",
+    "hex": "#4733FF",
+    "rgb": {
+      "r": 71,
+      "g": 51,
+      "b": 255
+    },
+    "cmyk": {
+      "c": 72,
+      "m": 80,
+      "y": 0,
+      "k": 0
+    },
+    "lab": {
+      "l": 39.45,
+      "a": 67.16,
+      "b": -95.87
+    },
+    "cluster_id": "CL-195"
+  },
+  {
+    "id": "WADA1-S-144",
+    "swatch_id": "WADA1-S-144",
+    "orig_id": "144",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Purple Drab",
+    "category": "Violet",
+    "hex": "#754260",
+    "rgb": {
+      "r": 117,
+      "g": 66,
+      "b": 96
+    },
+    "cmyk": {
+      "c": 38,
+      "m": 65,
+      "y": 49,
+      "k": 26
+    },
+    "lab": {
+      "l": 35.05,
+      "a": 26.51,
+      "b": -8.16
+    },
+    "cluster_id": "CL-196"
+  },
+  {
+    "id": "WADA1-S-145",
+    "swatch_id": "WADA1-S-145",
+    "orig_id": "145",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Deep Violet / Plumbeous",
+    "category": "Violet",
+    "hex": "#5C7287",
+    "rgb": {
+      "r": 92,
+      "g": 114,
+      "b": 135
+    },
+    "cmyk": {
+      "c": 61,
+      "m": 52,
+      "y": 43,
+      "k": 7
+    },
+    "lab": {
+      "l": 47.05,
+      "a": -2.76,
+      "b": -14.14
+    },
+    "cluster_id": "CL-197"
+  },
+  {
+    "id": "WADA1-S-146",
+    "swatch_id": "WADA1-S-146",
+    "orig_id": "146",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "牡丹鼠",
+    "name_en": "Vernonia Purple",
+    "category": "Violet",
+    "hex": "#7E3075",
+    "rgb": {
+      "r": 126,
+      "g": 48,
+      "b": 117
+    },
+    "cmyk": {
+      "c": 42,
+      "m": 78,
+      "y": 46,
+      "k": 15
+    },
+    "lab": {
+      "l": 33.64,
+      "a": 42.82,
+      "b": -23.49
+    },
+    "cluster_id": "CL-198"
+  },
+  {
+    "id": "WADA1-S-147",
+    "swatch_id": "WADA1-S-147",
+    "orig_id": "147",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Dark Slate Purple",
+    "category": "Violet",
+    "hex": "#53225C",
+    "rgb": {
+      "r": 83,
+      "g": 34,
+      "b": 92
+    },
+    "cmyk": {
+      "c": 64,
+      "m": 85,
+      "y": 60,
+      "k": 10
+    },
+    "lab": {
+      "l": 22.85,
+      "a": 32.42,
+      "b": -24.82
+    },
+    "cluster_id": "CL-199"
+  },
+  {
+    "id": "WADA1-S-148",
+    "swatch_id": "WADA1-S-148",
+    "orig_id": "148",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "濃色",
+    "name_en": "Taupe Brown",
+    "category": "Violet",
+    "hex": "#6B2E63",
+    "rgb": {
+      "r": 107,
+      "g": 46,
+      "b": 99
+    },
+    "cmyk": {
+      "c": 30,
+      "m": 70,
+      "y": 35,
+      "k": 40
+    },
+    "lab": {
+      "l": 29.37,
+      "a": 34.8,
+      "b": -18.9
+    },
+    "cluster_id": "CL-200"
+  },
+  {
+    "id": "WADA1-S-149",
+    "swatch_id": "WADA1-S-149",
+    "orig_id": "149",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": null,
+    "name_en": "Violet Carmine",
+    "category": "Violet",
+    "hex": "#531745",
+    "rgb": {
+      "r": 83,
+      "g": 23,
+      "b": 69
+    },
+    "cmyk": {
+      "c": 64,
+      "m": 90,
+      "y": 70,
+      "k": 10
+    },
+    "lab": {
+      "l": 19.56,
+      "a": 33.4,
+      "b": -14.47
+    },
+    "cluster_id": "CL-201"
+  },
+  {
+    "id": "WADA1-S-150",
+    "swatch_id": "WADA1-S-150",
+    "orig_id": "150",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "紫色",
+    "name_en": "Violet",
+    "category": "Violet",
+    "hex": "#2619D1",
+    "rgb": {
+      "r": 38,
+      "g": 25,
+      "b": 209
+    },
+    "cmyk": {
+      "c": 85,
+      "m": 90,
+      "y": 18,
+      "k": 0
+    },
+    "lab": {
+      "l": 28.67,
+      "a": 62.76,
+      "b": -87.63
+    },
+    "cluster_id": "CL-179"
+  },
+  {
+    "id": "WADA1-S-151",
+    "swatch_id": "WADA1-S-151",
+    "orig_id": "151",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "菖蒲色",
+    "name_en": "Red Violet",
+    "category": "Violet",
+    "hex": "#3400A3",
+    "rgb": {
+      "r": 52,
+      "g": 0,
+      "b": 163
+    },
+    "cmyk": {
+      "c": 76,
+      "m": 100,
+      "y": 25,
+      "k": 15
+    },
+    "lab": {
+      "l": 21.48,
+      "a": 57.79,
+      "b": -72.21
+    },
+    "cluster_id": "CL-202"
+  },
+  {
+    "id": "WADA1-S-152",
+    "swatch_id": "WADA1-S-152",
+    "orig_id": "152",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "杜若色",
+    "name_en": "Cotinga Purple",
+    "category": "Violet",
+    "hex": "#340059",
+    "rgb": {
+      "r": 52,
+      "g": 0,
+      "b": 89
+    },
+    "cmyk": {
+      "c": 66,
+      "m": 100,
+      "y": 42,
+      "k": 40
+    },
+    "lab": {
+      "l": 12.3,
+      "a": 39.81,
+      "b": -40.11
+    },
+    "cluster_id": "CL-203"
+  },
+  {
+    "id": "WADA1-S-153",
+    "swatch_id": "WADA1-S-153",
+    "orig_id": "153",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "黒紫",
+    "name_en": "Dusky Madder Violet",
+    "category": "Violet",
+    "hex": "#2D0060",
+    "rgb": {
+      "r": 45,
+      "g": 0,
+      "b": 96
+    },
+    "cmyk": {
+      "c": 75,
+      "m": 100,
+      "y": 46,
+      "k": 30
+    },
+    "lab": {
+      "l": 11.97,
+      "a": 40.76,
+      "b": -45.39
+    },
+    "cluster_id": "CL-203"
+  },
+  {
+    "id": "WADA1-S-154",
+    "swatch_id": "WADA1-S-154",
+    "orig_id": "154",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "白色",
+    "name_en": "White",
+    "category": "Achromatic",
+    "hex": "#FFFFFF",
+    "rgb": {
+      "r": 255,
+      "g": 255,
+      "b": 255
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 0,
+      "y": 0,
+      "k": 0
+    },
+    "lab": {
+      "l": 100.0,
+      "a": -0.0,
+      "b": 0.0
+    },
+    "cluster_id": "CL-001"
+  },
+  {
+    "id": "WADA1-S-155",
+    "swatch_id": "WADA1-S-155",
+    "orig_id": "155",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "銀鼠",
+    "name_en": "Neutral Gray",
+    "category": "Achromatic",
+    "hex": "#B5D1CC",
+    "rgb": {
+      "r": 181,
+      "g": 209,
+      "b": 204
+    },
+    "cmyk": {
+      "c": 29,
+      "m": 18,
+      "y": 20,
+      "k": 0
+    },
+    "lab": {
+      "l": 81.72,
+      "a": -10.3,
+      "b": -0.67
+    },
+    "cluster_id": "CL-204"
+  },
+  {
+    "id": "WADA1-S-156",
+    "swatch_id": "WADA1-S-156",
+    "orig_id": "156",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "鼠色",
+    "name_en": "Mineral Gray",
+    "category": "Achromatic",
+    "hex": "#9FC2B2",
+    "rgb": {
+      "r": 159,
+      "g": 194,
+      "b": 178
+    },
+    "cmyk": {
+      "c": 33,
+      "m": 18,
+      "y": 25,
+      "k": 7
+    },
+    "lab": {
+      "l": 75.56,
+      "a": -14.94,
+      "b": 4.17
+    },
+    "cluster_id": "CL-205"
+  },
+  {
+    "id": "WADA1-S-157",
+    "swatch_id": "WADA1-S-157",
+    "orig_id": "157",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "灰色",
+    "name_en": "Warm Gray",
+    "category": "Achromatic",
+    "hex": "#9CB29E",
+    "rgb": {
+      "r": 156,
+      "g": 178,
+      "b": 158
+    },
+    "cmyk": {
+      "c": 37,
+      "m": 28,
+      "y": 36,
+      "k": 3
+    },
+    "lab": {
+      "l": 70.44,
+      "a": -11.49,
+      "b": 7.68
+    },
+    "cluster_id": "CL-206"
+  },
+  {
+    "id": "WADA1-S-158",
+    "swatch_id": "WADA1-S-158",
+    "orig_id": "158",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "石板色",
+    "name_en": "Slate Color",
+    "category": "Achromatic",
+    "hex": "#1B3644",
+    "rgb": {
+      "r": 27,
+      "g": 54,
+      "b": 68
+    },
+    "cmyk": {
+      "c": 85,
+      "m": 70,
+      "y": 62,
+      "k": 30
+    },
+    "lab": {
+      "l": 21.16,
+      "a": -5.51,
+      "b": -11.84
+    },
+    "cluster_id": "CL-207"
+  },
+  {
+    "id": "WADA1-S-159",
+    "swatch_id": "WADA1-S-159",
+    "orig_id": "159",
+    "source": "wada1",
+    "source_label": "和田三造《配色事典 Vol.1》",
+    "name_zh": null,
+    "name_jp": "黑色",
+    "name_en": "Black",
+    "category": "Achromatic",
+    "hex": "#000000",
+    "rgb": {
+      "r": 0,
+      "g": 0,
+      "b": 0
+    },
+    "cmyk": {
+      "c": 20,
+      "m": 10,
+      "y": 15,
+      "k": 100
+    },
+    "lab": {
+      "l": 0.0,
+      "a": 0.0,
+      "b": 0.0
+    },
+    "cluster_id": "CL-208"
+  }
+]
