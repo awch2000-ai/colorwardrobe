@@ -1,0 +1,25 @@
+{
+  "name": "配色衣櫃 | 東方色彩圖鑑智能衣櫃",
+  "short_name": "配色衣櫃",
+  "description": "結合和田三造《配色事典》與《國之色》多來源圖鑑之智能衣櫃、晨間配搭與網購試襯工具",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF8F5",
+  "theme_color": "#0D2B52",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
