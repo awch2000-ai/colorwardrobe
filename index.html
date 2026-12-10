@@ -2930,22 +2930,74 @@
         return;
       }
 
+      // 1對1 最優二分匹配：確保同一件衣物不會在同一組配色中被重複計算於兩個相近色票
+      function matchDistinctWardrobeToCombo(comboColors, wardrobeItems, threshold = 12.5) {
+        const n = comboColors.length;
+        const candLists = comboColors.map(c => {
+          const list = [];
+          for (const wItem of wardrobeItems) {
+            const d = deltaE(wItem.lab, c.lab);
+            if (d < threshold) list.push({ item: wItem, d });
+          }
+          list.sort((a, b) => a.d - b.d);
+          return list.slice(0, n); // 最多只需保留前 n 名候選即可保證找到全域最優解
+        });
+
+        let bestMatchCount = -1;
+        let bestScore = Infinity;
+        let bestAssignment = new Array(n).fill(null);
+
+        const usedIds = new Set();
+        const usedCats = new Map();
+        const current = new Array(n).fill(null);
+
+        function dfs(idx, matched, score) {
+          if (matched + (n - idx) < bestMatchCount) return; // 剪枝
+          if (idx === n) {
+            if (matched > bestMatchCount || (matched === bestMatchCount && score < bestScore)) {
+              bestMatchCount = matched;
+              bestScore = score;
+              bestAssignment = [...current];
+            }
+            return;
+          }
+
+          // 選項 1：為第 idx 個色位配對一件尚未使用的衣物
+          for (const cand of candLists[idx]) {
+            if (usedIds.has(cand.item.id)) continue;
+            const catCnt = usedCats.get(cand.item.category) || 0;
+            usedIds.add(cand.item.id);
+            usedCats.set(cand.item.category, catCnt + 1);
+            current[idx] = cand.item;
+
+            // 同種類微幅懲罰（優先配出上衣＋下身等不同部位組合）
+            dfs(idx + 1, matched + 1, score + cand.d + (catCnt > 0 ? 4 : 0));
+
+            current[idx] = null;
+            usedIds.delete(cand.item.id);
+            if (catCnt === 0) usedCats.delete(cand.item.category);
+            else usedCats.set(cand.item.category, catCnt);
+          }
+
+          // 選項 2：此色位留空（作為缺件）
+          dfs(idx + 1, matched, score);
+        }
+
+        dfs(0, 0, 0);
+
+        const ownedPairs = [];
+        const missingColors = [];
+        for (let i = 0; i < n; i++) {
+          if (bestAssignment[i]) ownedPairs.push({ color: comboColors[i], item: bestAssignment[i] });
+          else missingColors.push(comboColors[i]);
+        }
+        return { ownedPairs, missingColors };
+      }
+
       const missingMap = new Map();
       for (const combo of getActiveCombinations()) {
         if (combo.color_count < 3) continue;
-        const ownedPairs = [];
-        const missingColors = [];
-
-        for (const c of combo.colors) {
-          let bestItem = null;
-          let minD = Infinity;
-          for (const wItem of items) {
-            const d = deltaE(wItem.lab, c.lab);
-            if (d < minD) { minD = d; bestItem = wItem; }
-          }
-          if (minD < 12.5 && bestItem) ownedPairs.push({ color: c, item: bestItem });
-          else missingColors.push(c);
-        }
+        const { ownedPairs, missingColors } = matchDistinctWardrobeToCombo(combo.colors, items, 12.5);
 
         if (missingColors.length === 1 && ownedPairs.length === combo.color_count - 1) {
           const miss = missingColors[0];
