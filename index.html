@@ -39,11 +39,19 @@
     }
   </script>
   <style>
+    html {
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+    }
     body {
       background-color: #FAF8F5;
       color: #1E1E1E;
       font-family: "Noto Sans TC", Inter, sans-serif;
       -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    .safe-bottom-nav {
+      padding-bottom: max(0.35rem, env(safe-area-inset-bottom));
     }
     .editorial-card {
       background: #FFFFFF;
@@ -93,24 +101,35 @@
     }
   </style>
 </head>
-<body class="min-h-screen flex flex-col pb-20 md:pb-0">
+<body class="min-h-screen flex flex-col pb-24 md:pb-0">
 
   <!-- 頂部導航與全域控制列 -->
   <header class="sticky top-0 z-30 bg-washi/95 backdrop-blur-md border-b border-warm-border">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
-      <!-- 品牌標題 -->
-      <div class="flex items-center gap-3">
-        <div class="w-9 h-9 rounded bg-accent-indigo flex items-center justify-center text-washi font-serif font-bold text-lg tracking-widest shadow-sm">
-          配
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 sm:py-3 space-y-2 md:space-y-0 md:flex md:flex-wrap md:items-center md:justify-between md:gap-3">
+      <!-- 第一列（手機）：品牌圖示與標題 + 右側安裝/設定 -->
+      <div class="flex items-center justify-between gap-2 min-w-0">
+        <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
+          <img src="./icon-192.png" alt="配色衣櫃" class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl shadow-sm shrink-0 object-cover border border-black/5" />
+          <div class="min-w-0">
+            <h1 class="font-serif font-bold text-base sm:text-lg leading-tight tracking-wide text-ink truncate">
+              配色衣櫃 <span class="text-xs font-sans font-normal text-ink-muted ml-1 hidden sm:inline">多來源色彩圖鑑智能衣櫃</span>
+            </h1>
+            <p id="dataset-status" class="text-[10px] sm:text-[11px] text-ink-muted flex items-center gap-1.5 truncate">
+              <span class="inline-block w-2 h-2 rounded-full bg-amber-500 shrink-0"></span>
+              正在載入配色資料庫...
+            </p>
+          </div>
         </div>
-        <div>
-          <h1 class="font-serif font-bold text-lg leading-tight tracking-wide text-ink">
-            配色衣櫃 <span class="text-xs font-sans font-normal text-ink-muted ml-1 hidden sm:inline">多來源色彩圖鑑智能衣櫃</span>
-          </h1>
-          <p id="dataset-status" class="text-[11px] text-ink-muted flex items-center gap-1.5">
-            <span class="inline-block w-2 h-2 rounded-full bg-amber-500"></span>
-            正在載入配色資料庫...
-          </p>
+
+        <!-- 手機端右上角動作按鈕（桌面端隱藏，改由右側列顯示） -->
+        <div class="flex md:hidden items-center gap-1.5 shrink-0">
+          <button id="btn-install-pwa-mobile" class="hidden inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-accent-indigo text-white text-[11px] font-medium shadow-xs" title="安裝至手機桌面">
+            <i data-lucide="download" class="w-3.5 h-3.5"></i>
+            <span>安裝</span>
+          </button>
+          <button id="btn-open-settings-mobile" class="p-2 rounded-lg bg-white border border-warm-border active:bg-warm-surface transition text-ink" title="API 設定與資料庫管理">
+            <i data-lucide="settings" class="w-4 h-4"></i>
+          </button>
         </div>
       </div>
 
@@ -133,17 +152,17 @@
         </button>
       </nav>
 
-      <!-- 全域來源、個人色彩與設定 -->
-      <div class="flex items-center gap-2">
+      <!-- 全域來源、個人色彩與設定（手機端單列可橫滑不佔高度） -->
+      <div class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar pb-0.5 md:pb-0">
         <!-- 動態圖鑑來源篩選 -->
-        <div class="flex items-center bg-white border border-warm-border rounded-lg px-2 py-1 text-xs" title="切換配色圖鑑來源">
-          <select id="global-source" class="bg-transparent font-medium text-ink focus:outline-none cursor-pointer max-w-[130px] sm:max-w-[180px]">
+        <div class="flex items-center bg-white border border-warm-border rounded-lg px-2 py-1.5 md:py-1 text-xs shrink-0" title="切換配色圖鑑來源">
+          <select id="global-source" class="bg-transparent font-medium text-ink focus:outline-none cursor-pointer max-w-[135px] sm:max-w-[180px]">
             <option value="all">全部圖鑑來源</option>
           </select>
         </div>
 
         <!-- 個人膚色基調 -->
-        <div class="flex items-center bg-white border border-warm-border rounded-lg px-2 py-1 text-xs" title="個人色彩基調：影響上衣／外套與下身的色票分配權重">
+        <div class="flex items-center bg-white border border-warm-border rounded-lg px-2 py-1.5 md:py-1 text-xs shrink-0" title="個人色彩基調：影響上衣／外套與下身的色票分配權重">
           <select id="global-undertone" class="bg-transparent font-medium text-ink focus:outline-none cursor-pointer">
             <option value="all">膚色：不限</option>
             <option value="warm">暖調 Warm</option>
@@ -152,7 +171,7 @@
         </div>
 
         <!-- 季節過濾 -->
-        <div class="flex items-center bg-white border border-warm-border rounded-lg px-2 py-1 text-xs" title="全域季節過濾">
+        <div class="flex items-center bg-white border border-warm-border rounded-lg px-2 py-1.5 md:py-1 text-xs shrink-0" title="全域季節過濾">
           <select id="global-season" class="bg-transparent font-medium text-ink focus:outline-none cursor-pointer">
             <option value="all">全季節</option>
             <option value="春">春季</option>
@@ -162,14 +181,14 @@
           </select>
         </div>
 
-        <!-- PWA 安裝按鈕（瀏覽器支援時自動顯示） -->
-        <button id="btn-install-pwa" class="hidden inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-accent-indigo hover:bg-slate-800 text-white text-xs font-medium transition shadow-xs" title="安裝至手機或電腦桌面，支援離線使用">
+        <!-- PWA 安裝按鈕（桌面端） -->
+        <button id="btn-install-pwa" class="hidden md:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-accent-indigo hover:bg-slate-800 text-white text-xs font-medium transition shadow-xs shrink-0" title="安裝至手機或電腦桌面，支援離線使用">
           <i data-lucide="download" class="w-3.5 h-3.5"></i>
-          <span class="hidden sm:inline">安裝 App</span>
+          <span>安裝 App</span>
         </button>
 
-        <!-- 設定與備份按鈕 -->
-        <button id="btn-open-settings" class="p-2 rounded-lg bg-white border border-warm-border hover:bg-warm-surface transition text-ink" title="API 設定與資料庫管理">
+        <!-- 設定與備份按鈕（桌面端） -->
+        <button id="btn-open-settings" class="hidden md:inline-flex p-2 rounded-lg bg-white border border-warm-border hover:bg-warm-surface transition text-ink shrink-0" title="API 設定與資料庫管理">
           <i data-lucide="settings" class="w-4 h-4"></i>
         </button>
       </div>
@@ -199,7 +218,7 @@
   </header>
 
   <!-- 主內容區 -->
-  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6">
+  <main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-4 sm:py-6">
 
     <!-- ==================== 模組 1：我的衣櫃 ==================== -->
     <section id="tab-wardrobe" class="tab-panel space-y-6">
@@ -431,14 +450,14 @@
     <section id="tab-quickpick" class="tab-panel hidden space-y-5">
       <!-- 子分頁切換列 -->
       <div class="flex flex-wrap items-center justify-between gap-3">
-        <div class="inline-flex bg-white p-1 rounded-xl border border-warm-border shadow-xs text-xs sm:text-sm">
-          <button data-qsub="match" class="qsub-btn px-3.5 py-2 rounded-lg font-medium transition flex items-center gap-1.5">
+        <div class="flex w-full sm:w-auto overflow-x-auto no-scrollbar bg-white p-1 rounded-xl border border-warm-border shadow-xs text-xs sm:text-sm">
+          <button data-qsub="match" class="qsub-btn shrink-0 whitespace-nowrap px-3 sm:px-3.5 py-2 rounded-lg font-medium transition flex items-center gap-1.5">
             <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>今日配搭
           </button>
-          <button data-qsub="ootd" class="qsub-btn px-3.5 py-2 rounded-lg font-medium transition flex items-center gap-1.5">
+          <button data-qsub="ootd" class="qsub-btn shrink-0 whitespace-nowrap px-3 sm:px-3.5 py-2 rounded-lg font-medium transition flex items-center gap-1.5">
             <i data-lucide="calendar-heart" class="w-3.5 h-3.5"></i>收藏與 OOTD 日誌
           </button>
-          <button data-qsub="capsule" class="qsub-btn px-3.5 py-2 rounded-lg font-medium transition flex items-center gap-1.5">
+          <button data-qsub="capsule" class="qsub-btn shrink-0 whitespace-nowrap px-3 sm:px-3.5 py-2 rounded-lg font-medium transition flex items-center gap-1.5">
             <i data-lucide="luggage" class="w-3.5 h-3.5"></i>旅行膠囊執衫
           </button>
         </div>
@@ -486,14 +505,14 @@
 
         <div id="quickpick-results-wrapper" class="hidden space-y-4">
           <div class="flex flex-wrap items-center justify-between gap-3">
-            <div class="inline-flex bg-white p-1 rounded-xl border border-warm-border shadow-sm text-xs sm:text-sm">
-              <button data-style="harmonious" class="style-tab-btn px-4 py-2 rounded-lg font-medium transition">
+            <div class="flex w-full sm:w-auto overflow-x-auto no-scrollbar bg-white p-1 rounded-xl border border-warm-border shadow-sm text-xs sm:text-sm">
+              <button data-style="harmonious" class="style-tab-btn shrink-0 whitespace-nowrap flex-1 sm:flex-none px-3 sm:px-4 py-2 rounded-lg font-medium transition">
                 穩重同色調 <span class="style-count ml-1 text-[11px] opacity-70"></span>
               </button>
-              <button data-style="soft" class="style-tab-btn px-4 py-2 rounded-lg font-medium transition">
+              <button data-style="soft" class="style-tab-btn shrink-0 whitespace-nowrap flex-1 sm:flex-none px-3 sm:px-4 py-2 rounded-lg font-medium transition">
                 溫柔鄰近色 <span class="style-count ml-1 text-[11px] opacity-70"></span>
               </button>
-              <button data-style="bold" class="style-tab-btn px-4 py-2 rounded-lg font-medium transition">
+              <button data-style="bold" class="style-tab-btn shrink-0 whitespace-nowrap flex-1 sm:flex-none px-3 sm:px-4 py-2 rounded-lg font-medium transition">
                 大膽異色調 <span class="style-count ml-1 text-[11px] opacity-70"></span>
               </button>
             </div>
@@ -638,7 +657,7 @@
     <section id="tab-tryon" class="tab-panel hidden space-y-6">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
 
-        <!-- 左欄：貼上／上傳淘寶或 UNIQLO 截圖 -->
+        <!-- 左欄：貼上／上傳拼多多或淘寶截圖 -->
         <div class="lg:col-span-5 editorial-card rounded-xl p-5 space-y-4">
           <div class="flex items-center justify-between gap-2 border-b border-warm-border pb-3">
             <div>
@@ -646,7 +665,7 @@
                 <i data-lucide="shopping-bag" class="w-4 h-4 text-accent-vermilion"></i>
                 網購試襯雷達（買前試襯）
               </h2>
-              <p class="text-xs text-ink-muted">在淘寶／UNIQLO 截圖後直接 Ctrl+V 貼上，即睇同衣櫃夾唔夾</p>
+              <p class="text-xs text-ink-muted">在拼多多／淘寶截圖後直接 Ctrl+V 貼上或選圖，即睇同衣櫃夾唔夾</p>
             </div>
             <button type="button" id="btn-tryon-ai" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-accent-indigo hover:bg-slate-800 text-white text-xs font-medium transition shadow-sm shrink-0" title="使用 Gemini AI 分析呢件網購單品同你衣櫃嘅配搭效果">
               <i data-lucide="wand-2" class="w-3.5 h-3.5"></i>
@@ -662,7 +681,7 @@
               </div>
               <div class="space-y-1">
                 <p class="text-sm font-medium text-ink">直接 <kbd class="px-1.5 py-0.5 text-[11px] font-mono bg-white border border-warm-border rounded">Ctrl+V</kbd> 貼上商品截圖</p>
-                <p class="text-xs text-ink-muted">支援淘寶、UNIQLO、GU、ZARA 商品圖，或拖放／從相簿選取</p>
+                <p class="text-xs text-ink-muted">支援拼多多、淘寶、天貓等商品截圖，或拖放／從相簿選取</p>
               </div>
               <div class="flex flex-wrap items-center justify-center gap-2 pt-1">
                 <button type="button" id="btn-tryon-paste" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-ink hover:bg-neutral-800 text-white text-xs font-medium transition shadow-xs">
@@ -729,7 +748,7 @@
               </div>
               <div>
                 <label class="block text-[11px] text-ink-muted mb-1">備註名稱（選填）</label>
-                <input type="text" id="tryon-name" placeholder="例如：UNIQLO 針織開衫" class="w-full px-2.5 py-1.5 text-xs bg-white border border-warm-border rounded-lg focus:outline-none" />
+                <input type="text" id="tryon-name" placeholder="例如：拼多多 針織開衫" class="w-full px-2.5 py-1.5 text-xs bg-white border border-warm-border rounded-lg focus:outline-none" />
               </div>
             </div>
 
@@ -798,14 +817,14 @@
     <!-- ==================== 模組 5：多來源配色圖鑑・色票百科・數碼測色布 ==================== -->
     <section id="tab-dictionary" class="tab-panel hidden space-y-5">
       <!-- 子分頁切換 -->
-      <div class="inline-flex bg-white p-1 rounded-xl border border-warm-border shadow-xs text-xs sm:text-sm">
-        <button data-dsub="combos" class="dsub-btn px-3.5 py-2 rounded-lg font-medium transition flex items-center gap-1.5">
+      <div class="flex w-full sm:w-auto overflow-x-auto no-scrollbar bg-white p-1 rounded-xl border border-warm-border shadow-xs text-xs sm:text-sm">
+        <button data-dsub="combos" class="dsub-btn shrink-0 whitespace-nowrap flex-1 sm:flex-none justify-center px-3 sm:px-3.5 py-2 rounded-lg font-medium transition flex items-center gap-1.5">
           <i data-lucide="book-open" class="w-3.5 h-3.5"></i>配色方案
         </button>
-        <button data-dsub="swatches" class="dsub-btn px-3.5 py-2 rounded-lg font-medium transition flex items-center gap-1.5">
+        <button data-dsub="swatches" class="dsub-btn shrink-0 whitespace-nowrap flex-1 sm:flex-none justify-center px-3 sm:px-3.5 py-2 rounded-lg font-medium transition flex items-center gap-1.5">
           <i data-lucide="palette" class="w-3.5 h-3.5"></i>獨立色票百科
         </button>
-        <button data-dsub="draping" class="dsub-btn px-3.5 py-2 rounded-lg font-medium transition flex items-center gap-1.5">
+        <button data-dsub="draping" class="dsub-btn shrink-0 whitespace-nowrap flex-1 sm:flex-none justify-center px-3 sm:px-3.5 py-2 rounded-lg font-medium transition flex items-center gap-1.5">
           <i data-lucide="scan-face" class="w-3.5 h-3.5"></i>數碼測色布
         </button>
       </div>
@@ -814,9 +833,9 @@
       <div id="dpanel-combos" class="space-y-5">
         <div class="editorial-card rounded-xl p-4 flex flex-wrap items-center justify-between gap-3">
           <div class="flex flex-wrap items-center gap-2">
-            <div class="relative">
+            <div class="relative w-full sm:w-auto">
               <i data-lucide="search" class="w-4 h-4 text-ink-muted absolute left-3 top-1/2 -translate-y-1/2"></i>
-              <input type="text" id="dict-search" placeholder="搜尋名稱、簡介、色名或編號..." class="pl-9 pr-3 py-1.5 text-xs bg-washi border border-warm-border rounded-lg focus:outline-none focus:border-ink w-56" />
+              <input type="text" id="dict-search" placeholder="搜尋名稱、簡介、色名或編號..." class="pl-9 pr-3 py-2 sm:py-1.5 text-xs bg-washi border border-warm-border rounded-lg focus:outline-none focus:border-ink w-full sm:w-56" />
             </div>
             <select id="dict-filter-source" class="text-xs bg-washi border border-warm-border rounded-lg px-2.5 py-1.5 focus:outline-none">
               <option value="all">全部圖鑑來源</option>
@@ -852,9 +871,9 @@
       <div id="dpanel-swatches" class="hidden space-y-5">
         <div class="editorial-card rounded-xl p-4 flex flex-wrap items-center justify-between gap-3">
           <div class="flex flex-wrap items-center gap-2">
-            <div class="relative">
+            <div class="relative w-full sm:w-auto">
               <i data-lucide="search" class="w-4 h-4 text-ink-muted absolute left-3 top-1/2 -translate-y-1/2"></i>
-              <input type="text" id="swatch-search" placeholder="搜尋色名（如：深縹、天青、#HEX）..." class="pl-9 pr-3 py-1.5 text-xs bg-washi border border-warm-border rounded-lg focus:outline-none focus:border-ink w-56" />
+              <input type="text" id="swatch-search" placeholder="搜尋色名（如：深縹、天青、#HEX）..." class="pl-9 pr-3 py-2 sm:py-1.5 text-xs bg-washi border border-warm-border rounded-lg focus:outline-none focus:border-ink w-full sm:w-56" />
             </div>
             <select id="swatch-filter-cat" class="text-xs bg-washi border border-warm-border rounded-lg px-2.5 py-1.5 focus:outline-none">
               <option value="all">全部色系</option>
@@ -969,20 +988,20 @@
   </main>
 
   <!-- 手機端底部導航列 -->
-  <nav class="md:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 backdrop-blur-md border-t border-warm-border grid grid-cols-5 text-[10px]">
-    <button data-tab="wardrobe" class="mobile-nav-btn py-2.5 flex flex-col items-center gap-1 text-ink-muted">
+  <nav class="md:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 backdrop-blur-md border-t border-warm-border grid grid-cols-5 text-[10px] safe-bottom-nav shadow-[0_-2px_10px_rgba(0,0,0,0.04)]">
+    <button data-tab="wardrobe" class="mobile-nav-btn py-2.5 min-h-[54px] flex flex-col items-center justify-center gap-1 text-ink-muted active:bg-warm-surface/60 transition">
       <i data-lucide="shirt" class="w-4 h-4"></i><span>衣櫃</span>
     </button>
-    <button data-tab="quickpick" class="mobile-nav-btn py-2.5 flex flex-col items-center gap-1 text-ink-muted">
+    <button data-tab="quickpick" class="mobile-nav-btn py-2.5 min-h-[54px] flex flex-col items-center justify-center gap-1 text-ink-muted active:bg-warm-surface/60 transition">
       <i data-lucide="sparkles" class="w-4 h-4"></i><span>配搭</span>
     </button>
-    <button data-tab="tryon" class="mobile-nav-btn py-2.5 flex flex-col items-center gap-1 text-ink-muted">
+    <button data-tab="tryon" class="mobile-nav-btn py-2.5 min-h-[54px] flex flex-col items-center justify-center gap-1 text-ink-muted active:bg-warm-surface/60 transition">
       <i data-lucide="shopping-bag" class="w-4 h-4"></i><span>網購試襯</span>
     </button>
-    <button data-tab="radar" class="mobile-nav-btn py-2.5 flex flex-col items-center gap-1 text-ink-muted">
+    <button data-tab="radar" class="mobile-nav-btn py-2.5 min-h-[54px] flex flex-col items-center justify-center gap-1 text-ink-muted active:bg-warm-surface/60 transition">
       <i data-lucide="radar" class="w-4 h-4"></i><span>雷達</span>
     </button>
-    <button data-tab="dictionary" class="mobile-nav-btn py-2.5 flex flex-col items-center gap-1 text-ink-muted">
+    <button data-tab="dictionary" class="mobile-nav-btn py-2.5 min-h-[54px] flex flex-col items-center justify-center gap-1 text-ink-muted active:bg-warm-surface/60 transition">
       <i data-lucide="book-open" class="w-4 h-4"></i><span>圖鑑</span>
     </button>
   </nav>
@@ -1023,8 +1042,8 @@
   </div>
 
   <!-- ==================== 彈窗：設定、Gemini API Key 與多來源資料庫管理 ==================== -->
-  <div id="settings-modal" class="fixed inset-0 z-50 hidden bg-black/40 backdrop-blur-xs flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl border border-warm-border max-w-lg w-full p-6 space-y-5 shadow-xl max-h-[90vh] overflow-y-auto">
+  <div id="settings-modal" class="fixed inset-0 z-50 hidden bg-black/40 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-white rounded-t-2xl sm:rounded-2xl border border-warm-border max-w-lg w-full p-5 sm:p-6 space-y-5 shadow-xl max-h-[88vh] overflow-y-auto">
       <div class="flex items-center justify-between border-b border-warm-border pb-3">
         <h3 class="font-serif font-bold text-base">系統設定與多來源資料庫管理</h3>
         <button id="btn-close-settings" class="p-1 rounded hover:bg-warm-surface text-ink-muted">
@@ -1098,8 +1117,8 @@
   </div>
 
   <!-- ==================== 彈窗：逛街購物色卡（Shopping Swatch Card） ==================== -->
-  <div id="shopping-card-modal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
-    <div class="bg-washi rounded-2xl border border-warm-border max-w-md w-full overflow-hidden shadow-2xl">
+  <div id="shopping-card-modal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-washi rounded-t-2xl sm:rounded-2xl border border-warm-border max-w-md w-full overflow-hidden shadow-2xl max-h-[92vh] flex flex-col">
       <div id="sc-hero" class="h-56 w-full relative flex flex-col justify-between p-5">
         <div class="flex justify-between items-start">
           <span id="sc-source-pill" class="px-2.5 py-1 rounded-full bg-white/85 backdrop-blur text-[11px] font-medium text-ink shadow-xs">SHOPPING SWATCH CARD</span>
@@ -1123,33 +1142,29 @@
         <p id="sc-advice" class="text-sm leading-relaxed text-ink"></p>
         <div id="sc-owned-preview" class="flex flex-wrap gap-2"></div>
 
-        <!-- 網購一鍵導購區（UNIQLO / 淘寶 / Google） -->
+        <!-- 網購一鍵導購區（拼多多 PDD / 淘寶） -->
         <div class="rounded-xl bg-white border border-warm-border p-3.5 space-y-2.5">
           <div class="flex items-center justify-between gap-2">
             <span class="text-xs font-bold text-ink flex items-center gap-1.5">
               <i data-lucide="search" class="w-3.5 h-3.5 text-accent-vermilion"></i>
-              一鍵去網購搵相似款
+              一鍵去拼多多／淘寶搵相似款
             </span>
             <button type="button" id="btn-sc-ai-keywords" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-accent-indigo hover:bg-slate-800 text-white text-[11px] font-medium transition">
               <i data-lucide="wand-2" class="w-3 h-3"></i>
               AI 生成精準關鍵字
             </button>
           </div>
-          <input type="text" id="sc-search-input" class="w-full px-3 py-1.5 text-xs bg-washi border border-warm-border rounded-lg focus:outline-none focus:border-ink" placeholder="輸入或點選下方搜尋關鍵字..." />
+          <input type="text" id="sc-search-input" class="w-full px-3 py-2 sm:py-1.5 text-xs bg-washi border border-warm-border rounded-lg focus:outline-none focus:border-ink" placeholder="輸入或點選下方搜尋關鍵字..." />
           <div id="sc-keyword-chips" class="flex flex-wrap gap-1.5"></div>
           <p id="sc-ai-reason" class="hidden text-[11px] text-accent-indigo bg-indigo-50/70 rounded-md px-2.5 py-1.5 leading-relaxed"></p>
-          <div class="grid grid-cols-3 gap-2 pt-1">
-            <button type="button" onclick="launchShopFromModal('uniqlo')" class="py-2 px-2 rounded-lg bg-red-600 hover:bg-red-700 text-white text-[11px] font-medium transition flex items-center justify-center gap-1">
-              <span>UNIQLO</span>
-              <i data-lucide="external-link" class="w-3 h-3"></i>
+          <div class="grid grid-cols-2 gap-2.5 pt-1">
+            <button type="button" onclick="launchShopFromModal('pdd')" class="py-2.5 px-3 rounded-lg bg-red-600 hover:bg-red-700 text-white text-xs font-medium transition flex items-center justify-center gap-1.5 shadow-xs">
+              <span>拼多多 PDD</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
             </button>
-            <button type="button" onclick="launchShopFromModal('taobao')" class="py-2 px-2 rounded-lg bg-orange-500 hover:bg-orange-600 text-white text-[11px] font-medium transition flex items-center justify-center gap-1">
-              <span>淘寶</span>
-              <i data-lucide="external-link" class="w-3 h-3"></i>
-            </button>
-            <button type="button" onclick="launchShopFromModal('google')" class="py-2 px-2 rounded-lg bg-slate-800 hover:bg-slate-900 text-white text-[11px] font-medium transition flex items-center justify-center gap-1">
-              <span>Google 搵款</span>
-              <i data-lucide="external-link" class="w-3 h-3"></i>
+            <button type="button" onclick="launchShopFromModal('taobao')" class="py-2.5 px-3 rounded-lg bg-orange-500 hover:bg-orange-600 text-white text-xs font-medium transition flex items-center justify-center gap-1.5 shadow-xs">
+              <span>淘寶 Taobao</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
             </button>
           </div>
         </div>
@@ -1168,8 +1183,8 @@
   </div>
 
   <!-- ==================== 彈窗：雜誌風穿搭平鋪圖（IG Story / WhatsApp 分享卡） ==================== -->
-  <div id="magazine-modal" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-xs flex items-center justify-center p-4">
-    <div class="bg-washi rounded-2xl border border-warm-border max-w-md w-full overflow-hidden shadow-2xl flex flex-col max-h-[92vh]">
+  <div id="magazine-modal" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-washi rounded-t-2xl sm:rounded-2xl border border-warm-border max-w-md w-full overflow-hidden shadow-2xl flex flex-col max-h-[92vh]">
       <div class="px-4 py-3 border-b border-warm-border flex items-center justify-between bg-white">
         <h3 class="font-serif font-bold text-sm flex items-center gap-2">
           <i data-lucide="image" class="w-4 h-4 text-accent-vermilion"></i>
@@ -1196,7 +1211,7 @@
   </div>
 
   <!-- Toast 通知 -->
-  <div id="toast" class="fixed bottom-20 md:bottom-6 right-4 z-50 hidden bg-ink text-white text-xs px-4 py-2.5 rounded-lg shadow-lg transition"></div>
+  <div id="toast" class="fixed bottom-24 md:bottom-6 left-4 right-4 sm:left-auto sm:right-4 z-50 hidden bg-ink text-white text-xs text-center sm:text-left px-4 py-2.5 rounded-lg shadow-lg transition"></div>
 
   <script>
     // =========================================================================
@@ -1821,8 +1836,10 @@
             const dirParts = [...pathParts];
             if (dirParts.length && dirParts[dirParts.length - 1].includes('.')) dirParts.pop();
 
+            const repoName = CUSTOM_REPO.split('/')[1] || '';
+            const customDirParts = (dirParts[0] === repoName) ? dirParts.slice(1) : dirParts;
             const apiCandidates = [
-              `https://api.github.com/repos/${CUSTOM_REPO}/contents/${dirParts.join('/')}`
+              `https://api.github.com/repos/${CUSTOM_REPO}/contents/${customDirParts.join('/')}`
             ];
 
             if (location.hostname.endsWith('.github.io')) {
@@ -2423,7 +2440,7 @@
               <div class="absolute top-2 left-2 px-2 py-0.5 rounded bg-white/90 backdrop-blur text-[10px] font-medium text-ink shadow-xs">
                 ${item.category}
               </div>
-              <button onclick="deleteGarment('${item.id}')" class="absolute top-2 right-2 p-1.5 rounded-full bg-white/90 text-ink-muted hover:text-red-700 opacity-0 group-hover:opacity-100 transition shadow-xs" title="刪除">
+              <button onclick="deleteGarment('${item.id}')" class="absolute top-2 right-2 p-1.5 rounded-full bg-white/90 text-ink-muted hover:text-red-700 opacity-90 sm:opacity-0 sm:group-hover:opacity-100 transition shadow-xs" title="刪除">
                 <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
               </button>
               <button onclick="jumpToQuickPick('${item.id}')" class="absolute bottom-2 right-2 px-2.5 py-1 rounded-md bg-ink/90 hover:bg-ink text-white text-[10px] font-medium opacity-90 group-hover:opacity-100 transition flex items-center gap-1 shadow-sm">
@@ -2835,7 +2852,7 @@
                   ${sample.ownedPairs.map(p => `<img src="${p.item.image}" title="${p.item.name}" class="w-8 h-8 rounded-full border-2 border-white object-cover shadow-xs" />`).join('')}
                 </div>
                 <div class="flex items-center gap-1.5">
-                  <button onclick="quickShopRadar(${idx}, 'uniqlo')" class="px-2 py-1 rounded bg-red-50 hover:bg-red-600 text-red-700 hover:text-white border border-red-200 text-[10px] font-medium transition" title="直接於 UNIQLO HK 搜尋">UNIQLO</button>
+                  <button onclick="quickShopRadar(${idx}, 'pdd')" class="px-2 py-1 rounded bg-red-50 hover:bg-red-600 text-red-700 hover:text-white border border-red-200 text-[10px] font-medium transition" title="直接於拼多多搜尋">拼多多</button>
                   <button onclick="quickShopRadar(${idx}, 'taobao')" class="px-2 py-1 rounded bg-orange-50 hover:bg-orange-500 text-orange-700 hover:text-white border border-orange-200 text-[10px] font-medium transition" title="直接於淘寶搜尋">淘寶</button>
                   <button onclick="openShoppingCard(${idx})" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-ink hover:bg-neutral-800 text-white text-[11px] font-medium transition">
                     <i data-lucide="credit-card" class="w-3 h-3"></i>
@@ -2898,7 +2915,7 @@
     }
 
     // =========================================================================
-    // 10.5 導購關鍵字引擎（UNIQLO / 淘寶 / Google）+ 網購試襯雷達（買前試襯）
+    // 10.5 導購關鍵字引擎（拼多多 PDD / 淘寶）+ 網購試襯雷達（買前試襯）
     // =========================================================================
     /** 將傳統色名與 CIELAB 座標轉譯為網購平台最容易搜到實物的日常色名 */
     function getShoppingColorTerm(sw) {
@@ -2945,11 +2962,10 @@
       if (!q) { showToast('請先輸入搜尋關鍵字'); return; }
       const enc = encodeURIComponent(q);
       const urls = {
-        uniqlo: `https://www.uniqlo.com.hk/zh_HK/search.html?description=${enc}`,
-        taobao: `https://s.taobao.com/search?q=${enc}`,
-        google: `https://www.google.com/search?tbm=shop&q=${enc}`
+        pdd: `https://mobile.yangkeduo.com/search_result.html?search_key=${enc}`,
+        taobao: `https://s.taobao.com/search?q=${enc}`
       };
-      window.open(urls[platform] || urls.google, '_blank', 'noopener,noreferrer');
+      window.open(urls[platform] || urls.pdd, '_blank', 'noopener,noreferrer');
     }
 
     window.quickShopRadar = function(radarIdx, platform) {
@@ -3056,7 +3072,7 @@
       const ownedDesc = (entry.unlocks[0]?.ownedPairs || []).map(p => `${p.item.name}（${p.item.category}、${p.item.material}、${p.item.seasons.join('/')}）`).join('、');
       const prompt = `你是一位香港專業穿搭買手。用戶已擁有：${ownedDesc || '日常百搭基本款'}。
 現在想添購一件色碼為 ${sw.hex}（色名：${getSwatchPrimaryName(sw)} / ${sw.name_en}）的單品來配襯成套。
-請提供 4 組最適合在 UNIQLO HK 或淘寶搜尋的繁體中文商品關鍵字（要包含日常色詞＋具體款式材質，例如「霧霾藍 寬鬆針織開衫」、「焦糖棕 皮革斜揹袋」），並附一句 30 字以內的配搭理由。
+請提供 4 組最適合在拼多多（PDD）或淘寶搜尋的商品關鍵字（要包含日常色詞＋具體款式材質，例如「霧霾藍 寬鬆針織開衫」、「焦糖棕 皮革斜揹袋」），並附一句 30 字以內的配搭理由。
 嚴格以純 JSON 回覆：
 {"keywords": ["關鍵字1", "關鍵字2", "關鍵字3", "關鍵字4"], "reason": "配搭理由"}`;
 
@@ -3353,7 +3369,7 @@
         state.tryonTopMatches.flatMap(m => m.pairedWardrobe.map(p => `${p.item.name}（${p.item.category}・${p.item.material}）`))
       )).slice(0, 6).join('、');
 
-      const prompt = `你是一位幽默又專業的香港造型師。請分析圖中呢件用戶考慮喺淘寶／UNIQLO 入手嘅商品，並參考用戶衣櫃入面可以配搭嘅現有衣物（${matchedItemsText || '基本日常衣櫃'}），提供買前建議。
+      const prompt = `你是一位幽默又專業的香港造型師。請分析圖中呢件用戶考慮喺拼多多／淘寶入手嘅商品，並參考用戶衣櫃入面可以配搭嘅現有衣物（${matchedItemsText || '基本日常衣櫃'}），提供買前建議。
 嚴格以純 JSON 回覆：
 {
   "name": "簡潔繁體中文商品名稱（如：淺藍色寬鬆牛仔恤衫）",
@@ -4084,15 +4100,20 @@
       g.lineWidth = 3;
       g.strokeRect(44, 44, W - 88, H - 88);
 
-      // 2. 頂部雜誌刊頭
+      // 2. 頂部雜誌刊頭（使用網站專屬圖示）
       const todayStr = new Date().toISOString().slice(0, 10).replace(/-/g, '.');
-      g.fillStyle = '#0D2B52';
-      g.fillRect(88, 96, 68, 68);
-      g.fillStyle = '#FAF8F5';
-      g.font = 'bold 38px "Noto Serif TC", serif';
-      g.textAlign = 'center';
-      g.fillText('配', 122, 144);
-      g.textAlign = 'left';
+      const brandIconImg = await loadImageAsync('./icon-192.png');
+      if (brandIconImg) {
+        g.drawImage(brandIconImg, 88, 96, 68, 68);
+      } else {
+        g.fillStyle = '#0D2B52';
+        g.fillRect(88, 96, 68, 68);
+        g.fillStyle = '#FAF8F5';
+        g.font = 'bold 38px "Noto Serif TC", serif';
+        g.textAlign = 'center';
+        g.fillText('配', 122, 144);
+        g.textAlign = 'left';
+      }
 
       g.fillStyle = '#1E1E1E';
       g.font = 'bold 34px "Noto Serif TC", serif';
@@ -4484,13 +4505,15 @@
       document.getElementById('modal-json-input').addEventListener('change', (e) => handleJsonFilesUpload(e.target.files, 'replace'));
       document.getElementById('modal-json-append-input').addEventListener('change', (e) => handleJsonFilesUpload(e.target.files, 'append'));
 
-      // 設定彈窗
-      document.getElementById('btn-open-settings').addEventListener('click', async () => {
+      // 設定彈窗（桌面與手機端共用）
+      const openSettingsModal = async () => {
         document.getElementById('gemini-api-key').value = localStorage.getItem(STORAGE_KEYS.API_KEY) || '';
         document.getElementById('settings-modal').classList.remove('hidden');
         const stEl = document.getElementById('settings-storage-status');
         if (stEl) stEl.innerHTML = await WardrobeDB.getStatusText();
-      });
+      };
+      document.getElementById('btn-open-settings').addEventListener('click', openSettingsModal);
+      document.getElementById('btn-open-settings-mobile')?.addEventListener('click', openSettingsModal);
       document.getElementById('btn-close-settings').addEventListener('click', () => {
         document.getElementById('settings-modal').classList.add('hidden');
       });
@@ -4603,14 +4626,18 @@
         document.getElementById('tryon-ai-verdict').classList.add('hidden');
       });
 
-      tryonCanvas.addEventListener('click', (e) => {
+      const pickTryonColor = (e) => {
         const rect = tryonCanvas.getBoundingClientRect();
-        const x = Math.min(tryonCanvas.width - 1, Math.max(0, Math.floor(((e.clientX - rect.left) / rect.width) * tryonCanvas.width)));
-        const y = Math.min(tryonCanvas.height - 1, Math.max(0, Math.floor(((e.clientY - rect.top) / rect.height) * tryonCanvas.height)));
+        const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+        const x = Math.min(tryonCanvas.width - 1, Math.max(0, Math.floor(((clientX - rect.left) / rect.width) * tryonCanvas.width)));
+        const y = Math.min(tryonCanvas.height - 1, Math.max(0, Math.floor(((clientY - rect.top) / rect.height) * tryonCanvas.height)));
         const px = tryonCtx.getImageData(x, y, 1, 1).data;
         updateTryonColorAndMatch({ r: px[0], g: px[1], b: px[2] });
         showToast(`已微調取色 ${rgbToHex(px[0], px[1], px[2])}`);
-      });
+      };
+      tryonCanvas.addEventListener('click', pickTryonColor);
+      tryonCanvas.addEventListener('touchstart', (e) => { e.preventDefault(); pickTryonColor(e); }, { passive: false });
 
       document.getElementById('tryon-color-picker').addEventListener('input', (e) => updateTryonColorAndMatch(hexToRgb(e.target.value)));
       document.getElementById('tryon-category').addEventListener('change', renderTryonResults);
@@ -4737,16 +4764,19 @@
     let deferredPwaPrompt = null;
 
     function initPWA() {
-      const installBtn = document.getElementById('btn-install-pwa');
+      const installBtns = [
+        document.getElementById('btn-install-pwa'),
+        document.getElementById('btn-install-pwa-mobile')
+      ].filter(Boolean);
 
       window.addEventListener('beforeinstallprompt', (e) => {
         e.preventDefault();
         deferredPwaPrompt = e;
-        if (installBtn) installBtn.classList.remove('hidden');
+        installBtns.forEach(b => b.classList.remove('hidden'));
       });
 
-      if (installBtn) {
-        installBtn.addEventListener('click', async () => {
+      installBtns.forEach(btn => {
+        btn.addEventListener('click', async () => {
           if (!deferredPwaPrompt) return;
           deferredPwaPrompt.prompt();
           const { outcome } = await deferredPwaPrompt.userChoice;
@@ -4754,13 +4784,13 @@
             showToast('已開始安裝「配色衣櫃」至您的桌面！');
           }
           deferredPwaPrompt = null;
-          installBtn.classList.add('hidden');
+          installBtns.forEach(b => b.classList.add('hidden'));
         });
-      }
+      });
 
       window.addEventListener('appinstalled', () => {
         deferredPwaPrompt = null;
-        if (installBtn) installBtn.classList.add('hidden');
+        installBtns.forEach(b => b.classList.add('hidden'));
         showToast('「配色衣櫃」已成功安裝，現在可於離線環境使用！');
       });
 
