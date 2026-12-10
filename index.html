@@ -1051,13 +1051,20 @@
         </button>
       </div>
 
-      <!-- Gemini API Key -->
+      <!-- Gemini API Key 與動態模型掃描 -->
       <div class="space-y-2">
-        <label class="block text-xs font-bold text-ink">Gemini Vision API Key（AI 全屬性辨識）</label>
-        <p class="text-[11px] text-ink-muted">設定後上傳或拍攝衣物可一鍵使用 <code class="font-mono">gemini-2.5-flash</code>（內建自動降級容錯）同時識別：<strong>衣物名稱、種類、材質肌理、適用季節與主色</strong>。金鑰僅儲存於您的瀏覽器 <code class="font-mono">localStorage</code>。</p>
+        <label class="block text-xs font-bold text-ink">Gemini Vision API Key（動態掃描最優模型＋自動降級）</label>
+        <p class="text-[11px] text-ink-muted">系統會自動掃描您的金鑰目前可用的最新 Gemini 模型，按版本與多模態速度智能排序；若首選模型限流或不可用，將自動無縫降級至下一個可用模型。金鑰僅儲存於瀏覽器 <code class="font-mono">localStorage</code>。</p>
         <div class="flex gap-2">
           <input type="password" id="gemini-api-key" placeholder="貼上 AIzaSy... 金鑰" class="flex-1 px-3 py-2 text-xs font-mono bg-washi border border-warm-border rounded-lg focus:outline-none focus:border-ink" />
           <button id="btn-save-apikey" class="px-4 py-2 rounded-lg bg-ink text-white text-xs font-medium hover:bg-neutral-800 transition">儲存</button>
+        </div>
+        <div class="flex items-center justify-between gap-2 bg-washi rounded-lg px-3 py-2 border border-warm-border text-[11px]">
+          <div id="settings-gemini-models" class="text-ink-muted truncate flex-1">尚未設定 API Key</div>
+          <button type="button" id="btn-rescan-gemini-models" class="shrink-0 inline-flex items-center gap-1 px-2 py-1 rounded bg-white border border-warm-border hover:bg-warm-surface text-ink font-medium transition">
+            <i data-lucide="refresh-cw" class="w-3 h-3"></i>
+            掃描模型
+          </button>
         </div>
       </div>
 
@@ -2149,6 +2156,170 @@
     }
 
     // =========================================================================
+    // 6.0 Gemini 動態模型掃描、智能評分排序與自動降級引擎
+    // =========================================================================
+    const GeminiModelManager = (() => {
+      const CACHE_TTL_MS = 30 * 60 * 1000; // 30 分鐘快取
+      const STATIC_FALLBACK = [
+        'gemini-3-flash-preview',
+        'gemini-3-pro-preview',
+        'gemini-2.5-flash',
+        'gemini-2.5-pro',
+        'gemini-2.5-flash-lite',
+        'gemini-2.0-flash'
+      ];
+      let cache = { apiKey: null, models: null, scannedAt: 0, source: 'static' };
+
+      function isEligibleModel(m) {
+        const methods = m?.supportedGenerationMethods || [];
+        if (!methods.includes('generateContent')) return false;
+        const id = String(m?.name || '').replace(/^models\//, '').toLowerCase();
+        if (!id.startsWith('gemini-')) return false;
+        const excluded = /(embedding|aqa|imagen|veo|tts|audio|image|live|robotics|computer-use|deep-research|bisociate|customtools|gemma|learnlm|nano)/i;
+        if (excluded.test(id)) return false;
+        return true;
+      }
+
+      function scoreModel(id) {
+        let score = 0;
+        const lower = id.toLowerCase();
+
+        // 1. 解析版本號（如 gemini-3.5 -> 3500, gemini-3 -> 3000, gemini-2.5 -> 2500）
+        const verMatch = lower.match(/^gemini-(\d+)(?:\.(\d+))?/);
+        const major = verMatch ? parseInt(verMatch[1], 10) : 1;
+        const minor = verMatch && verMatch[2] ? parseInt(verMatch[2], 10) : 0;
+        score += (major * 1000) + (minor * 100);
+
+        // 2. 同版本內優先順序：Flash（最快＋多模態高性價比） > Pro > Flash-Lite
+        if (lower.includes('flash-lite')) score += 20;
+        else if (lower.includes('flash')) score += 60;
+        else if (lower.includes('pro')) score += 45;
+        else score += 10;
+
+        // 3. 正式別名略高於 preview / exp / 日期快照，避免不必要波動
+        if (lower.includes('-latest')) score += 8;
+        if (lower.includes('preview')) score -= 6;
+        if (lower.includes('exp')) score -= 12;
+        if (/-\d{3,}$|-\d{2}-\d{2,4}/.test(lower)) score -= 15;
+        if (lower.includes('thinking')) score -= 5;
+
+        return score;
+      }
+
+      async function discoverModels(apiKey, forceRefresh = false) {
+        const now = Date.now();
+        if (!forceRefresh && cache.apiKey === apiKey && cache.models?.length && (now - cache.scannedAt) < CACHE_TTL_MS) {
+          return { models: cache.models, source: cache.source };
+        }
+
+        try {
+          const allModels = [];
+          let pageToken = '';
+          let guard = 0;
+          do {
+            const url = `https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(apiKey)}&pageSize=100` + (pageToken ? `&pageToken=${encodeURIComponent(pageToken)}` : '');
+            const res = await fetch(url);
+            if (!res.ok) {
+              if (res.status === 400 || res.status === 401 || res.status === 403) {
+                throw new Error(`API Key 無效或權限不足 (HTTP ${res.status})`);
+              }
+              break;
+            }
+            const data = await res.json();
+            if (Array.isArray(data.models)) allModels.push(...data.models);
+            pageToken = data.nextPageToken || '';
+            guard++;
+          } while (pageToken && guard < 3);
+
+          const eligible = allModels
+            .filter(isEligibleModel)
+            .map(m => String(m.name).replace(/^models\//, ''));
+
+          const unique = Array.from(new Set(eligible));
+          if (unique.length > 0) {
+            unique.sort((a, b) => scoreModel(b) - scoreModel(a));
+            const ranked = unique.slice(0, 8);
+            cache = { apiKey, models: ranked, scannedAt: now, source: 'live' };
+            return { models: ranked, source: 'live' };
+          }
+        } catch (err) {
+          console.warn('Gemini 動態模型掃描失敗，將使用內建後備清單:', err);
+          if (/API Key 無效/.test(err.message)) throw err;
+        }
+
+        cache = { apiKey, models: [...STATIC_FALLBACK], scannedAt: now, source: 'fallback' };
+        return { models: [...STATIC_FALLBACK], source: 'fallback' };
+      }
+
+      async function generateJson(apiKey, requestBody) {
+        const { models } = await discoverModels(apiKey, false);
+        let lastError = null;
+
+        for (const model of models) {
+          try {
+            const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+            const response = await fetch(endpoint, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(requestBody)
+            });
+
+            if (!response.ok) {
+              lastError = `HTTP ${response.status} (${model})`;
+              if (response.status === 401 || response.status === 403) {
+                throw new Error(`API Key 無效或無權限 (HTTP ${response.status})`);
+              }
+              continue;
+            }
+
+            const data = await response.json();
+            const parts = data?.candidates?.[0]?.content?.parts || [];
+            const textPart = parts.find(p => p.text && !p.thought) || parts[parts.length - 1];
+            const text = textPart?.text;
+            if (!text) {
+              lastError = `空回應 (${model})`;
+              continue;
+            }
+
+            const cleaned = text.replace(/```json|```/gi, '').trim();
+            const parsed = JSON.parse(cleaned);
+            return { data: parsed, model };
+          } catch (err) {
+            if (/API Key 無效/.test(err.message)) throw err;
+            lastError = `${err.message} (${model})`;
+          }
+        }
+        throw new Error(lastError || '所有可用模型均無法回應，請檢查網路或 API 配額');
+      }
+
+      function clearCache() {
+        cache = { apiKey: null, models: null, scannedAt: 0, source: 'static' };
+      }
+
+      async function refreshStatusUI(forceRefresh = false) {
+        const el = document.getElementById('settings-gemini-models');
+        if (!el) return;
+        const apiKey = localStorage.getItem(STORAGE_KEYS.API_KEY);
+        if (!apiKey) {
+          el.textContent = '尚未設定 API Key';
+          return;
+        }
+        el.textContent = '正在掃描可用模型...';
+        try {
+          const { models, source } = await discoverModels(apiKey, forceRefresh);
+          const tag = source === 'live' ? '即時掃描' : '內建後備';
+          const chain = models.slice(0, 3).join(' → ') + (models.length > 3 ? ` 等 ${models.length} 個` : '');
+          el.innerHTML = `<span class="font-medium text-ink">${tag}首選：</span><code class="font-mono text-accent-indigo">${models[0]}</code> <span class="text-[10px] opacity-80">(${chain})</span>`;
+          el.title = `完整降級序列：${models.join(' → ')}`;
+        } catch (err) {
+          el.innerHTML = `<span class="text-red-700">${err.message}</span>`;
+        }
+      }
+
+      return { discoverModels, generateJson, clearCache, refreshStatusUI };
+    })();
+
+    // =========================================================================
     // 6. 軌道 B：Gemini Vision API 全屬性辨識（名稱、種類、肌理、適用季節、主色）
     // =========================================================================
     function normalizeAiCategory(raw) {
@@ -2224,41 +2395,24 @@
   "style_note": "20字以內的繁體中文材質肌理與版型觀察筆記"
 }`;
 
-      const models = ['gemini-2.5-flash', 'gemini-2.0-flash', 'gemini-1.5-flash'];
       let resultJson = null;
+      let usedModel = '';
       let lastError = null;
 
-      for (const model of models) {
-        try {
-          const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`;
-          const response = await fetch(endpoint, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              contents: [{
-                parts: [
-                  { text: prompt },
-                  { inline_data: { mime_type: 'image/jpeg', data: base64Data } }
-                ]
-              }],
-              generationConfig: { responseMimeType: 'application/json', temperature: 0.2 }
-            })
-          });
-
-          if (!response.ok) {
-            lastError = `HTTP ${response.status} (${model})`;
-            continue;
-          }
-          const data = await response.json();
-          const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-          if (text) {
-            const cleaned = text.replace(/```json|```/g, '').trim();
-            resultJson = JSON.parse(cleaned);
-            break;
-          }
-        } catch (err) {
-          lastError = err.message;
-        }
+      try {
+        const res = await GeminiModelManager.generateJson(apiKey, {
+          contents: [{
+            parts: [
+              { text: prompt },
+              { inline_data: { mime_type: 'image/jpeg', data: base64Data } }
+            ]
+          }],
+          generationConfig: { responseMimeType: 'application/json', temperature: 0.2 }
+        });
+        resultJson = res.data;
+        usedModel = res.model;
+      } catch (err) {
+        lastError = err.message;
       }
 
       btn.disabled = false;
@@ -2300,7 +2454,7 @@
         (resultJson.style_note ? `（${resultJson.style_note}）` : '');
       banner.classList.remove('hidden');
       lucide.createIcons();
-      showToast('AI 已完整辨識名稱、種類、肌理、季節與主色！');
+      showToast(`AI (${usedModel}) 已完整辨識名稱、種類、肌理、季節與主色！`);
     }
 
     // =========================================================================
@@ -3076,24 +3230,16 @@
 嚴格以純 JSON 回覆：
 {"keywords": ["關鍵字1", "關鍵字2", "關鍵字3", "關鍵字4"], "reason": "配搭理由"}`;
 
-      const models = ['gemini-2.5-flash', 'gemini-2.0-flash', 'gemini-1.5-flash'];
       let parsed = null;
-      for (const model of models) {
-        try {
-          const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              contents: [{ parts: [{ text: prompt }] }],
-              generationConfig: { responseMimeType: 'application/json', temperature: 0.4 }
-            })
-          });
-          if (!res.ok) continue;
-          const data = await res.json();
-          const txt = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-          if (txt) { parsed = JSON.parse(txt.replace(/```json|```/g, '').trim()); break; }
-        } catch (e) {}
-      }
+      let usedModel = '';
+      try {
+        const res = await GeminiModelManager.generateJson(apiKey, {
+          contents: [{ parts: [{ text: prompt }] }],
+          generationConfig: { responseMimeType: 'application/json', temperature: 0.4 }
+        });
+        parsed = res.data;
+        usedModel = res.model;
+      } catch (e) {}
 
       btn.disabled = false;
       btn.innerHTML = orig;
@@ -3103,10 +3249,10 @@
         renderModalKeywordChips(parsed.keywords);
         if (parsed.reason) {
           const rEl = document.getElementById('sc-ai-reason');
-          rEl.textContent = `AI 買手建議：${parsed.reason}`;
+          rEl.textContent = `AI 買手建議（${usedModel}）：${parsed.reason}`;
           rEl.classList.remove('hidden');
         }
-        showToast('已生成 AI 精準網購搜尋詞！');
+        showToast(`已透過 ${usedModel} 生成 AI 精準網購搜尋詞！`);
       } else {
         showToast('AI 生成失敗，已保留預設搜尋詞');
       }
@@ -3378,23 +3524,18 @@
   "verdict": "用自然港式繁體中文寫 50–80 字點評：分析版型材質同現有衣物襯唔襯、值唔值得買，以及實戰穿搭貼士。"
 }`;
 
-      const models = ['gemini-2.5-flash', 'gemini-2.0-flash', 'gemini-1.5-flash'];
       let parsed = null;
-      for (const model of models) {
-        try {
-          const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              contents: [{ parts: [{ text: prompt }, { inline_data: { mime_type: 'image/jpeg', data: base64Data } }] }],
-              generationConfig: { responseMimeType: 'application/json', temperature: 0.3 }
-            })
-          });
-          if (!res.ok) continue;
-          const data = await res.json();
-          const txt = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-          if (txt) { parsed = JSON.parse(txt.replace(/```json|```/g, '').trim()); break; }
-        } catch (e) {}
+      let usedModel = '';
+      let lastError = null;
+      try {
+        const res = await GeminiModelManager.generateJson(apiKey, {
+          contents: [{ parts: [{ text: prompt }, { inline_data: { mime_type: 'image/jpeg', data: base64Data } }] }],
+          generationConfig: { responseMimeType: 'application/json', temperature: 0.3 }
+        });
+        parsed = res.data;
+        usedModel = res.model;
+      } catch (e) {
+        lastError = e.message;
       }
 
       btn.disabled = false;
@@ -3402,7 +3543,7 @@
       lucide.createIcons();
 
       if (!parsed) {
-        showToast('AI 點評失敗，請檢查 API Key 或網路');
+        showToast(`AI 點評失敗：${lastError || '請檢查 API Key 或網路'}`);
         return;
       }
       if (parsed.name) document.getElementById('tryon-name').value = parsed.name;
@@ -3416,7 +3557,7 @@
         document.getElementById('tryon-ai-verdict-text').textContent = parsed.verdict;
         document.getElementById('tryon-ai-verdict').classList.remove('hidden');
       }
-      showToast('AI 買前試襯點評完成！');
+      showToast(`AI (${usedModel}) 買前試襯點評完成！`);
     }
 
     // =========================================================================
@@ -4511,16 +4652,31 @@
         document.getElementById('settings-modal').classList.remove('hidden');
         const stEl = document.getElementById('settings-storage-status');
         if (stEl) stEl.innerHTML = await WardrobeDB.getStatusText();
+        GeminiModelManager.refreshStatusUI(false);
       };
       document.getElementById('btn-open-settings').addEventListener('click', openSettingsModal);
       document.getElementById('btn-open-settings-mobile')?.addEventListener('click', openSettingsModal);
       document.getElementById('btn-close-settings').addEventListener('click', () => {
         document.getElementById('settings-modal').classList.add('hidden');
       });
-      document.getElementById('btn-save-apikey').addEventListener('click', () => {
+      document.getElementById('btn-save-apikey').addEventListener('click', async () => {
         const key = document.getElementById('gemini-api-key').value.trim();
-        if (key) { localStorage.setItem(STORAGE_KEYS.API_KEY, key); showToast('已儲存 Gemini API Key'); }
-        else { localStorage.removeItem(STORAGE_KEYS.API_KEY); showToast('已移除 Gemini API Key'); }
+        GeminiModelManager.clearCache();
+        if (key) {
+          localStorage.setItem(STORAGE_KEYS.API_KEY, key);
+          showToast('已儲存 Gemini API Key，正在掃描可用模型...');
+          await GeminiModelManager.refreshStatusUI(true);
+        } else {
+          localStorage.removeItem(STORAGE_KEYS.API_KEY);
+          GeminiModelManager.refreshStatusUI(false);
+          showToast('已移除 Gemini API Key');
+        }
+      });
+      document.getElementById('btn-rescan-gemini-models')?.addEventListener('click', async () => {
+        const key = localStorage.getItem(STORAGE_KEYS.API_KEY);
+        if (!key) { showToast('請先輸入並儲存 Gemini API Key'); return; }
+        await GeminiModelManager.refreshStatusUI(true);
+        showToast('已重新掃描並排序可用模型！');
       });
       document.getElementById('btn-clear-json-cache').addEventListener('click', async () => {
         await WardrobeDB.del(STORAGE_KEYS.COMBOS_CACHE);
