@@ -1,6 +1,6 @@
 export const STORAGE_KEYS = {
   WARDROBE: 'wada_wardrobe_items_v1',
-  COMBOS_CACHE: 'wada_combos_unified_cache_v4',
+  COMBOS_CACHE: 'wada_combos_unified_cache_v5',
   OOTD_LOGS: 'wada_ootd_logs_v1',
   SAVED_OUTFITS: 'wada_saved_outfits_v1',
   HKO_DISTRICT: 'wada_hko_district_v1',

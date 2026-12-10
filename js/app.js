@@ -1405,6 +1405,7 @@ function recommendMissingPiece(swatch, ownedPairs = []) {
         btn.classList.toggle('bg-white', !active);
         btn.classList.toggle('text-ink', !active);
         btn.classList.toggle('border-warm-border', !active);
+        btn.classList.toggle('hover:bg-warm-surface', !active);
       });
     };
 
@@ -1439,6 +1440,8 @@ function recommendMissingPiece(swatch, ownedPairs = []) {
         b.classList.toggle('border-ink', active);
         b.classList.toggle('bg-washi', !active);
         b.classList.toggle('text-ink', !active);
+        b.classList.toggle('border-warm-border', !active);
+        b.classList.toggle('hover:bg-warm-surface', !active);
       });
     };
 
