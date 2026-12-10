@@ -182,11 +182,13 @@
           </select>
         </div>
 
-        <!-- PWA 安裝按鈕（桌面端） -->
-        <button id="btn-install-pwa" class="hidden md:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-accent-indigo hover:bg-slate-800 text-white text-xs font-medium transition shadow-xs shrink-0" title="安裝至手機或電腦桌面，支援離線使用">
-          <i data-lucide="download" class="w-3.5 h-3.5"></i>
-          <span>安裝 App</span>
-        </button>
+        <!-- PWA 安裝按鈕（僅桌面端顯示，外層容器鎖定 md:inline-flex 避免手機端重複出現） -->
+        <div class="hidden md:inline-flex shrink-0">
+          <button id="btn-install-pwa" class="hidden inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-accent-indigo hover:bg-slate-800 text-white text-xs font-medium transition shadow-xs shrink-0" title="安裝至手機或電腦桌面，支援離線使用">
+            <i data-lucide="download" class="w-3.5 h-3.5"></i>
+            <span>安裝 App</span>
+          </button>
+        </div>
 
         <!-- 設定與備份按鈕（桌面端） -->
         <button id="btn-open-settings" class="hidden md:inline-flex p-2 rounded-lg bg-white border border-warm-border hover:bg-warm-surface transition text-ink shrink-0" title="API 設定與資料庫管理">
@@ -229,7 +231,7 @@
         <div class="lg:col-span-5 editorial-card rounded-xl p-5 space-y-4">
           <div class="flex items-center justify-between gap-2 border-b border-warm-border pb-3">
             <div>
-              <h2 id="garment-form-title" class="font-serif font-bold text-base">新增衣櫃單品</h2>
+              <h2 id="garment-form-title" class="font-serif font-bold text-base sm:text-lg leading-snug text-ink flex items-center gap-2"><i data-lucide="plus-circle" class="w-4 h-4 sm:w-5 sm:h-5 text-accent-indigo shrink-0"></i><span>新增衣櫃單品</span></h2>
               <p id="garment-form-subtitle" class="text-xs text-ink-muted">支援即時拍照、吸管取色與 AI 全屬性辨識</p>
             </div>
             <button type="button" id="btn-ai-analyze" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-accent-indigo hover:bg-slate-800 text-white text-xs font-medium transition shadow-sm shrink-0" title="使用 Gemini Vision 自動識別衣物名稱、種類、肌理、適用季節與主色">
@@ -404,7 +406,7 @@
           <div class="editorial-card rounded-xl p-4 space-y-3">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div class="flex items-center gap-2">
-                <h2 class="font-serif font-bold text-base">我的衣櫃</h2>
+                <h2 class="font-serif font-bold text-base sm:text-lg leading-snug text-ink flex items-center gap-2"><i data-lucide="shirt" class="w-4 h-4 sm:w-5 sm:h-5 text-accent-indigo shrink-0"></i><span>我的衣櫃</span></h2>
                 <span id="wardrobe-count-badge" class="text-xs px-2 py-0.5 rounded-full bg-warm-surface text-ink-muted font-mono">0 件</span>
               </div>
               <div class="flex items-center gap-2">
@@ -508,7 +510,7 @@
         <div class="editorial-card rounded-xl p-5 space-y-4">
           <div class="flex flex-wrap items-start justify-between gap-2">
             <div>
-              <h2 class="font-serif font-bold text-base">點選今日核心單品（Anchor Item）</h2>
+              <h2 class="font-serif font-bold text-base sm:text-lg leading-snug text-ink flex items-center gap-2"><i data-lucide="sparkles" class="w-4 h-4 sm:w-5 sm:h-5 text-accent-vermilion shrink-0"></i><span>點選今日核心單品 <span class="text-xs font-sans font-normal text-ink-muted hidden sm:inline">Anchor Item</span></span></h2>
               <p class="text-xs text-ink-muted mt-0.5">系統將依據經典色彩比例理論自動拼貼多來源穿搭方案，並支援收藏、記錄 OOTD 及匯出雜誌風平鋪圖</p>
             </div>
             <button type="button" id="btn-random-anchor" class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-washi border border-warm-border hover:bg-warm-surface text-xs font-medium text-ink transition" title="隨機抽取一件當季衣物作為今日核心單品">
@@ -555,9 +557,9 @@
           <div class="lg:col-span-8 space-y-5">
             <div class="editorial-card rounded-xl p-5 space-y-3">
               <div class="flex items-center justify-between">
-                <h2 class="font-serif font-bold text-base flex items-center gap-2">
-                  <i data-lucide="bookmark" class="w-4 h-4 text-accent-vermilion"></i>
-                  我的收藏造型
+                <h2 class="font-serif font-bold text-base sm:text-lg leading-snug text-ink flex items-center gap-2">
+                  <i data-lucide="bookmark" class="w-4 h-4 sm:w-5 sm:h-5 text-accent-vermilion shrink-0"></i>
+                  <span>我的收藏造型</span>
                 </h2>
                 <span id="saved-outfits-count" class="text-xs font-mono text-ink-muted">0 套</span>
               </div>
@@ -566,9 +568,9 @@
 
             <div class="editorial-card rounded-xl p-5 space-y-3">
               <div class="flex items-center justify-between">
-                <h2 class="font-serif font-bold text-base flex items-center gap-2">
-                  <i data-lucide="calendar-check" class="w-4 h-4 text-accent-indigo"></i>
-                  穿搭日誌時間軸（OOTD Log）
+                <h2 class="font-serif font-bold text-base sm:text-lg leading-snug text-ink flex items-center gap-2">
+                  <i data-lucide="calendar-check" class="w-4 h-4 sm:w-5 sm:h-5 text-accent-indigo shrink-0"></i>
+                  <span>穿搭日誌時間軸 <span class="text-xs font-sans font-normal text-ink-muted hidden sm:inline">OOTD Log</span></span>
                 </h2>
                 <span id="ootd-logs-count" class="text-xs font-mono text-ink-muted">0 筆記錄</span>
               </div>
@@ -603,9 +605,9 @@
         <div class="editorial-card rounded-xl p-5 space-y-4">
           <div class="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <h2 class="font-serif font-bold text-lg flex items-center gap-2">
-                <i data-lucide="luggage" class="w-5 h-5 text-accent-indigo"></i>
-                旅行執衫・膠囊衣櫃生成器（Capsule Wardrobe）
+              <h2 class="font-serif font-bold text-base sm:text-lg leading-snug text-ink flex items-center gap-2">
+                <i data-lucide="luggage" class="w-4 h-4 sm:w-5 sm:h-5 text-accent-indigo shrink-0"></i>
+                <span>旅行膠囊衣櫃生成器 <span class="text-xs font-sans font-normal text-ink-muted hidden sm:inline">Capsule Wardrobe</span></span>
               </h2>
               <p class="text-xs text-ink-muted mt-0.5">輸入行程日數與氣候，演算法從你衣櫃挑選互相之間 CIEDE2000 配色吻合度最高嘅精簡單品，用最少件數變化出最多套造型</p>
             </div>
@@ -677,9 +679,9 @@
         <div class="lg:col-span-5 editorial-card rounded-xl p-5 space-y-4">
           <div class="flex items-center justify-between gap-2 border-b border-warm-border pb-3">
             <div>
-              <h2 class="font-serif font-bold text-base flex items-center gap-1.5">
-                <i data-lucide="shopping-bag" class="w-4 h-4 text-accent-vermilion"></i>
-                網購試襯雷達（買前試襯）
+              <h2 class="font-serif font-bold text-base sm:text-lg leading-snug text-ink flex items-center gap-2">
+                <i data-lucide="shopping-bag" class="w-4 h-4 sm:w-5 sm:h-5 text-accent-vermilion shrink-0"></i>
+                <span>網購試襯雷達 <span class="text-xs font-sans font-normal text-ink-muted hidden sm:inline">買前試襯</span></span>
               </h2>
               <p class="text-xs text-ink-muted">在拼多多／淘寶截圖後直接 Ctrl+V 貼上或選圖，即睇同衣櫃夾唔夾</p>
             </div>
@@ -818,9 +820,9 @@
     <section id="tab-radar" class="tab-panel hidden space-y-5">
       <div class="editorial-card rounded-xl p-5 flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h2 class="font-serif font-bold text-lg flex items-center gap-2">
-            <i data-lucide="radar" class="w-5 h-5 text-accent-vermilion"></i>
-            缺件採購雷達（Missing Piece Finder）
+          <h2 class="font-serif font-bold text-base sm:text-lg leading-snug text-ink flex items-center gap-2">
+            <i data-lucide="radar" class="w-4 h-4 sm:w-5 sm:h-5 text-accent-vermilion shrink-0"></i>
+            <span>缺件採購雷達 <span class="text-xs font-sans font-normal text-ink-muted hidden sm:inline">Missing Piece Finder</span></span>
           </h2>
           <p class="text-xs text-ink-muted mt-1">根據您已擁有的衣物部位與季節，自動推算最缺的具體單品（上衣／下身／外套／鞋履／配飾），點選下方關鍵字即可直接於拼多多／淘寶精準搵款</p>
         </div>
@@ -934,7 +936,7 @@
           <div class="lg:col-span-7 editorial-card rounded-xl p-5 space-y-4">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div>
-                <h2 class="font-serif font-bold text-base">數碼測色布（Personal Color Draping）</h2>
+                <h2 class="font-serif font-bold text-base sm:text-lg leading-snug text-ink flex items-center gap-2"><i data-lucide="scan-face" class="w-4 h-4 sm:w-5 sm:h-5 text-accent-indigo shrink-0"></i><span>數碼測色布 <span class="text-xs font-sans font-normal text-ink-muted hidden sm:inline">Personal Color Draping</span></span></h2>
                 <p class="text-xs text-ink-muted">上傳一張自然光素顏／日常自拍，即時對比暖調與冷調傳統色塊對面色嘅顯白提亮效果</p>
               </div>
               <div class="inline-flex bg-washi p-1 rounded-lg border border-warm-border text-xs">
@@ -1580,8 +1582,59 @@
       return Math.sqrt(tL * tL + tC * tC + tH * tH + RT * tC * tH);
     }
 
+    // CIEDE2000 結果快取（大幅減少跨組合重複計算三角函數的開銷）
+    const _deltaECache = new Map();
+    const DELTA_E_CACHE_MAX = 25000;
+
     function deltaE(lab1, lab2) {
-      return deltaE2000(lab1, lab2);
+      if (lab1 === lab2) return 0;
+      if (lab1.l === lab2.l && lab1.a === lab2.a && lab1.b === lab2.b) return 0;
+      const key = `${lab1.l},${lab1.a},${lab1.b}|${lab2.l},${lab2.a},${lab2.b}`;
+      const cached = _deltaECache.get(key);
+      if (cached !== undefined) return cached;
+      const val = deltaE2000(lab1, lab2);
+      if (_deltaECache.size >= DELTA_E_CACHE_MAX) _deltaECache.clear();
+      _deltaECache.set(key, val);
+      return val;
+    }
+
+    // 通用防抖工具（用於搜尋框與色盤拖曳）
+    function debounce(fn, wait = 180) {
+      let timer = null;
+      return function(...args) {
+        clearTimeout(timer);
+        timer = setTimeout(() => fn.apply(this, args), wait);
+      };
+    }
+
+    // 局部 Lucide 圖示渲染器（僅替換指定容器內尚未渲染的 [data-lucide]，避免重掃整份 DOM）
+    function renderIcons(rootEl = document) {
+      if (typeof lucide === 'undefined') return;
+      const scope = rootEl || document;
+      const targets = scope.querySelectorAll('[data-lucide]');
+      if (!targets.length) return;
+      if (scope !== document && typeof lucide.createElement === 'function' && lucide.icons) {
+        let allOk = true;
+        targets.forEach(el => {
+          const raw = el.getAttribute('data-lucide');
+          if (!raw) return;
+          const pascal = raw.split('-').map(s => s ? s[0].toUpperCase() + s.slice(1) : '').join('');
+          const iconDef = lucide.icons[pascal];
+          if (!iconDef) { allOk = false; return; }
+          const svg = lucide.createElement(iconDef);
+          for (const attr of el.attributes) {
+            if (attr.name === 'data-lucide') continue;
+            if (attr.name === 'class') {
+              svg.setAttribute('class', `${svg.getAttribute('class') || ''} ${attr.value}`.trim());
+            } else {
+              svg.setAttribute(attr.name, attr.value);
+            }
+          }
+          el.replaceWith(svg);
+        });
+        if (allOk) return;
+      }
+      lucide.createIcons();
     }
 
     function labToLch(lab) {
@@ -2117,7 +2170,7 @@
         errMsg.classList.remove('hidden');
         captureBtn.disabled = true;
       }
-      lucide.createIcons();
+      renderIcons(modal);
     }
 
     function captureFromCamera() {
@@ -2413,7 +2466,7 @@
       const origHtml = btn.innerHTML;
       btn.disabled = true;
       btn.innerHTML = `<i data-lucide="loader-2" class="w-3.5 h-3.5 animate-spin"></i> AI 辨識中...`;
-      lucide.createIcons();
+      renderIcons(btn);
 
       const base64Data = state.draftImageBase64.split(',')[1];
       const prompt = `你是一位專業時尚造型師與紡織色彩專家。請仔細觀察這張衣物圖片，排除背景干擾，全面辨識衣物的名稱、種類、布料肌理、適用季節與主色，並嚴格以純 JSON 格式回覆（不可包含任何 Markdown 標記）：
@@ -2448,7 +2501,7 @@
 
       btn.disabled = false;
       btn.innerHTML = origHtml;
-      lucide.createIcons();
+      renderIcons(btn);
 
       if (!resultJson) {
         showToast(`AI 辨識失敗：${lastError || '請檢查 API Key 或網路連線'}`);
@@ -2484,7 +2537,7 @@
         `名稱：${finalName} ｜ 種類：${finalCat} ｜ 肌理：${finalMat} ｜ 適用季節：${finalSeasons.join('、')}` +
         (resultJson.style_note ? `（${resultJson.style_note}）` : '');
       banner.classList.remove('hidden');
-      lucide.createIcons();
+      renderIcons(banner);
       showToast(`AI (${usedModel}) 已完整辨識名稱、種類、肌理、季節與主色！`);
     }
 
@@ -2629,7 +2682,7 @@
         return `
           <div class="editorial-card rounded-xl overflow-hidden flex flex-col group">
             <div class="relative aspect-square bg-washi overflow-hidden">
-              <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover" />
+              <img src="${item.image}" alt="${item.name}" loading="lazy" decoding="async" class="w-full h-full object-cover" />
               <div class="absolute top-2 left-2 px-2 py-0.5 rounded bg-white/90 backdrop-blur text-[10px] font-medium text-ink shadow-xs">
                 ${item.category}
               </div>
@@ -2666,7 +2719,7 @@
             </div>
           </div>`;
       }).join('');
-      lucide.createIcons();
+      renderIcons(grid);
     }
 
     window.deleteGarment = function(id) {
@@ -2698,7 +2751,7 @@
       if (!item) return;
       state.editingItemId = id;
 
-      document.getElementById('garment-form-title').textContent = '編輯衣櫃單品';
+      document.getElementById('garment-form-title').querySelector('span').textContent = '編輯衣櫃單品';
       document.getElementById('garment-form-subtitle').textContent = `正在修改：${item.name}（可直接改名、種類、季節或重新取色）`;
       document.getElementById('btn-cancel-edit').classList.remove('hidden');
       const submitBtn = document.getElementById('btn-submit-garment');
@@ -2735,21 +2788,21 @@
         document.getElementById('upload-placeholder').classList.remove('hidden');
       }
 
-      lucide.createIcons();
+      renderIcons(submitBtn);
       window.scrollTo({ top: 0, behavior: 'smooth' });
       showToast(`已載入「${item.name}」進入編輯模式`);
     };
 
     function cancelEditGarment() {
       state.editingItemId = null;
-      document.getElementById('garment-form-title').textContent = '新增衣櫃單品';
+      document.getElementById('garment-form-title').querySelector('span').textContent = '新增衣櫃單品';
       document.getElementById('garment-form-subtitle').textContent = '支援即時拍照、吸管取色與 AI 全屬性辨識';
       document.getElementById('btn-cancel-edit').classList.add('hidden');
       const submitBtn = document.getElementById('btn-submit-garment');
       submitBtn.innerHTML = `<i data-lucide="plus" class="w-4 h-4"></i><span>存入智能衣櫃</span>`;
       document.getElementById('garment-form').reset();
       document.getElementById('btn-clear-image').click();
-      lucide.createIcons();
+      renderIcons(submitBtn);
     }
 
     window.jumpToQuickPick = function(id) {
@@ -2791,7 +2844,7 @@
         return `
           <button onclick="selectAnchor('${item.id}')" class="shrink-0 w-28 rounded-xl p-2 border text-left transition ${active ? 'border-ink bg-white ring-2 ring-ink/15 shadow-sm' : 'border-warm-border bg-washi hover:bg-white'}">
             <div class="aspect-square rounded-lg overflow-hidden bg-warm-surface mb-1.5 relative">
-              <img src="${item.image}" class="w-full h-full object-cover" />
+              <img src="${item.image}" loading="lazy" decoding="async" class="w-full h-full object-cover" />
               <span class="absolute bottom-1 right-1 w-3.5 h-3.5 rounded-full border border-white shadow-xs" style="background:${item.swatch.hex}"></span>
             </div>
             <div class="text-[11px] font-medium truncate text-ink">${item.name}</div>
@@ -2805,29 +2858,36 @@
       resultsWrap.classList.remove('hidden');
       emptyWrap.classList.add('hidden');
 
-      const matchedCombos = [];
-      for (const combo of getActiveCombinations()) {
-        let bestIdx = -1;
-        let minDist = Infinity;
-        combo.colors.forEach((c, idx) => {
-          const d = (c.swatch_id === anchor.swatch.swatch_id && c.source === anchor.swatch.source) ? 0 : deltaE(anchor.lab, c.lab);
-          if (d < minDist) { minDist = d; bestIdx = idx; }
-        });
-        if (minDist < 12.5) {
-          matchedCombos.push({
-            combo,
-            anchorColorIdx: bestIdx,
-            anchorDist: minDist,
-            style: classifyComboStyle(combo.colors)
-          });
+      const qpCacheKey = `${anchor.id}|${anchor.hex}|${state.prefs.source}|${state.combinations.length}`;
+      let grouped;
+      if (state._qpCache && state._qpCache.key === qpCacheKey) {
+        grouped = state._qpCache.grouped;
+      } else {
+        const matchedCombos = [];
+        for (const combo of getActiveCombinations()) {
+          let bestIdx = -1;
+          let minDist = Infinity;
+          for (let idx = 0; idx < combo.colors.length; idx++) {
+            const c = combo.colors[idx];
+            const d = (c.swatch_id === anchor.swatch.swatch_id && c.source === anchor.swatch.source) ? 0 : deltaE(anchor.lab, c.lab);
+            if (d < minDist) { minDist = d; bestIdx = idx; }
+          }
+          if (minDist < 12.5) {
+            matchedCombos.push({
+              combo,
+              anchorColorIdx: bestIdx,
+              anchorDist: minDist,
+              style: classifyComboStyle(combo.colors)
+            });
+          }
         }
+        grouped = {
+          harmonious: matchedCombos.filter(m => m.style === 'harmonious'),
+          soft: matchedCombos.filter(m => m.style === 'soft'),
+          bold: matchedCombos.filter(m => m.style === 'bold')
+        };
+        state._qpCache = { key: qpCacheKey, grouped };
       }
-
-      const grouped = {
-        harmonious: matchedCombos.filter(m => m.style === 'harmonious'),
-        soft: matchedCombos.filter(m => m.style === 'soft'),
-        bold: matchedCombos.filter(m => m.style === 'bold')
-      };
 
       document.querySelectorAll('.style-tab-btn').forEach(btn => {
         const st = btn.dataset.style;
@@ -2854,7 +2914,7 @@
 
       window.__quickpickRendered = [];
       cardsEl.innerHTML = list.map((entry, idx) => buildOutfitCardHTML(entry, anchor, items, idx)).join('');
-      lucide.createIcons();
+      renderIcons(cardsEl);
     }
 
     function buildOutfitCardHTML(entry, anchor, wardrobeItems, cardIdx = 0) {
@@ -2925,7 +2985,7 @@
         if (s.item) {
           return `
             <div class="rounded-lg border ${s.isAnchor ? 'border-ink bg-washi/60' : 'border-warm-border bg-white'} p-2 flex items-center gap-2.5">
-              <img src="${s.item.image}" class="w-11 h-11 rounded-md object-cover border border-warm-border shrink-0" />
+              <img src="${s.item.image}" loading="lazy" decoding="async" class="w-11 h-11 rounded-md object-cover border border-warm-border shrink-0" />
               <div class="min-w-0 flex-1">
                 <div class="flex items-center gap-1">
                   <span class="text-[10px] px-1.5 py-0.2 rounded bg-warm-surface text-ink-muted">${s.ratio}%</span>
@@ -3113,27 +3173,34 @@
         return { ownedPairs, missingColors };
       }
 
-      const missingMap = new Map();
-      for (const combo of getActiveCombinations()) {
-        if (combo.color_count < 3) continue;
-        const { ownedPairs, missingColors } = matchDistinctWardrobeToCombo(combo.colors, items, 12.5);
+      const radarSig = `${state.prefs.source}|${state.prefs.season}|${state.combinations.length}|${items.map(i => `${i.id}:${i.hex}:${i.category}`).join(',')}`;
+      let enriched;
+      if (state._radarCache && state._radarCache.key === radarSig) {
+        enriched = state._radarCache.enriched;
+      } else {
+        const missingMap = new Map();
+        for (const combo of getActiveCombinations()) {
+          if (combo.color_count < 3) continue;
+          const { ownedPairs, missingColors } = matchDistinctWardrobeToCombo(combo.colors, items, 12.5);
 
-        if (missingColors.length === 1 && ownedPairs.length === combo.color_count - 1) {
-          const miss = missingColors[0];
-          const key = `${miss.source}::${miss.swatch_id}`;
-          const entry = missingMap.get(key) || { swatch: miss, unlocks: [] };
-          entry.unlocks.push({ comboId: combo.id, comboName: combo.name, colorCount: combo.color_count, ownedPairs });
-          missingMap.set(key, entry);
+          if (missingColors.length === 1 && ownedPairs.length === combo.color_count - 1) {
+            const miss = missingColors[0];
+            const key = `${miss.source}::${miss.swatch_id}`;
+            const entry = missingMap.get(key) || { swatch: miss, unlocks: [] };
+            entry.unlocks.push({ comboId: combo.id, comboName: combo.name, colorCount: combo.color_count, ownedPairs });
+            missingMap.set(key, entry);
+          }
         }
+        enriched = Array.from(missingMap.values())
+          .sort((a, b) => b.unlocks.length - a.unlocks.length)
+          .map(entry => {
+            const rec = recommendMissingPiece(entry.swatch, entry.unlocks[0]?.ownedPairs || []);
+            return { ...entry, rec, selectedKeyword: rec.searchKeyword };
+          });
+        state._radarCache = { key: radarSig, enriched };
       }
 
       const targetFilter = document.getElementById('filter-radar-target')?.value || 'all';
-      const enriched = Array.from(missingMap.values())
-        .sort((a, b) => b.unlocks.length - a.unlocks.length)
-        .map(entry => {
-          const rec = recommendMissingPiece(entry.swatch, entry.unlocks[0]?.ownedPairs || []);
-          return { ...entry, rec, selectedKeyword: rec.searchKeyword };
-        });
 
       const ranked = targetFilter === 'all'
         ? enriched
@@ -3205,7 +3272,7 @@
             <div class="pt-2 border-t border-warm-border/70">
               <div class="flex items-center justify-between gap-2">
                 <div class="flex -space-x-2">
-                  ${sample.ownedPairs.map(p => `<img src="${p.item.image}" title="${p.item.name}（${p.item.category}）" class="w-8 h-8 rounded-full border-2 border-white object-cover shadow-xs" />`).join('')}
+                  ${sample.ownedPairs.map(p => `<img src="${p.item.image}" title="${p.item.name}（${p.item.category}）" loading="lazy" decoding="async" class="w-8 h-8 rounded-full border-2 border-white object-cover shadow-xs" />`).join('')}
                 </div>
                 <div class="flex items-center gap-1.5">
                   <button onclick="quickShopRadar(${idx}, 'pdd')" class="px-2.5 py-1 rounded bg-red-50 hover:bg-red-600 text-red-700 hover:text-white border border-red-200 text-[11px] font-medium transition" title="以選中關鍵字於拼多多搜尋">拼多多</button>
@@ -3219,7 +3286,7 @@
             </div>
           </div>`;
       }).join('');
-      lucide.createIcons();
+      renderIcons(listEl);
     }
 
     window.openShoppingCard = function(radarIdx) {
@@ -3507,8 +3574,9 @@
       renderModalKeywordChips(rec.keywords);
       if (entry.selectedKeyword) selectModalKeyword(entry.selectedKeyword);
 
-      document.getElementById('shopping-card-modal').classList.remove('hidden');
-      lucide.createIcons();
+      const scModal = document.getElementById('shopping-card-modal');
+      scModal.classList.remove('hidden');
+      renderIcons(scModal);
     }
 
     async function generateAiKeywordsForModal() {
@@ -3525,7 +3593,7 @@
       const orig = btn.innerHTML;
       btn.disabled = true;
       btn.innerHTML = `<i data-lucide="loader-2" class="w-3 h-3 animate-spin"></i> 生成中...`;
-      lucide.createIcons();
+      renderIcons(btn);
 
       const sw = entry.swatch;
       const ownedDesc = (entry.unlocks[0]?.ownedPairs || []).map(p => `${p.item.name}（${p.item.category}、${p.item.material}、${p.item.seasons.join('/')}）`).join('、');
@@ -3548,7 +3616,7 @@
 
       btn.disabled = false;
       btn.innerHTML = orig;
-      lucide.createIcons();
+      renderIcons(btn);
 
       if (parsed && Array.isArray(parsed.keywords) && parsed.keywords.length) {
         renderModalKeywordChips(parsed.keywords);
@@ -3776,7 +3844,7 @@
             <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
               <!-- 待購網購單品 -->
               <div class="rounded-lg border-2 border-accent-vermilion/60 bg-orange-50/40 p-2 flex items-center gap-2">
-                <img src="${tryonImg}" class="w-10 h-10 rounded object-cover border border-warm-border shrink-0" />
+                <img src="${tryonImg}" loading="lazy" decoding="async" class="w-10 h-10 rounded object-cover border border-warm-border shrink-0" />
                 <div class="min-w-0">
                   <span class="text-[9px] px-1 rounded bg-accent-vermilion text-white font-medium">待購網購</span>
                   <div class="text-xs font-medium text-ink truncate mt-0.5">${tryonName}</div>
@@ -3785,7 +3853,7 @@
               <!-- 衣櫃現有配搭單品 -->
               ${m.pairedWardrobe.map(p => `
                 <div class="rounded-lg border border-warm-border bg-white p-2 flex items-center gap-2">
-                  <img src="${p.item.image}" class="w-10 h-10 rounded object-cover border border-warm-border shrink-0" />
+                  <img src="${p.item.image}" loading="lazy" decoding="async" class="w-10 h-10 rounded object-cover border border-warm-border shrink-0" />
                   <div class="min-w-0">
                     <span class="text-[9px] px-1 rounded bg-warm-surface text-ink-muted">${p.item.category}</span>
                     <div class="text-xs font-medium text-ink truncate mt-0.5">${p.item.name}</div>
@@ -3794,7 +3862,7 @@
             </div>
           </div>`;
       }).join('');
-      lucide.createIcons();
+      renderIcons(grid);
     }
 
     async function analyzeTryonWithGemini() {
@@ -3813,7 +3881,7 @@
       const orig = btn.innerHTML;
       btn.disabled = true;
       btn.innerHTML = `<i data-lucide="loader-2" class="w-3.5 h-3.5 animate-spin"></i> 點評中...`;
-      lucide.createIcons();
+      renderIcons(btn);
 
       const base64Data = state.tryonImageBase64.split(',')[1];
       const matchedItemsText = Array.from(new Set(
@@ -3845,7 +3913,7 @@
 
       btn.disabled = false;
       btn.innerHTML = orig;
-      lucide.createIcons();
+      renderIcons(btn);
 
       if (!parsed) {
         showToast(`AI 點評失敗：${lastError || '請檢查 API Key 或網路'}`);
@@ -4115,7 +4183,7 @@
               ${o.colors.map((c, ci) => `<div style="width:${o.ratios[ci] || 33}%; background:${c.hex}"></div>`).join('')}
             </div>
             <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
-              ${o.slots.filter(s => s.itemImage).map(s => `<img src="${s.itemImage}" title="${s.itemName}" class="w-10 h-10 rounded-md object-cover border border-warm-border shrink-0" />`).join('')}
+              ${o.slots.filter(s => s.itemImage).map(s => `<img src="${s.itemImage}" title="${s.itemName}" loading="lazy" decoding="async" class="w-10 h-10 rounded-md object-cover border border-warm-border shrink-0" />`).join('')}
             </div>
             <div class="flex gap-1.5 pt-1">
               <button onclick="logSavedOutfit('${o.savedId}')" class="flex-1 py-1.5 rounded bg-ink text-white text-[11px] font-medium hover:bg-neutral-800 transition">今日著呢套</button>
@@ -4141,7 +4209,7 @@
                   <span class="font-serif font-bold text-ink truncate">${o.name}</span>
                 </div>
                 <div class="flex items-center gap-1.5">
-                  ${o.slots.filter(s => s.itemImage).map(s => `<img src="${s.itemImage}" title="${s.itemName}" class="w-9 h-9 rounded object-cover border border-warm-border" />`).join('')}
+                  ${o.slots.filter(s => s.itemImage).map(s => `<img src="${s.itemImage}" title="${s.itemName}" loading="lazy" decoding="async" class="w-9 h-9 rounded object-cover border border-warm-border" />`).join('')}
                 </div>
               </div>
               <button onclick="removeOotdLog('${log.logId}')" class="p-1.5 text-ink-muted hover:text-red-700"><i data-lucide="x" class="w-4 h-4"></i></button>
@@ -4161,7 +4229,7 @@
         coldEl.innerHTML = byLeast.map(item => `
           <div class="flex items-center justify-between gap-2 p-2 rounded-lg bg-washi border border-warm-border/80">
             <div class="flex items-center gap-2 min-w-0">
-              <img src="${item.image}" class="w-9 h-9 rounded object-cover border border-warm-border shrink-0" />
+              <img src="${item.image}" loading="lazy" decoding="async" class="w-9 h-9 rounded object-cover border border-warm-border shrink-0" />
               <div class="min-w-0">
                 <div class="text-xs font-medium truncate">${item.name}</div>
                 <div class="text-[10px] text-ink-muted">${item.lastWorn ? `上次著：${item.lastWorn}` : '從未著過'}</div>
@@ -4173,7 +4241,7 @@
         hotEl.innerHTML = byMost.length ? byMost.map(item => `
           <div class="flex items-center justify-between gap-2 p-2 rounded-lg bg-washi border border-warm-border/80">
             <div class="flex items-center gap-2 min-w-0">
-              <img src="${item.image}" class="w-9 h-9 rounded object-cover border border-warm-border shrink-0" />
+              <img src="${item.image}" loading="lazy" decoding="async" class="w-9 h-9 rounded object-cover border border-warm-border shrink-0" />
               <div class="min-w-0">
                 <div class="text-xs font-medium truncate">${item.name}</div>
                 <div class="text-[10px] text-ink-muted">${item.category}</div>
@@ -4182,7 +4250,7 @@
             <span class="shrink-0 font-mono text-xs font-bold px-2 py-0.5 rounded bg-amber-100 text-amber-900">${item.wearCount} 次</span>
           </div>`).join('') : `<p class="text-xs text-ink-muted">未有穿著記錄，快去「今日配搭」打卡！</p>`;
       }
-      lucide.createIcons();
+      renderIcons(document.getElementById('qpanel-ootd'));
     }
 
     // ---------- (C) 旅行執衫 / 膠囊衣櫃生成器 ----------
@@ -4297,7 +4365,7 @@
       document.getElementById('capsule-checklist').innerHTML = selected.map(item => `
         <label class="flex items-center gap-3 p-2.5 rounded-lg bg-washi border border-warm-border cursor-pointer hover:bg-warm-surface/60 transition">
           <input type="checkbox" class="w-4 h-4 accent-ink rounded" />
-          <img src="${item.image}" class="w-10 h-10 rounded object-cover border border-warm-border shrink-0" />
+          <img src="${item.image}" loading="lazy" decoding="async" class="w-10 h-10 rounded object-cover border border-warm-border shrink-0" />
           <div class="min-w-0 flex-1">
             <div class="text-xs font-medium text-ink truncate">${item.name}</div>
             <div class="text-[10px] text-ink-muted">${item.category}・${item.material}・${getSwatchPrimaryName(item.swatch)}</div>
@@ -4317,12 +4385,12 @@
           <div class="flex flex-wrap gap-1.5">
             ${o.matchedItems.map(m => `
               <div class="flex items-center gap-1.5 bg-white border border-warm-border rounded-md p-1 pr-2">
-                <img src="${m.item.image}" class="w-7 h-7 rounded object-cover" />
+                <img src="${m.item.image}" loading="lazy" decoding="async" class="w-7 h-7 rounded object-cover" />
                 <span class="text-[10px] font-medium truncate max-w-[85px]">${m.item.name}</span>
               </div>`).join('')}
           </div>
         </div>`).join('') : `<div class="col-span-full text-xs text-ink-muted py-6 text-center">此批衣物配色差異較大，建議改選「不限季節」或增加件數上限。</div>`;
-      lucide.createIcons();
+      renderIcons(document.getElementById('capsule-result-area'));
       showToast(`已生成 ${days} 日旅行膠囊清單（${selected.length} 件單品）！`);
     }
 
@@ -4714,8 +4782,9 @@
       state.lastMagazineDataUrl = c.toDataURL('image/png');
       state.lastMagazineFilename = `ootd-${outfit.comboId}-${todayStr}.png`;
       document.getElementById('magazine-preview-img').src = state.lastMagazineDataUrl;
-      document.getElementById('magazine-modal').classList.remove('hidden');
-      lucide.createIcons();
+      const magModal = document.getElementById('magazine-modal');
+      magModal.classList.remove('hidden');
+      renderIcons(magModal);
     }
 
     window.exportQuickPickMagazine = function(cardIdx) {
@@ -4740,7 +4809,7 @@
       });
       if (sub === 'match') renderQuickPick();
       if (sub === 'ootd') renderOotdView();
-      lucide.createIcons();
+      renderIcons(document.getElementById(`qpanel-${sub}`));
     }
 
     function switchDictSubTab(sub) {
@@ -4757,7 +4826,7 @@
       if (sub === 'combos') renderDictionary();
       if (sub === 'swatches') renderSwatchEncyclopedia();
       if (sub === 'draping') renderDrapingView();
-      lucide.createIcons();
+      renderIcons(document.getElementById(`dpanel-${sub}`));
     }
 
     // =========================================================================
@@ -4787,7 +4856,7 @@
       if (tabName === 'tryon') updateTryonColorAndMatch(state.tryonRgb);
       if (tabName === 'radar') renderRadar();
       if (tabName === 'dictionary') switchDictSubTab(state.dictSubTab);
-      lucide.createIcons();
+      renderIcons(document.getElementById(`tab-${tabName}`));
     }
 
     function renderAllViews() {
@@ -4912,9 +4981,9 @@
       canvas.addEventListener('click', (e) => pickColorAtPointer(e, true));
       canvas.addEventListener('touchstart', (e) => { e.preventDefault(); pickColorAtPointer(e, true); }, { passive: false });
 
-      document.getElementById('manual-color-picker').addEventListener('input', (e) => {
+      document.getElementById('manual-color-picker').addEventListener('input', debounce((e) => {
         updateDraftColorUI(hexToRgb(e.target.value));
-      });
+      }, 50));
 
       // AI 辨識
       document.getElementById('btn-ai-analyze').addEventListener('click', analyzeGarmentWithGemini);
@@ -4969,7 +5038,7 @@
         }
       });
 
-      document.getElementById('filter-wardrobe-search')?.addEventListener('input', renderWardrobe);
+      document.getElementById('filter-wardrobe-search')?.addEventListener('input', debounce(renderWardrobe, 160));
       document.getElementById('filter-wardrobe-cat').addEventListener('change', renderWardrobe);
       document.getElementById('filter-wardrobe-color').addEventListener('change', renderWardrobe);
 
@@ -5013,8 +5082,9 @@
         btn.addEventListener('click', () => { state.activeStyleTab = btn.dataset.style; renderQuickPick(); });
       });
 
-      ['dict-search', 'dict-filter-source', 'dict-filter-type', 'dict-filter-cat'].forEach(id => {
-        document.getElementById(id).addEventListener('input', () => { state.dictLimit = 36; renderDictionary(); });
+      document.getElementById('dict-search').addEventListener('input', debounce(() => { state.dictLimit = 36; renderDictionary(); }, 180));
+      ['dict-filter-source', 'dict-filter-type', 'dict-filter-cat'].forEach(id => {
+        document.getElementById(id).addEventListener('change', () => { state.dictLimit = 36; renderDictionary(); });
       });
       document.getElementById('btn-dict-load-more').addEventListener('click', () => { state.dictLimit += 48; renderDictionary(); });
 
@@ -5174,9 +5244,9 @@
       tryonCanvas.addEventListener('click', pickTryonColor);
       tryonCanvas.addEventListener('touchstart', (e) => { e.preventDefault(); pickTryonColor(e); }, { passive: false });
 
-      document.getElementById('tryon-color-picker').addEventListener('input', (e) => updateTryonColorAndMatch(hexToRgb(e.target.value)));
+      document.getElementById('tryon-color-picker').addEventListener('input', debounce((e) => updateTryonColorAndMatch(hexToRgb(e.target.value)), 80));
       document.getElementById('tryon-category').addEventListener('change', renderTryonResults);
-      document.getElementById('tryon-name').addEventListener('input', renderTryonResults);
+      document.getElementById('tryon-name').addEventListener('input', debounce(renderTryonResults, 180));
       document.getElementById('btn-tryon-ai').addEventListener('click', analyzeTryonWithGemini);
 
       document.getElementById('btn-tryon-save').addEventListener('click', () => {
@@ -5227,8 +5297,9 @@
       document.getElementById('btn-generate-capsule').addEventListener('click', generateCapsuleWardrobe);
 
       // 色票百科篩選
-      ['swatch-search', 'swatch-filter-cat', 'swatch-filter-tone'].forEach(id => {
-        document.getElementById(id).addEventListener('input', () => { state.swatchLimit = 60; renderSwatchEncyclopedia(); });
+      document.getElementById('swatch-search').addEventListener('input', debounce(() => { state.swatchLimit = 60; renderSwatchEncyclopedia(); }, 180));
+      ['swatch-filter-cat', 'swatch-filter-tone'].forEach(id => {
+        document.getElementById(id).addEventListener('change', () => { state.swatchLimit = 60; renderSwatchEncyclopedia(); });
       });
       document.getElementById('btn-swatch-load-more').addEventListener('click', () => { state.swatchLimit += 60; renderSwatchEncyclopedia(); });
 
