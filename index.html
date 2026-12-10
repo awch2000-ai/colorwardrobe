@@ -1816,7 +1816,7 @@
         // 策略 2：透過 GitHub Contents API 自動列出同目錄所有 .json 檔（支援自訂網域 anon.hk 與 *.github.io）
         if (urls.size === 0) {
           try {
-            const CUSTOM_REPO = 'awch2000-ai/anon.hk';
+            const CUSTOM_REPO = 'awch2000-ai/colorwardrobe';
             const pathParts = location.pathname.split('/').filter(Boolean);
             const dirParts = [...pathParts];
             if (dirParts.length && dirParts[dirParts.length - 1].includes('.')) dirParts.pop();
