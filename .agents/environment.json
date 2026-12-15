@@ -1,0 +1,9 @@
+{
+  "install": "sed -i '/case \\$- in/,/esac/d' ~/.bashrc 2>/dev/null || true && if ! command -v python >/dev/null 2>&1 && command -v apt-get >/dev/null 2>&1; then sudo DEBIAN_FRONTEND=noninteractive apt-get update -qq && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq python-is-python3; fi && python3 -c 'import glob, json; [json.load(open(f, encoding=\"utf-8\")) for f in sorted(glob.glob(\"*.json\"))]' && for f in js/*.js sw.js; do node --check \"$f\"; done",
+  "terminals": [
+    {
+      "name": "Dev Server",
+      "command": "python3 -m http.server 8000"
+    }
+  ]
+}
